@@ -1,4 +1,4 @@
-[← Chapitre précédent](15-les-boucles.md) · [Sommaire](Readme.md) · [Chapitre suivant →](18-les-sets.md)
+[← Chapitre précédent](15-les-boucles.md) · [Sommaire](Readme.md) · [Chapitre suivant →](17-les-tuples.md)
 
 # 16 - Les dictionnaires
 
@@ -385,4 +385,4 @@ print("moyenne d'âge des utilisateurs:", total / compteur)
 
 ---
 
-[← Chapitre précédent](15-les-boucles.md) · [Sommaire](Readme.md) · [Chapitre suivant →](18-les-sets.md)
+[← Chapitre précédent](15-les-boucles.md) · [Sommaire](Readme.md) · [Chapitre suivant →](17-les-tuples.md)
