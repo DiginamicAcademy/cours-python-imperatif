@@ -492,6 +492,15 @@ print(type(nombre_entier))
 
 ---
 
+## Ce que vous savez des types
+
+- Quatre types de base : `int`, `float`, `str`, `bool`, et leurs conversions.
+- Le type se déduit de la valeur, et peut s'annoncer : `nombre: int = 42`.
+- `True` vaut `1`, `False` vaut `0` : le booléen est un entier qui s'ignore.
+- Nommer une variable, la lire, la réaffecter, et poser plusieurs valeurs d'un coup.
+
+---
+
 <!-- _class: lead -->
 
 # 07 - Intéragir avec l'utilisateur
@@ -1008,14 +1017,6 @@ Un collègue écrit `notes.sort()` puis `print(sorted(notes))` et s'étonne du r
 
 ---
 
-## Clôture de la première partie
-
-- Vous savez manipuler les quatre types de base, décider, répéter un peu, et appeler une méthode.
-- Ce que la suite vient vérifier : les **conteneurs** (liste, tuple, dictionnaire, set), les **vraies boucles**, et les **fonctions**.
-- Avant de partir : relire les cases cochées de vos ateliers, et noter la question qui vous reste.
-
----
-
 <!-- _class: lead -->
 
 # 14 - Les listes
@@ -1113,15 +1114,19 @@ print(liste_int) # [1, 2, 2, 23, 42, 54, 75]
 ```python
 ma_liste = [1, 2, 33, 477, 5, 61, 73, 8]
 
-# Filtre de la liste en ne gardant que les valeurs supérieures à 100
-filtre = filter(lambda x: x > 100, ma_liste)
+filtre = filter(lambda x: x > 100, ma_liste)  # lambda : une fonction sans nom
+print(list(filtre))                           # [477]
 
-# Retourne un objet filter, doit être reconverti en liste
-print(list(filtre))
+def superieur_a_100(x):
+    return x > 100
+
+filtre = filter(superieur_a_100, ma_liste)    # la même chose, avec un nom
+print(list(filtre))                           # [477]
 ```
 
-`sort()` ne retourne **rien** : écrire `ma_liste = ma_liste.sort()` détruit la liste.
-
+- `lambda x: x > 100` est une **fonction anonyme** : pas de nom, pas de `return`, une seule expression.
+- Dès qu'elle sert deux fois, ou qu'elle dépasse une ligne, donnez-lui un nom : `filter()` accepte n'importe quelle fonction.
+- `sort()` ne retourne **rien** : écrire `ma_liste = ma_liste.sort()` détruit la liste.
 ---
 
 ## Les ranges
@@ -1583,6 +1588,14 @@ Une **méthode de set** par question, pas une boucle — et les trois résultats
 
 ---
 
+## Ce que vous savez des collections
+
+- Quatre conteneurs : liste, tuple, dictionnaire, set, chacun avec son usage.
+- La liste se modifie en place, le tuple non : le muable et l'immuable en pratique.
+- Parcourir, filtrer, trier, et choisir la structure qui raccourcit le code.
+
+---
+
 <!-- _class: lead -->
 
 # 19 - Les fonctions
@@ -1804,6 +1817,15 @@ def addition(a: Nombre, b: Nombre) -> Nombre:
 | E | Listes                     | J | Objets personnalisés              |
 
 Un exemple par famille dans le chapitre — les annotations se lisent au-dessus du code qu'elles décrivent.
+
+---
+
+## Ce que vous savez de la logique
+
+- **Décider** : `if`, `elif`, `else`, `match case`, et les opérateurs `and`, `or`, `not`.
+- **Répéter** : `for`, `while`, les compréhensions, `break` et `continue`.
+- **Découper** : des fonctions avec paramètres, valeurs par défaut, `*args`, `**kwargs`.
+- **Annoncer** : les annotations disent ce qu'une fonction attend et ce qu'elle rend.
 
 ---
 
