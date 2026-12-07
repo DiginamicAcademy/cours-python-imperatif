@@ -271,12 +271,6 @@ mes_sites = {
 # Ajouter un nouvel utilisateur à "Mon super site" avec le nom, prénom, date de naissance et nombre d'abonnés de votre choix et printer le dictionnaire obtenu avec pprint pour obtenir un résultat plus lisible
 ```
 
-**Avant d'ouvrir la correction**, vérifiez que :
-
-- [ ] J'ai ajouté l'utilisateur **dans la liste** `utilisateurs` du bon site, et pas à côté.
-- [ ] Mon utilisateur possède bien les **quatre mêmes clés** que les autres.
-- [ ] Mon code ne dépend pas du nombre déjà présents d'utilisateurs.
-
 <details>
 <summary>Voir la correction</summary>
 
@@ -305,11 +299,6 @@ pprint(mes_sites)
 # Supprimer l'abonnée Patricia Kaas et printer le dictionnaire obtenu avec pprint
 ```
 
-**Avant d'ouvrir la correction**, vérifiez que :
-
-- [ ] J'ai supprimé un **élément de la liste** des utilisateurs, pas une clé du site.
-- [ ] Je sais que la suppression d'un élément d'une liste **décale** les indices suivants.
-
 <details>
 <summary>Voir la correction</summary>
 
@@ -331,12 +320,6 @@ pprint(mes_sites)
 # Retourner la somme du nombre d'abonnés de tous les utilisateurs de tous les sites à l'aide d'une boucle
 # Printer le résultat (16583728 sans votre utilisateur créé)
 ```
-
-**Avant d'ouvrir la correction**, vérifiez que :
-
-- [ ] Ma boucle externe parcourt les **sites** et ma boucle interne les **utilisateurs**.
-- [ ] Mon accumulateur est initialisé **avant** les boucles, pas dedans.
-- [ ] Le résultat attendu est bien **16583728** après la suppression de l'exercice 2 (et sans l'utilisateur de l'exercice 1).
 
 <details>
 <summary>Voir la correction</summary>
@@ -363,12 +346,6 @@ print("nombre total d'abonné de tous les utilisateurs:", total)
 # Retourner la moyenne des âges en années des utilisateurs
 # Printer le résultat (~32.5 sans votre utilisateur créé)
 ```
-
-**Avant d'ouvrir la correction**, vérifiez que :
-
-- [ ] Je convertis la chaîne `date_naissance` en un véritable objet de date avant de calculer.
-- [ ] Je compte les utilisateurs **autrement** que par la somme des âges.
-- [ ] Le résultat attendu est d'environ **32,5** après les deux exercices précédents.
 
 <details>
 <summary>Voir la correction</summary>
@@ -405,7 +382,7 @@ print("moyenne d'âge des utilisateurs:", total / compteur)
 
 ## VII. Aller plus loin
 
-> ⏭️ Facultatif — pas exigé pour la suite du cours.
+> ⏭️ **Facultatif.**
 
 - Les dictionnaires sont la représentation naturelle d'une réponse de web service en JSON (JavaScript Object Notation) : les exercices de ce chapitre s'enchaînent exactement comme se lit un fichier de données réelles.
 - La méthode `sorted()` avec `key=lambda` est revue en détail dans le [chapitre consacré aux fonctions](19-les-fonctions.md) : c'est le moment d'y revenir si le tri vous a semblé magique.

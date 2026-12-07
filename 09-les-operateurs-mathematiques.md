@@ -146,11 +146,6 @@ Sur une chaîne de caractères, `in` cherche donc une **sous-chaîne** : `"trop
 # 7. Calculez 2 à la puissance de 10
 ```
 
-**Avant d'ouvrir le corrigé**, vérifiez que :
-
-- [ ] Chaque question tient en une ligne d'affectation et un `print()`.
-- [ ] Vous avez employé `%`, `//` et `/` dans trois lignes distinctes, sans les mélanger.
-
 <details>
 <summary>Corrigé</summary>
 
@@ -328,11 +323,6 @@ Pour la question 5, `is` teste l'identité (même objet en mémoire), pas l'éga
 
 # 5. Vérifiez si le nombre 10 n'est pas dans la liste [2, 4, 6, 8]
 ```
-
-**Avant d'ouvrir le corrigé**, vérifiez que :
-
-- [ ] Vos questions « est absent », « n'est pas » sont écrites avec `not in` et non avec `not ... in`.
-- [ ] Vous avez prévu que la recherche dans une chaîne porte sur une sous-chaîne, casse comprise.
 
 <details>
 <summary>Corrigé</summary>

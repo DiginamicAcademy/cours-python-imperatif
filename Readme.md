@@ -7,8 +7,7 @@
 
 # Python impératif — les fondamentaux
 
-> Apprendre à programmer avec **Python**, dans l'approche impérative · **RNCP37873** Concepteur développeur d'applications
-> 2 jours de parcours · **aucun prérequis** en programmation
+> Apprendre à programmer avec **Python**, dans l'approche impérative · **aucun prérequis** en programmation
 
 ---
 

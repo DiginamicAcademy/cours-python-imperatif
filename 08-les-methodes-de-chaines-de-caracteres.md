@@ -277,12 +277,6 @@ En chaînant la méthode `replace()`, transformez la phrase suivante en
 base = "Au clair de la lune"
 ```
 
-**Avant d'ouvrir la correction**, vérifiez que :
-
-- [ ] Vous n'avez écrit qu'une seule ligne de transformation.
-- [ ] Vous avez vérifié le résultat caractère par caractère, espaces compris.
-- [ ] Le mot `soleil` est apparu une seule fois dans la phrase finale.
-
 <details>
 <summary>Corrigé</summary>
 
@@ -309,11 +303,6 @@ Comptez le nombre de `e` dans la phrase suivante, puis affichez le résultat.
 phrase = "J'aime bien le python même si le snake case, ça fait bizarre au début"
 ```
 
-**Avant d'ouvrir la correction**, vérifiez que :
-
-- [ ] Vous avez utilisé une méthode de chaîne, pas une boucle.
-- [ ] Votre compte porte sur le caractère `e` minuscule, et vous le savez.
-
 <details>
 <summary>Corrigé</summary>
 
@@ -338,12 +327,6 @@ le résultat.
 ```python
 phrase = " python\tc'est\ntrop cool   xx"
 ```
-
-**Avant d'ouvrir la correction**, vérifiez que :
-
-- [ ] Les tabulations et les sauts de ligne ont été remplacés par des espaces.
-- [ ] Le suffixe `xx` et les espaces traîneurs ont disparu.
-- [ ] La majuscule initiale est là, et elle seule.
 
 <details>
 <summary>Corrigé</summary>
@@ -379,11 +362,6 @@ texte_super_interessant = """L'ornithorynque ne peut être confondu avec aucun a
 Son pelage est typique d'une espèce aquatique. La peau est protégée par une dense couche de poils de bourre, qui maintiennent une pellicule d'air tempéré entre elle et l'eau. Les poils de jarre, plus longs, protègent l'ensemble. La fourrure est presque aussi dense sur le ventre que sur le dos. Seule la couleur change.
 """
 ```
-
-**Avant d'ouvrir la correction**, vérifiez que :
-
-- [ ] Votre compte s'appuie sur le point final, et l'assume comme une hypothèse.
-- [ ] Vous avez repéré au moins un cas où ce critère tromperait.
 
 <details>
 <summary>Corrigé</summary>

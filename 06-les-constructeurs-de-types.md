@@ -103,12 +103,6 @@ print()
 print()
 ```
 
-**Avant d'ouvrir la correction**, vérifiez que :
-
-- [ ] Vos trois réponses tiennent chacune dans un seul `print()`.
-- [ ] Aucune variable n'est modifiée ni recréée.
-- [ ] Le troisième affichage montre bien `<class 'int'>`.
-
 <details>
 <summary>Corrigé</summary>
 
@@ -138,7 +132,7 @@ plus directe.
 
 ## III. Aller plus loin
 
-> ⏭️ **Facultatif — pas exigé pour finir la journée.**
+> ⏭️ **Facultatif.**
 
 - `float("3.14")` fonctionne, `int("3.14")` échoue : un nombre à virgule écrit en
   texte ne devient pas un entier directement. Essayez les deux.

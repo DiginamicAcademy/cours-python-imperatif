@@ -151,12 +151,6 @@ Concrètement : vous écrivez vos fonctions dans `outils.py`, et n'importe quel
 
 📌 [Documentation pathlib](https://docs.python.org/fr/3/library/pathlib.html)
 
-**Avant d'ouvrir le corrigé**, vérifiez que :
-
-- [ ] Vos cinq tirages sont bien compris entre 0 et 100 **inclus**.
-- [ ] Le chemin du fichier fonctionne aussi bien sous Windows que sous Linux (pas de `C:\` recopié à la main).
-- [ ] La suppression du fichier est faite **après** son affichage.
-
 <details>
 <summary>Corrigé</summary>
 

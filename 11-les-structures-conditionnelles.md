@@ -241,12 +241,6 @@ for coord in coords:
 # Si l'information entrée n'est pas un nombre printer "Vous devez entrer un nombre!"
 ```
 
-**Avant d'ouvrir le corrigé**, vérifiez que :
-
-- [ ] Le cas « ce n'est pas un nombre » est traité **avant** de tester la parité.
-- [ ] Vous convertissez la saisie en entier avant d'utiliser `%`.
-- [ ] Un seul des trois messages peut s'afficher pour une saisie donnée.
-
 <details>
 <summary>Corrigé</summary>
 
@@ -277,11 +271,6 @@ Deux points à voir :
 # Si celui-ci possède la lettre e OU la lettre a printer "Beep"
 # Si celui-ci possède la lettre e OU la lettre a, mais sans que les deux conditions soient vraies en même temps, printer "Boop"
 ```
-
-**Avant d'ouvrir le corrigé**, vérifiez que :
-
-- [ ] Vous avez repéré que les deux consignes se recouvrent : la seconde est un cas particulier de la première.
-- [ ] L'ordre des branches est ce qui rend le message « Boop » atteignable.
 
 <details>
 <summary>Corrigé</summary>

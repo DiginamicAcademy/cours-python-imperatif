@@ -158,11 +158,6 @@ termes évidents, reprenez-la en lignes séparées.
 - Initialisez une variable `x` avec une valeur entière.
 - Utilisez la fonction `id()` pour afficher l'identifiant de `x`.
 
-**Avant d'ouvrir la correction**, vérifiez que :
-
-- [ ] Votre appel à `id()` est bien passé à l'intérieur de `print()`.
-- [ ] Le script affiche un grand nombre entier.
-
 <details>
 <summary>Corrigé</summary>
 
@@ -182,11 +177,6 @@ obtenus **dans le même programme**.
 - Déclarez une variable `a` et assignez-lui une valeur entière.
 - Affectez la valeur de `a` à une nouvelle variable `b`. Affichez leurs identifiants.
 - Modifiez la valeur de `a` et vérifiez si les identifiants de `a` et `b` ne sont plus les mêmes.
-
-**Avant d'ouvrir la correction**, vérifiez que :
-
-- [ ] Vous affichez les deux identifiants **avant** et **après** la modification.
-- [ ] Vous êtes capable de dire, avant d'exécuter, lequel des deux couples est identique.
 
 <details>
 <summary>Corrigé</summary>
@@ -211,12 +201,6 @@ l'objet `1`. C'est exactement ce que montrait le schéma du début du chapitre.
 - Initialisez deux variables `message1` et `message2` avec des chaînes de caractères différentes en même temps.
 - Utilisez l'affectation parallèle pour échanger les valeurs de `message1` et `message2`.
 - Affichez les valeurs de `message1` et `message2` pour vérifier l'échange.
-
-**Avant d'ouvrir la correction**, vérifiez que :
-
-- [ ] Vos deux variables sont initialisées sur une seule ligne.
-- [ ] L'échange tient aussi sur une seule ligne, sans variable intermédiaire.
-- [ ] L'affichage final montre les deux valeurs permutées.
 
 <details>
 <summary>Corrigé</summary>

@@ -275,12 +275,6 @@ show_tree()
 # Printer l'appel de la fonction avec un nombre donné
 ```
 
-**Avant d'ouvrir la correction**, vérifiez que :
-
-- [ ] Ma fonction **retourne** une valeur, elle ne se contente pas de la printer.
-- [ ] J'ai importé le module dont j'ai besoin **avant** de définir la fonction.
-- [ ] J'appelle bien la fonction pour afficher le résultat.
-
 <details>
 <summary>Voir la correction</summary>
 
@@ -307,12 +301,6 @@ print(square_root(4))
 
 liste_depart = [1, 2, 3]
 ```
-
-**Avant d'ouvrir la correction**, vérifiez que :
-
-- [ ] Ma fonction n'a **aucun paramètre** et n'utilise pas `return`.
-- [ ] Elle modifie la liste de l'espace global **sans la réaffecter**.
-- [ ] J'ai bien appelé la fonction, sinon rien ne se passe.
 
 <details>
 <summary>Voir la correction</summary>
@@ -345,12 +333,6 @@ C'est le cas d'école vu plus haut : la liste est un objet muable de l'espace g
 # A l'aide de ses deux fonction, retourner la somme des carrés de 2 et 3 (2² + 3²)
 # Printer le résultat
 ```
-
-**Avant d'ouvrir la correction**, vérifiez que :
-
-- [ ] Chacune de mes deux fonctions **retourne** une valeur.
-- [ ] J'ai appelé l'une **dans** l'appel de l'autre, au lieu de recopier le calcul.
-- [ ] Le résultat affiché est bien la somme des carrés de 2 et de 3.
 
 <details>
 <summary>Voir la correction</summary>
@@ -397,13 +379,6 @@ maze = [[8, 1, 1, 1, 1, 0],  # 0
         [1, 1, 1, 0, 1, 0],  # 4      
         [0, 1, 0, 0, 1, 9]]  # 5
 ```
-
-**Avant d'ouvrir la correction**, vérifiez que :
-
-- [ ] Ma fonction **s'appelle elle-même** avec des coordonnées différentes.
-- [ ] Elle **s'arrête** quelque part : soit elle a trouvé la sortie, soit elle a épuisé les chemins.
-- [ ] Je ne peux pas repasser deux fois par la même case, sinon je tourne en rond.
-- [ ] Je n'explore que quatre directions : gauche, droite, haut, bas.
 
 <details>
 <summary>Voir la correction</summary>
@@ -459,7 +434,7 @@ Le marquage `m[y][x] = -1` est la clé : la case visitée cesse d'être un chem
 
 ## X. Aller plus loin
 
-> ⏭️ Facultatif — pas exigé pour la suite du cours.
+> ⏭️ **Facultatif.**
 
 - La recherche dichotomique et le parcours d'arborescence de ce chapitre sont deux visages de la même idée : un problème se résout en rappelant la même fonction sur une partie plus petite du problème.
 - La signature `def find_maze_exit(m: list[list[int]], x: int, y: int):` de la correction facultative annonce le chapitre suivant sur les [annotations de type](21-les-annotations-de-type.md) : vous pouvez déjà la lire comme « `m` est une liste de listes d'entiers, `x` et `y` sont des entiers ».

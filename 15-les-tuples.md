@@ -90,11 +90,6 @@ Le réflexe inverse est tout aussi simple : dès qu'il faut ajouter, retirer ou
 # 4. Convertissez la liste modifiée en un nouveau tuple, puis affichez ce nouveau tuple.
 ```
 
-**Avant d'ouvrir le corrigé**, vérifiez que :
-
-- [ ] À l'étape 3, vous modifiez la **liste**, pas le tuple.
-- [ ] Le tuple final est bien reconstruit avec `tuple()`, et non laissé en liste.
-
 <details>
 <summary>Corrigé</summary>
 

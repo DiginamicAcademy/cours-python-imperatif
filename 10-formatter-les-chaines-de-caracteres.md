@@ -202,13 +202,6 @@ age            = 30
 date_naissance = date(1992, 5, 26)
 ```
 
-**Avant d'ouvrir le corrigé**, vérifiez que :
-
-- [ ] Vous n'avez modifié aucune des trois variables données.
-- [ ] Le `B` majuscule de « Bobby » vient d'une **méthode de chaîne**, pas d'une réécriture à la main.
-- [ ] Le `0030` vient d'une **option de formatage**, pas d'une concaténation de zéros.
-- [ ] La date est produite par un code de formatage, et non en tapant mois, jour et année dans l'ordre.
-
 *Pour aller plus loin (facultatif).* Refaites la même phrase avec la méthode `format()` et des paramètres nommés, sans f-string.
 
 <details>

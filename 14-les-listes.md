@@ -275,11 +275,6 @@ liste = [1, 2, [3, 4, [5, 6, 7]]]
 # A l'aide d'une slice, extrayez une liste contenant 3 et 4
 ```
 
-**Avant d'ouvrir le corrigé**, vérifiez que :
-
-- [ ] Vous comptez les index depuis `0`, à chaque niveau de crochets.
-- [ ] Votre slice utilise une borne de fin **exclue**.
-
 <details>
 <summary>Corrigé</summary>
 
@@ -309,12 +304,6 @@ print(liste[2][:2])
 
 texte = "Les Cucurbitaceae (Cucurbitacées) sont une famille de plantes dicotylédones de l'ordre des Cucurbitales, originaires pour la plupart des régions tropicales et subtropicales, qui comprend environ 800 espèces réparties en 180 genres. Ce sont généralement des plantes herbacées, annuelles ou vivaces, à port rampant ou grimpant, aux tiges munies de vrilles, et plus rarement des arbustes. Ces plantes sont sensibles au gel. Les fleurs sont unisexuées, portées parfois par les mêmes plantes (monoïques), parfois par des plantes différentes (dioïques). Les fruits sont le plus souvent des baies modifiées appelées péponides, plus rarement des fruits secs (capsules, samares). De nombreuses espèces sont cultivées pour leur fruits comestibles (courges, courgettes, concombres, cornichons, doubeurres, melons, pastèques, chayotes, etc.) et parfois pour leurs graines (courge à huile, pistache africaine). Leur domestication est très ancienne et remonte à plusieurs milliers d'années, tant dans le Nouveau Monde (Cucurbita, Sechium) que dans l'Ancien (Citrullus, Cucumis, Lagenaria, Luffa, Albanus Quénetus)."
 ```
-
-**Avant d'ouvrir le corrigé**, vérifiez que :
-
-- [ ] Vous découpez sur `". "` (point **et** espace), pas sur `"."` seul — sinon chaque phrase garderait sa ponctuation et une chaîne vide apparaîtrait.
-- [ ] L'inversion passe par une slice à pas négatif, pas par un tri.
-- [ ] L'antislash est écrit `'\\'` dans le code.
 
 *Pour aller plus loin (facultatif).* Comptez le nombre de phrases obtenues avec `len()`, puis vérifiez que le dernier élément de la liste inversée est bien la première phrase du texte.
 
@@ -355,12 +344,6 @@ Dernier détail : la **dernière** phrase du texte se termine par `."` sans esp
 
 li = [23, 12, 7, 38, 90, 9, 1, 0]
 ```
-
-**Avant d'ouvrir le corrigé**, vérifiez que :
-
-- [ ] Le « milieu » est calculé à partir de `len()`, et non écrit en dur.
-- [ ] La position centrale est un **entier** : une division `/` donnerait un `float` que `insert()` refuse.
-- [ ] Votre objet `filter` est reconstruit en liste avant l'affichage.
 
 <details>
 <summary>Corrigé</summary>

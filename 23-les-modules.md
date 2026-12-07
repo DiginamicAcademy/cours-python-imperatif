@@ -192,14 +192,6 @@ Les expressions régulières utilisent des **métacaractères** pour définir de
 
 2. Créez un fichier `main.py` qui importe le module `calcul` et utilise ses fonctions. Assurez-vous d'utiliser des annotations de type pour les variables et les fonctions.
 
-**Avant d'ouvrir la correction**, vérifiez que :
-
-- [ ] Mes deux fichiers sont dans le **même répertoire**, sinon l'import ne trouve rien.
-- [ ] Chaque fonction porte une **annotation de type** sur les paramètres et sur la valeur de retour.
-- [ ] Chaque fonction porte une **docstring** décrivant ses paramètres et ce qu'elle renvoie.
-- [ ] Ma fonction de division annonce et lève une erreur quand le diviseur vaut zéro.
-- [ ] Dans `main.py`, mes **variables** aussi sont annotées.
-
 <details>
 <summary>Voir la correction</summary>
 

@@ -81,12 +81,6 @@ deactivate
 3. Activez cet environnement virtuel.
 4. Vérifiez que l'environnement virtuel est activé en affichant le chemin de l'interpréteur Python.
 
-**Avant d'ouvrir la correction**, vérifiez que :
-
-- [ ] J'ai bien précisé la **version** de Python dans la commande de création.
-- [ ] J'ai employé la commande d'activation de **mon** système d'exploitation.
-- [ ] Le chemin affiché par la vérification se trouve **dans le dossier de l'environnement**.
-
 <details>
 <summary>Voir la correction</summary>
 
@@ -117,12 +111,6 @@ python -c "import sys; print(sys.executable)"
 2. Installez les packages `requests` et `flask`.
 3. Vérifiez que les packages sont installés en listant les packages de l'environnement.
 
-**Avant d'ouvrir la correction**, vérifiez que :
-
-- [ ] Mon terminal indique l'environnement **activé** avant d'installer quoi que ce soit.
-- [ ] J'ai installé les deux packages en **une seule** commande `pip install`.
-- [ ] Les deux packages apparaissent bien dans la liste obtenue.
-
 <details>
 <summary>Voir la correction</summary>
 
@@ -143,12 +131,6 @@ pip list
 1. Avec l'environnement virtuel `myenv` activé, désactivez l'environnement.
 2. Vérifiez que l'environnement virtuel est désactivé et afficher de nouveau la liste des packages qui sont installés.
 
-**Avant d'ouvrir la correction**, vérifiez que :
-
-- [ ] Ma liste de packages ne contient **plus** `requests` ni `flask`.
-- [ ] Cette comparaison se fait avec la **même commande** que dans l'exercice 2.
-- [ ] J'ai compris que les packages installés dans l'environnement n'existent **pas** dans le Python du système.
-
 <details>
 <summary>Voir la correction</summary>
 
@@ -168,7 +150,7 @@ C'est la seconde liste qui porte tout l'enjeu de ce chapitre : `requests` et `f
 
 ## IV. Aller plus loin
 
-> ⏭️ Facultatif — pas exigé pour la suite du cours.
+> ⏭️ **Facultatif.**
 
 - Tenez la main sur un cas concret : créez un environnement pour un dossier de travaux dirigés, activez-le, installez-y un package, puis désactivez-le et constatez avec `pip list` que le Python natif est resté intact.
 - Les environnements virtuels ne sont pas une fin en soi : ils deviennent un prérequis dès qu'un projet s'appuie sur des bibliothèques. C'est le cas du cours consacré à la programmation orientée objet, qui reprend celui-ci et suppose que l'on sait isoler un projet de l'installation partagée avant d'y installer quoi que ce soit. Ce chapitre clôt le cours impératif ; gardez-le sous la main, vous le rouvrirez au premier `pip install` du cours suivant.

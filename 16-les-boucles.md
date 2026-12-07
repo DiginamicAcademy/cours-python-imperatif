@@ -276,11 +276,6 @@ if any([x < 10 for x in notes]):
 liste = ["bernard", "gérard", "gontran", "jacqueline", "intrus", "nadia", "jack"]
 ```
 
-**Avant d'ouvrir le corrigé**, vérifiez que :
-
-- [ ] Vous sortez de la boucle (`break`), et non pas seulement « passez à la suite ».
-- [ ] Les noms qui suivent l'intrus ne sont jamais testés.
-
 <details>
 <summary>Corrigé</summary>
 
@@ -446,11 +441,6 @@ Le dernier élément est une **liste** : la f-string l'affiche `[1, 2, 3]` sans
 liste_de_base = [23, 1, 27, 28, 3, 4, 763, 12, 90]
 ```
 
-**Avant d'ouvrir le corrigé**, vérifiez que :
-
-- [ ] Le `if / else` est placé **avant** le `for` dans la compréhension (ici ce n'est pas une condition de filtrage, c'est un choix de valeur).
-- [ ] Vous utilisez `//`, pas `/` — sinon toute la liste se retrouve peuplée de flottants.
-
 <details>
 <summary>Corrigé</summary>
 
@@ -518,11 +508,6 @@ Ici, `"coloc"` retourné donne `"coloc"` ✓, `"kayak"`, `"malayalam"`, `"pop"`,
 
 liste = [1, 3, 7, [4, 6, [5, 2]]]
 ```
-
-**Avant d'ouvrir le corrigé**, vérifiez que :
-
-- [ ] Vous testez le **type** de l'élément avant de décider quoi en faire.
-- [ ] Une sous-liste de niveau 2 est bien étendue (et pas ajoutée comme un bloc).
 
 <details>
 <summary>Corrigé</summary>

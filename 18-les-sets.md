@@ -103,12 +103,6 @@ set_1 = {"coucou", True, 2, 't', 76, False, "test"}
 set_2 = {"python", 2.2, 'x', False, "test", 76, "la réponse D"}
 ```
 
-**Avant d'ouvrir la correction**, vérifiez que :
-
-- [ ] J'ai utilisé **une méthode de set** par question, et pas une boucle.
-- [ ] Ma troisième réponse s'appuie sur une méthode qui écarte bien les éléments **communs** : la liste exhaustive des méthodes de set est liée plus haut.
-- [ ] J'ai printer les trois résultats **au fur et à mesure**, dans l'ordre des questions.
-
 <details>
 <summary>Voir la correction</summary>
 
@@ -135,7 +129,7 @@ Deux particularités de ce jeu de données méritent un arrêt : `True` et `1` 
 
 ## V. Aller plus loin
 
-> ⏭️ Facultatif — pas exigé pour la suite du cours.
+> ⏭️ **Facultatif.**
 
 - La liste exhaustive des méthodes de set ([w3schools](https://www.w3schools.com/python/python_sets_methods.asp)) couvre notamment `symmetric_difference()`, `isdisjoint()` et `issubset()` : la correction de l'exercice 1 en utilise une que le chapitre ne détaille pas.
 

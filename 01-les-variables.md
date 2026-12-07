@@ -138,13 +138,6 @@ Complétez le script suivant, puis exécutez-le.
 # Afficher les variables
 ```
 
-**Avant d'ouvrir la correction**, vérifiez que :
-
-- [ ] Mes quatre variables portent exactement les noms demandés.
-- [ ] Mon booléen est écrit `True` ou `False`, avec la majuscule initiale.
-- [ ] Mon nombre à virgule utilise un point, pas une virgule.
-- [ ] Le script s'exécute sans erreur et affiche les quatre valeurs.
-
 <details>
 <summary>Corrigé</summary>
 
@@ -186,12 +179,6 @@ var_2    = 'toujours pas, non...'
 print("Plus d'erreurs à signaler (ง ͠° ͟ل͜ ͡°)ง")
 ```
 
-**Avant d'ouvrir la correction**, vérifiez que :
-
-- [ ] Vous avez justifié chaque suppression par une règle du chapitre.
-- [ ] Vous avez conservé les noms qui sont, eux, parfaitement valides.
-- [ ] Le message final s'affiche dans le terminal.
-
 <details>
 <summary>Corrigé</summary>
 
@@ -220,7 +207,7 @@ affecté à `var_2` n'a aucune incidence sur la validité du nom.
 
 ## IV. Aller plus loin
 
-> ⏭️ **Facultatif — pas exigé pour finir la journée.**
+> ⏭️ **Facultatif.**
 
 - Référence sur les variables et les types en Python :
   <https://www.learnpython.org/en/Variables_and_Types>

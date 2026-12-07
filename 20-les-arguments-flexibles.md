@@ -99,12 +99,6 @@ Dans cet exemple, `arg1` est un argument positionnel, `*args` reçoit les argume
 # 2. Créez une fonction `liste_arguments` qui prend un nombre variable d'arguments et les affiche. Testez la fonction.
 ```
 
-**Avant d'ouvrir la correction**, vérifiez que :
-
-- [ ] `addition` **retourne** la somme et ne l'affiche pas seulement.
-- [ ] `liste_arguments` affiche **un argument par ligne**.
-- [ ] J'ai testé chaque fonction avec **plusieurs séries** d'arguments de longueurs différentes.
-
 <details>
 <summary>Voir la correction</summary>
 
@@ -144,13 +138,6 @@ liste_arguments(1, 2, 3, 4)     # Devrait afficher chaque nombre sur une nouvell
 print(multiplication_kwargs(a=2, b=3, c=4)) # 2 * 3 * 4 => 24
 print(multiplication_kwargs(a=2, b="toto", c=4)) # 2 * 4 => 8
 ```
-
-**Avant d'ouvrir la correction**, vérifiez que :
-
-- [ ] Je parcours `kwargs` avec `.items()` pour récupérer **le nom et la valeur**.
-- [ ] Dans la seconde fonction, je **teste le type** de chaque valeur avant de la multiplier.
-- [ ] Mon accumulateur de produit démarre à **1**, pas à 0.
-- [ ] `multiplication_kwargs(a=2, b="toto", c=4)` renvoie bien **8**.
 
 <details>
 <summary>Voir la correction</summary>
@@ -198,12 +185,6 @@ print(multiplication_kwargs(x=1, y=10, z=0.5))  # Devrait afficher 5.0
 # 1. Créez une fonction `affiche_details` qui accepte un argument positionnel, un nombre variable d'arguments positionnels et un nombre variable d'arguments par mot-clé. Testez la fonction.
 ```
 
-**Avant d'ouvrir la correction**, vérifiez que :
-
-- [ ] Ma signature respecte l'ordre : argument normal, puis `*args`, puis `**kwargs`.
-- [ ] J'affiche les trois sortes de données distinctement.
-- [ ] Mon appel de test mélange les trois.
-
 <details>
 <summary>Voir la correction</summary>
 
@@ -241,7 +222,7 @@ Le second appel, `affiche_details("Test", a=10, b=20)`, montre que `*args` peut 
 
 ## VII. Aller plus loin
 
-> ⏭️ Facultatif — pas exigé pour la suite du cours.
+> ⏭️ **Facultatif.**
 
 - `sum()` employée dans la correction de l'exercice 1 est une fonction intégrée qui additionne les éléments d'une séquence : elle remplace avantageusement l'accumulateur écrit à la main dans un `for`.
 - Les wrappers et les fonctions de log évoqués plus haut deviennent concrets quand on découvre les décorateurs, dans le cours consacré à la programmation orientée objet.

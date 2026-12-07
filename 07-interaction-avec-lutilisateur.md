@@ -71,12 +71,6 @@ affichez toutes les informations à la fin du script.
 # Afficher toutes les informations à la fin du script
 ```
 
-**Avant d'ouvrir la correction**, vérifiez que :
-
-- [ ] Chaque saisie affiche une invite différente et explicite.
-- [ ] Les trois variables sont nommées clairement.
-- [ ] Les trois valeurs sont réaffichées à la fin, et pas seulement pendant la saisie.
-
 <details>
 <summary>Corrigé</summary>
 
@@ -106,12 +100,6 @@ nombre auquel vous aurez préalablement ajouté `3.14`.
 
 # Afficher le nombre donné auquel on a préalablement ajouté 3.14
 ```
-
-**Avant d'ouvrir la correction**, vérifiez que :
-
-- [ ] Votre script additionne un **nombre**, pas deux textes collés bout à bout.
-- [ ] Vous avez compris ce que donnerait `input(...) + 3.14` sans conversion.
-- [ ] Le résultat affiché est bien un nombre à virgule.
 
 <details>
 <summary>Corrigé</summary>
