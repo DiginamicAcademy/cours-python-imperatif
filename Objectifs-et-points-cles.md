@@ -327,24 +327,7 @@ Chaque chapitre du support n'en porte plus que le renvoi.
 - `sort()` trie sur place et retourne `None` ; `sorted()` retourne une nouvelle liste.
 - `range()` et les slices partagent la même convention de borne exclue, et `range()` s'affiche avec `list()`.
 
-## 15 - Les tuples
-
-À l'issue de ce chapitre, vous serez capable de :
-
-- **Déclarer** un tuple et **dire** ce qui le distingue d'une liste.
-- **Convertir** une liste en tuple et un tuple en liste.
-- **Distinguer** le tuple, immuable, des objets muables qu'il contient.
-- **Choisir** entre liste et tuple selon la taille de la collection et les opérations prévues.
-
-### Points clés
-
-- Un tuple est une collection ordonnée **immuable** : ni ajout, ni retrait, ni remplacement d'élément.
-- `list()` et `tuple()` convertissent dans un sens comme dans l'autre ; c'est la façon propre de faire évoluer un tuple.
-- L'immuabilité porte sur les **références** du tuple : une liste qu'il contient reste modifiable.
-- Moins de méthodes, mais de meilleures performances : le tuple est le choix par défaut quand la taille est connue.
-- `TypeError: 'tuple' object does not support item assignment` = on a essayé d'écrire dans un tuple.
-
-## 16 - Les boucles
+## 15 - Les boucles
 
 À l'issue de ce chapitre, vous serez capable de :
 
@@ -362,7 +345,7 @@ Chaque chapitre du support n'en porte plus que le renvoi.
 - Une compréhension de liste fabrique une **nouvelle** liste ; compacte n'est pas synonyme de lisible.
 - `any()` = au moins un vrai, `all()` = tous vrais ; les deux se marient très bien aux compréhensions.
 
-## 17 - Les dictionnaires
+## 16 - Les dictionnaires
 
 À l'issue de ce chapitre, vous serez capable de :
 
@@ -379,6 +362,23 @@ Chaque chapitre du support n'en porte plus que le renvoi.
 - Affecter `mon_dict[clé] = valeur` **modifie** une clé existante ou en **crée** une nouvelle ; `del mon_dict[clé]` la supprime.
 - Une boucle `for` parcourt les **clés** par défaut ; `keys()`, `values()` et `items()` donnent les trois autres lectures, et `items()` permet de séparer clé et valeur en deux variables.
 - On trie un dictionnaire en triant la liste de tuples rendue par `items()`, puis en reconvertissant le résultat avec `dict()`.
+
+## 17 - Les tuples
+
+À l'issue de ce chapitre, vous serez capable de :
+
+- **Déclarer** un tuple et **dire** ce qui le distingue d'une liste.
+- **Convertir** une liste en tuple et un tuple en liste.
+- **Distinguer** le tuple, immuable, des objets muables qu'il contient.
+- **Choisir** entre liste et tuple selon la taille de la collection et les opérations prévues.
+
+### Points clés
+
+- Un tuple est une collection ordonnée **immuable** : ni ajout, ni retrait, ni remplacement d'élément.
+- `list()` et `tuple()` convertissent dans un sens comme dans l'autre ; c'est la façon propre de faire évoluer un tuple.
+- L'immuabilité porte sur les **références** du tuple : une liste qu'il contient reste modifiable.
+- Moins de méthodes, mais de meilleures performances : le tuple est le choix par défaut quand la taille est connue.
+- `TypeError: 'tuple' object does not support item assignment` = on a essayé d'écrire dans un tuple.
 
 ## 18 - Les sets
 

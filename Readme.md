@@ -42,9 +42,9 @@ Vous serez capable de :
 | 00.1 | [Deux paradigmes : impératif et objet](00-01-deux-paradigmes-programmation.md) | 12 | [Les modules standards de Python](12-les-modules-standards-de-python.md) |
 | 00.2 | [Introduction à Python](00-02-introduction-a-python.md) | 13 | [Les objets muables et immuables](13-les-objets-muables-et-immuables.md) |
 | 00.3 | [Installation du poste de travail](00-03-installation-du-poste-de-travail.md) | 14 | [Les listes](14-les-listes.md) |
-| 01 | [Les variables](01-les-variables.md) | 15 | [Les tuples](15-les-tuples.md) |
-| 02 | [Les chaînes de caractères](02-les-chaines-de-caracteres.md) | 16 | [Les boucles](16-les-boucles.md) |
-| 03 | [Les nombres](03-les-nombres.md) | 17 | [Les dictionnaires](17-les-dictionnaires.md) |
+| 01 | [Les variables](01-les-variables.md) | 15 | [Les boucles](15-les-boucles.md) |
+| 02 | [Les chaînes de caractères](02-les-chaines-de-caracteres.md) | 16 | [Les dictionnaires](16-les-dictionnaires.md) |
+| 03 | [Les nombres](03-les-nombres.md) | 17 | [Les tuples](17-les-tuples.md) |
 | 04 | [Les booléens](04-les-booleens.md) | 18 | [Les sets](18-les-sets.md) |
 | 05 | [Les affectations](05-les-affectations.md) | 19 | [Les fonctions](19-les-fonctions.md) |
 | 06 | [Les constructeurs de types](06-les-constructeurs-de-types.md) | 20 | [Les arguments flexibles](20-les-arguments-flexibles.md) |

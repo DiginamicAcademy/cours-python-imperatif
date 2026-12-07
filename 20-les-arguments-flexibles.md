@@ -2,6 +2,9 @@
 
 # 20 - Les arguments flexibles
 
+> ⏭️ **Facultatif.** Ce chapitre peut être sauté sans casser la suite : rien de ce qui suit n'en dépend. Il est là pour ceux qui veulent aller plus loin.
+
+
 ## 0. Introduction
 
 Vous savez écrire `add(2, 3)`. Mais que fait-on quand on ne sait pas combien

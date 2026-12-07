@@ -201,10 +201,10 @@ Avant de rendre, vérifiez que :
 | Isoler le projet dans un environnement virtuel | [24 - Les environnements virtuels](../24-les-environnements-virtuels.md) |
 | Importer un module, ou une seule de ses fonctions | [23 - Les modules](../23-les-modules.md) |
 | Découper un texte avec `re.findall` | [23 - Les modules](../23-les-modules.md) |
-| Compter dans un dictionnaire | [17 - Les dictionnaires](../17-les-dictionnaires.md) |
+| Compter dans un dictionnaire | [17 - Les dictionnaires](../16-les-dictionnaires.md) |
 | Intersection de sets | [18 - Les sets](../18-les-sets.md) |
 | Trier, en ordre décroissant | [14 - Les listes](../14-les-listes.md) |
-| Parcourir | [16 - Les boucles](../16-les-boucles.md) |
+| Parcourir | [16 - Les boucles](../15-les-boucles.md) |
 | Partager le travail entre deux fonctions | [19 - Les fonctions](../19-les-fonctions.md) |
 | Tester une valeur manquante | [11 - Les structures conditionnelles](../11-les-structures-conditionnelles.md) |
 | Aligner une sortie lisible | [10 - Formater les chaînes de caractères](../10-formatter-les-chaines-de-caracteres.md) |

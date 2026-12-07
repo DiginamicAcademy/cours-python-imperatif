@@ -1,6 +1,9 @@
-[← Chapitre précédent](17-les-dictionnaires.md) · [Sommaire](Readme.md) · [Chapitre suivant →](19-les-fonctions.md)
+[← Chapitre précédent](17-les-tuples.md) · [Sommaire](Readme.md) · [Chapitre suivant →](19-les-fonctions.md)
 
 # 18 - Les sets
+
+> ⏭️ **Facultatif.** Ce chapitre peut être sauté sans casser la suite : rien de ce qui suit n'en dépend. Il est là pour ceux qui veulent aller plus loin.
+
 
 ## 0. Introduction
 
@@ -137,4 +140,4 @@ Deux particularités de ce jeu de données méritent un arrêt : `True` et `1` 
 
 ---
 
-[← Chapitre précédent](17-les-dictionnaires.md) · [Sommaire](Readme.md) · [Chapitre suivant →](19-les-fonctions.md)
+[← Chapitre précédent](17-les-tuples.md) · [Sommaire](Readme.md) · [Chapitre suivant →](19-les-fonctions.md)

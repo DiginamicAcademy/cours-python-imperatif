@@ -1,4 +1,4 @@
-[← Chapitre précédent](13-les-objets-muables-et-immuables.md) · [Sommaire](Readme.md) · [Chapitre suivant →](15-les-tuples.md)
+[← Chapitre précédent](13-les-objets-muables-et-immuables.md) · [Sommaire](Readme.md) · [Chapitre suivant →](15-les-boucles.md)
 
 # 14 - Les listes
 
@@ -368,4 +368,4 @@ Quatre méthodes du chapitre travaillent ici :
 
 ---
 
-[← Chapitre précédent](13-les-objets-muables-et-immuables.md) · [Sommaire](Readme.md) · [Chapitre suivant →](15-les-tuples.md)
+[← Chapitre précédent](13-les-objets-muables-et-immuables.md) · [Sommaire](Readme.md) · [Chapitre suivant →](15-les-boucles.md)

@@ -60,6 +60,18 @@ def increment(x):
 print(increment(2))
 ```
 
+Une signature peut aussi annoncer ce que la fonction rend, avec une flèche :
+
+```python
+def increment(x: int) -> int:
+    x += 1
+    return x
+```
+
+`-> int` se lit « rend un entier ». C'est de la documentation, pas une contrainte :
+Python n'empêche pas de rendre autre chose. Le chapitre des annotations de type
+y revient en détail.
+
 <a id="19-iii-valeur-de-retour-dune-fonction"></a>
 
 ## III. Valeur de retour d'une fonction
@@ -180,7 +192,7 @@ On voit ici que `variable_local` n'est pas accessible depuis l'espace global, ma
 
 Les fonctions `lambda` ou fonctions anonymes sont des fonctions n'ayant pas de nom et qui sont placées en paramètres d'autres fonctions. Elles sont alors appelées des `callback`.
 
-Les fonctions anonymes sont présentes dans l'exemple de la méthode `filter()` du chapitre sur [les listes](14-les-listes.md), et dans le chapitre pour [trier un dictionnaire](17-les-dictionnaires.md).
+Les fonctions anonymes sont présentes dans l'exemple de la méthode `filter()` du chapitre sur [les listes](14-les-listes.md), et dans le chapitre pour [trier un dictionnaire](16-les-dictionnaires.md).
 
 <a id="19-vii-passage-dun-paramètre-par-référence"></a>
 
@@ -393,7 +405,7 @@ maze = [[8, 1, 1, 1, 1, 0],  # 0
         [1, 1, 1, 0, 1, 0],  # 4      
         [0, 1, 0, 0, 1, 9]]  # 5
 
-def find_maze_exit(m: list[list[int]], x: int, y: int):  
+def find_maze_exit(m: list[list[int]], x: int, y: int) -> None:  
     print("Exploration aux indexs:", x, y)  
   
     if m[y][x] == 9:  
@@ -436,7 +448,7 @@ Le marquage `m[y][x] = -1` est la clé : la case visitée cesse d'être un chem
 ## X. Aller plus loin
 
 - La recherche dichotomique et le parcours d'arborescence de ce chapitre sont deux visages de la même idée : un problème se résout en rappelant la même fonction sur une partie plus petite du problème.
-- La signature `def find_maze_exit(m: list[list[int]], x: int, y: int):` de la correction facultative annonce le chapitre suivant sur les [annotations de type](21-les-annotations-de-type.md) : vous pouvez déjà la lire comme « `m` est une liste de listes d'entiers, `x` et `y` sont des entiers ».
+- La signature `def find_maze_exit(m: list[list[int]], x: int, y: int) -> None:` de la correction facultative annonce le chapitre suivant sur les [annotations de type](21-les-annotations-de-type.md) : vous pouvez déjà la lire comme « `m` est une liste de listes d'entiers, `x` et `y` sont des entiers ».
 
 ---
 

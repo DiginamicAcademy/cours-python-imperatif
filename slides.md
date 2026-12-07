@@ -46,15 +46,15 @@ footer: "![height:20px](assets/Logo-diginamic-color-blk.png)"
 
 | # | Chapitre | # | Chapitre | # | Chapitre |
 |---|---|---|---|---|---|
-| 00.1 | Deux paradigmes | 07 | Interagir avec l'utilisateur | 16 | Les boucles |
-| 00.2 | Introduction à Python | 08 | Méthodes de chaînes | 17 | Les dictionnaires |
+| 00.1 | Deux paradigmes | 07 | Interagir avec l'utilisateur | 16 | Les dictionnaires |
+| 00.2 | Introduction à Python | 08 | Méthodes de chaînes | 17 | Les tuples |
 | 00.3 | Installation du poste | 09 | Opérateurs mathématiques | 18 | Les sets |
 | 01 | Les variables | 10 | Formater les chaînes | 19 | Les fonctions |
 | 02 | Les chaînes de caractères | 11 | Conditions | 20 | Arguments flexibles |
 | 03 | Les nombres | 12 | Modules standards | 21 | Annotations de type |
 | 04 | Les booléens | 13 | Muable et immuable | 22 | Documentation |
 | 05 | Les affectations | 14 | Les listes | 23 | Les modules |
-| 06 | Constructeurs de types | 15 | Les tuples | 24 | Environnements virtuels |
+| 06 | Constructeurs de types | 15 | Les boucles | 24 | Environnements virtuels |
 
 ---
 
@@ -1180,46 +1180,7 @@ Le milieu passe par `len(li) // 2` — **division entière** : `len(li) / 2` do
 
 <!-- _class: lead -->
 
-# 15 - Les tuples
-
-## Des collections ordonnées, mais immuables
-
----
-
-## Définir un tuple
-
-```python
-# Les tuples s'initialisent comme des listes mais en utilisant les parenthèses (optionnelles mais fortement conseillées pour la lisibilité)
-mon_tuple = (1, 2, 3)
-mon_tuple_mix = ("coucou", True, 45, [1, 2, 3])
-```
-
-- Comme une liste : types différents, collections imbriquées, **ordonné** — `mon_tuple[0]` vaut `1`, `mon_tuple[-1]` vaut `3`.
-- Ce qui change est ce que vous avez le droit de faire **après** : ni ajout, ni retrait, ni remplacement — `mon_tuple_mix[1] = 200` lève une `TypeError`.
-
----
-
-## Convertir, et le piège de l'immuabilité
-
-```python
-mon_tuple = (1, 2, 3)
-
-print(list(mon_tuple))  # [1, 2, 3]
-print(tuple([1, 2, 3])) # (1, 2, 3)
-```
-
-```python
-mon_tuple_mix[3][0] = 42 # Pour rappel une liste est un objet muable
-print(mon_tuple_mix)     # ('coucou', True, 45, [42, 2, 3])
-```
-
-Le tuple garantit ses **références**, pas le contenu des objets muables qu'il héberge. Aller-retour en liste, modifier, reconvertir : c'est l'exercice 1 du chapitre.
-
----
-
-<!-- _class: lead -->
-
-# 16 - Les boucles
+# 15 - Les boucles
 
 ## Répéter sans se répéter dans le code
 
@@ -1236,7 +1197,6 @@ Le tuple garantit ses **références**, pas le contenu des objets muables qu'il 
 | `continue` | abandonner le tour en cours |
 | `break` | quitter la boucle entière |
 | compréhensions de listes | produire une nouvelle liste en une ligne |
-| `any()` / `all()` | boucler sur des conditions |
 
 ---
 
@@ -1347,23 +1307,6 @@ Compact ne rime pas avec qualité.
 
 ---
 
-## `any()` et `all()`
-
-```python
-phone = "06 56 26 37 28"
-
-if phone.startswith("06") or phone.startswith("07") or phone.startswith("04"):
-    print("Numéro de téléphone valide")
-
-# En utilisant any()
-if any([phone.startswith("06"), phone.startswith("07"), phone.startswith("04")]):
-    print("Numéro de téléphone valide")
-```
-
-`any()` est vrai dès qu'**un** élément est vrai ; `all()` seulement si **aucun** n'est faux.
-
----
-
 <!-- _class: exercise -->
 
 ## EXERCICE 10 — L'intrus (~3 min)
@@ -1397,7 +1340,7 @@ for name in liste:
 ## EXERCICE 11 — Tous les palindromes sont-ils là ? (~5 min)
 
 ```python
-# A l'aide d'une compréhension de liste et de all() printer une fois True ou False si toutes les chaînes de caractères contenues dans la liste sont des palindromes.
+# A l'aide d'une boucle, printer une seule fois True si toutes les chaînes de la liste sont des palindromes, False sinon.
 
 palindromes = ["kayak", "coloc", "malayalam", "pop", "erre"]
 ```
@@ -1408,7 +1351,7 @@ Un palindrome se lit de la même manière de gauche à droite que de droite à g
 
 <!-- _class: lead -->
 
-# 17 - Les dictionnaires
+# 16 - Les dictionnaires
 
 ## L'association clé - valeur
 
@@ -1549,9 +1492,52 @@ Boucle externe sur les **sites**, boucle interne sur les **utilisateurs**, accum
 
 <!-- _class: lead -->
 
+# 17 - Les tuples
+
+## Des collections ordonnées, mais immuables
+
+*Facultatif : peut être sauté sans casser la suite.*
+
+---
+
+## Définir un tuple
+
+```python
+# Les tuples s'initialisent comme des listes mais en utilisant les parenthèses (optionnelles mais fortement conseillées pour la lisibilité)
+mon_tuple = (1, 2, 3)
+mon_tuple_mix = ("coucou", True, 45, [1, 2, 3])
+```
+
+- Comme une liste : types différents, collections imbriquées, **ordonné** — `mon_tuple[0]` vaut `1`, `mon_tuple[-1]` vaut `3`.
+- Ce qui change est ce que vous avez le droit de faire **après** : ni ajout, ni retrait, ni remplacement — `mon_tuple_mix[1] = 200` lève une `TypeError`.
+
+---
+
+## Convertir, et le piège de l'immuabilité
+
+```python
+mon_tuple = (1, 2, 3)
+
+print(list(mon_tuple))  # [1, 2, 3]
+print(tuple([1, 2, 3])) # (1, 2, 3)
+```
+
+```python
+mon_tuple_mix[3][0] = 42 # Pour rappel une liste est un objet muable
+print(mon_tuple_mix)     # ('coucou', True, 45, [42, 2, 3])
+```
+
+Le tuple garantit ses **références**, pas le contenu des objets muables qu'il héberge. Aller-retour en liste, modifier, reconvertir : c'est l'exercice 1 du chapitre.
+
+---
+
+<!-- _class: lead -->
+
 # 18 - Les sets
 
 ## Des ensembles de valeurs uniques
+
+*Facultatif : peut être sauté sans casser la suite.*
 
 ---
 
@@ -1623,13 +1609,15 @@ Une **méthode de set** par question, pas une boucle — et les trois résultats
 ## Le mot clé `return`
 
 ```python
-def increment(x):
+def increment(x: int) -> int:
     x += 1
     return x
     print("Je ne serai jamais éxécuté :(")
 
 print(increment(2))
 ```
+
+`-> int` annonce ce que la fonction rend. C'est une annotation, pas une contrainte.
 
 Une fonction retourne **toujours** quelque chose : sans `return`, elle retourne `None` — la valeur du rien en Python.
 
@@ -1690,6 +1678,8 @@ La fonction **retourne** une valeur, elle ne se contente pas de la printer ; le
 # 20 - Les arguments flexibles
 
 ## `*args` et `**kwargs`
+
+*Facultatif : peut être sauté sans casser la suite.*
 
 ---
 
