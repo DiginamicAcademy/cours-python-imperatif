@@ -16,6 +16,16 @@ style: |
   section.statement {text-align: center}
   section.exercise {border-top: 10px solid #4a90d9}
   section.correction {border-top: 10px solid #67b26f}
+  section.synthese {border-top: 10px solid #8393f0}
+  section.synthese .synthese-label {
+    position: absolute;
+    top: 1.1em;
+    right: 2.4em;
+    margin: 0;
+    font-size: 0.55em;
+    letter-spacing: 0.22em;
+    color: #8393f0;
+  }
 paginate: true
 header: "Python impératif — les fondamentaux"
 footer: "![height:20px](assets/Logo-diginamic-color-blk.png)"
@@ -491,6 +501,10 @@ print(type(nombre_entier))
 
 ---
 
+<!-- _class: synthese -->
+
+<div class="synthese-label">SYNTHÈSE</div>
+
 ## Ce que vous savez des types
 
 - Quatre types de base : `int`, `float`, `str`, `bool`, et leurs conversions.
@@ -510,13 +524,13 @@ print(type(nombre_entier))
 
 ## La fonction `input()`
 
+Poser une question, stocker la réponse dans une variable : la saisie arrive
+toujours sous forme de chaîne de caractères.
+
 ```python
 input(prompt='') -> str
 ```
 
-- **A.** Poser une question, stocker la réponse dans une variable.
-- **B. Le piège :** une saisie est **toujours** une chaîne de caractères.
-- La flèche annonce ce que la fonction renvoie : `str`, une chaîne. C'est le format de la documentation Python, vous le retrouverez partout.
 - Ce que l'utilisateur tape n'est jamais un nombre : il faut le **convertir** explicitement.
 - C'est le chapitre 06 qui fournit la clé : `int()`, `float()`.
 
@@ -1577,6 +1591,10 @@ Une **méthode de set** par question, pas une boucle — et les trois résultats
 
 ---
 
+<!-- _class: synthese -->
+
+<div class="synthese-label">SYNTHÈSE</div>
+
 ## Ce que vous savez des collections
 
 - Quatre conteneurs : liste, tuple, dictionnaire, set, chacun avec son usage.
@@ -1812,6 +1830,10 @@ def addition(a: Nombre, b: Nombre) -> Nombre:
 Un exemple par famille dans le chapitre — les annotations se lisent au-dessus du code qu'elles décrivent.
 
 ---
+
+<!-- _class: synthese -->
+
+<div class="synthese-label">SYNTHÈSE</div>
 
 ## Ce que vous savez de la logique
 
