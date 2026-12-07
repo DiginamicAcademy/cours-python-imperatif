@@ -2,22 +2,12 @@
 
 # 00.3 - Installation du poste de travail
 
-## Objectifs
-
 On équipe la machine une bonne fois pour toutes : Python pour exécuter du code,
 Git pour récupérer et versionner le travail, VS Code pour l'écrire, et un
 notebook pour consigner ses notes exécutables. Prévoyez un moment calme : une
 installation bâclée se paie pendant tout le parcours.
 
-À l'issue de ce chapitre, vous serez capable de :
-
-- **Installer** Python en l'inscrivant dans les variables d'environnement.
-- **Vérifier** depuis un terminal que l'interpréteur est accessible et qu'il répond.
-- **Configurer** VS Code avec l'extension Python et un formateur automatique.
-- **Exécuter** un premier script, puis le lancer en mode débogage avec un point d'arrêt.
-- **Préparer** un espace de notes exécutables et un dossier de travail versionné.
-
-> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
+> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#003---installation-du-poste-de-travail) · [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. Installer Python
 
@@ -141,15 +131,6 @@ essaiables.
 
 1. Ouvrez un terminal et placez-vous dans le dossier `Python` nouvellement créé.
 2. Lancez un `git clone` avec l'URL du dépôt du cours que vous avez reçue : c'est par ce dépôt que le support et les exercices vous sont fournis, et c'est là que vous reprendrez votre travail d'une session à l'autre.
-
-## Points clés
-
-- **Cochez « Add Python to PATH »** : c'est la case qui rend la commande `python` disponible partout.
-- On vérifie une installation avec `python --version` (Windows) ou `python3 --version` (macOS, Linux).
-- VS Code + extension Python + Black Formatter = écrire, exécuter et formater sans y penser.
-- Un **point d'arrêt** et le mode debug remplacent des heures de `print()` pour comprendre un programme.
-- Un environnement virtuel par projet isolera plus tard vos dépendances ; l'installation globale suffit pour ce cours.
-- Notes exécutables et dépôt cloné : votre travail doit survivre à la séance et se retrouver.
 
 ---
 

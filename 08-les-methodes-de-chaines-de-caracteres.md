@@ -2,22 +2,11 @@
 
 # 08 - Les méthodes de chaînes de caractères
 
-## Objectifs
-
 Une chaîne sait faire beaucoup plus que se laisser afficher : elle se met en casse,
 se découpe, se cherche, se compte. C'est votre premier contact avec les méthodes
 portées par un objet — et l'atelier qui suit va vous le faire prendre aux doigts.
 
-À l'issue de ce chapitre, vous serez capable de :
-
-- **Transformer** la casse d'une chaîne avec `upper()`, `lower()`, `capitalize()`, `title()`.
-- **Remplacer** et **nettoyer** une chaîne avec `replace()`, `strip()`, `rstrip()`, `lstrip()`.
-- **Découper** une chaîne avec `split()` et **reconstruire** une chaîne avec `join()`.
-- **Contrôler** le contenu d'une chaîne avec `islower()`, `isupper()`, `isdigit()`, `startswith()`, `endswith()`.
-- **Chercher** et **compter** des occurrences avec `find()`, `rfind()`, `index()`, `count()`.
-- **Consulter** l'aide en ligne d'une méthode avec `help()`.
-
-> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
+> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#08---les-méthodes-de-chaînes-de-caractères) · [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. Les méthodes liées à la casse
 
@@ -364,19 +353,6 @@ des `!` et des `?`. Ces limites sont normales : elles se règlent avec les cond
 les boucles des chapitres suivants.
 
 </details>
-
-## Points clés
-
-- Les méthodes de chaîne s'écrivent `chaine.methode()` et **renvoient une nouvelle
-  chaîne** : l'originale n'est jamais modifiée.
-- Casse : `upper()`, `lower()`, `capitalize()`, `title()`.
-- Nettoyage : `replace()`, `strip()`, `lstrip()`, `rstrip()`.
-- Découpage : `split()` chaîne → liste ; `join()` liste de chaînes → chaîne.
-- Contrôle : `islower()`, `isupper()`, `isdigit()`, `startswith()`, `endswith()`.
-- Recherche et comptage : `count()`, `find()` / `rfind()` (renvoient `-1`), `index()`
-  (lève une erreur).
-- Presque toutes **respectent la casse** : c'est la source n° 1 des « ça marche pas ».
-- `help('str.nom_de_methode')` répond plus vite et mieux qu'un moteur de recherche.
 
 ---
 

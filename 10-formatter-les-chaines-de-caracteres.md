@@ -2,26 +2,13 @@
 
 # 10 - Formatter les chaînes de caractères
 
-## Objectifs
-
 Afficher `"Résultat : 42"` ne se fait pas de la même main qu'afficher
 `"Résultat : " + str(42)`. Le premier écrit un **modèle** où la valeur vient se
 glisser ; le second empile des morceaux et compte sur vous pour les bonnes
 conversions. Ce chapitre présente les cinq façons de faire, de la plus utilisée
 à la plus artisanale.
 
-À l'issue de ce chapitre, vous serez capable de :
-
-- **Injecter** une variable, et même une expression, dans une chaîne avec une f-string.
-- **Réutiliser** une chaîne préparée grâce à la méthode `format()`.
-- **Formater** une valeur : combler avec des zéros, écrire une date, tronquer.
-- **Reconnaître** les écritures plus anciennes (`%` et `+`) et dire quand elles restent utiles.
-
-> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
-
-> 📌 Ce chapitre est présenté dans l'**ordre décroissant d'utilisation** : on
-> commence par ce que vous écrirez tout le temps, et on finit par ce que vous
-> croiserez dans du code ancien.
+> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#10---formatter-les-chaînes-de-caractères) · [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. Injecter des variables avec les f-strings
 
@@ -216,14 +203,6 @@ Trois mécanismes du chapitre sont mobilisés d'un coup :
 **Sur le mois en anglais.** L'abréviation renvoyée par `%b` dépend de la locale configurée sur la machine. Par défaut, Python n'applique pas la locale système : le mois sort donc en anglais (`May`), ce qui est exactement ce que l'énoncé attend. Si vous localizez votre environnement, la sortie changera — ce n'est pas une erreur de votre code.
 
 </details>
-
-## Points clés
-
-- La f-string (`f"...{variable}..."`) est la méthode à privilégier depuis Python 3.7 : elle accepte des expressions et n'exige aucune conversion manuelle.
-- `format()` sert quand le **modèle existe avant les valeurs** : on prépare la chaîne, on la remplit plus tard.
-- Un formatage s'écrit après un deux-points : `:04d` pour combler, `:%d/%m/%Y` pour une date, `:.35` pour tronquer.
-- `%` et `+` restent à reconnaître : la première est héritée du C, la seconde oblige à convertir chaque valeur avec `str()`.
-- Une chaîne est immuable : `capitalize()` et les options de formatage produisent une **nouvelle** chaîne.
 
 ---
 

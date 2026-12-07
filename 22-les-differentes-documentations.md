@@ -2,21 +2,12 @@
 
 # 22 - Les différentes documentations
 
-## Objectifs
-
 Un code qui marche ne suffit pas : il faut qu'il se lise, par votre futur vous
 comme par le collègue qui le reprendra. Il existe plusieurs niveaux de
 documentation en Python, du commentaire posé sur une ligne jusqu'au document
 généré tout seul à partir du fichier source. Ce chapitre les range.
 
-À l'issue de ce chapitre, vous serez capable de :
-
-- **Distinguer** un commentaire d'une docstring, et dire qui lit chacun d'eux.
-- **Écrire** une docstring de fonction exploitable par une génération automatique de documentation.
-- **Placer** la documentation d'un module, d'une classe et d'une variable au bon endroit.
-- **Reconnaître** une structure de fichier documentée dans un projet professionnel.
-
-> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
+> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#22---les-différentes-documentations) · [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. La documentation en Python
 
@@ -213,15 +204,6 @@ def calcul...
 ```
 
 Ce gabarit est un modèle de début de fichier, pas un programme : la ligne `def calcul...` marque l'emplacement où l'écrivain du fichier déclarera ses fonctions, et les `${...}` sont des champs à remplacer (ou à remplir automatiquement par l'éditeur) à la création de chaque fichier.
-
-## Points clés
-
-- Un commentaire s'adresse à qui **lit le code** ; il ne participe pas à la documentation générée automatiquement.
-- Une docstring est une **chaîne placée dans le code source** — en tête de module, sous la signature d'une fonction, sous l'en-tête d'une classe — et elle sert à la documentation automatique.
-- Une docstring de fonction complète annonce les `Args`, le `Returns` et les `Raises`.
-- Une variable peu évidente se documente d'un commentaire en fin de ligne, à côté de son annotation de type.
-- Les annotations de type documentent sans être de la documentation explicite : elles indiquent le type attendu, pas l'intention.
-- Un gabarit de fichier (nom du projet, auteur, date, zones d'imports et de variables) se remplit à la création du fichier.
 
 ---
 

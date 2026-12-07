@@ -2,22 +2,13 @@
 
 # 21 - Les annotations de type
 
-## Objectifs
-
 Python ne demande jamais « quel type est cette variable ? » avant de l'exécuter.
 Les annotations de type consistent à le lui dire quand même, pour que l'éditeur
 et vos collègues le sachent avant le premier appel. Ce chapitre n'ajoute aucune
 notion nouvelle à manipuler : seulement une manière d'écrire ce que l'on sait
 déjà.
 
-À l'issue de ce chapitre, vous serez capable de :
-
-- **Expliquer** ce qu'une annotation de type change — et ce qu'elle ne change pas — à l'exécution d'un programme.
-- **Annoter** une variable, un paramètre et une valeur de retour.
-- **Annoncer** plusieurs types possibles pour une même valeur.
-- **Annoter** des collections et des objets de classe.
-
-> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
+> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#21---les-annotations-de-type) · [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. Introduction
 
@@ -147,14 +138,6 @@ def creer_personne(nom: str, age: int) -> Personne:
 ```
 
 La classe n'est pas encore étudiée dans ce cours : l'exemple sert seulement à montrer qu'un nom de classe est une annotation comme une autre. Vous le retrouverez en détail dans le cours consacré à la programmation orientée objet.
-
-## Points clés
-
-- Une annotation de type est **facultative et sans effet à l'exécution** : elle documente et arme les outils, elle ne corrige rien par elle-même.
-- Elle se place sur les variables (`x: int = 4`), les paramètres (`a: int`) et la valeur de retour (`-> int`).
-- Depuis Python 3.10, `int | str` annonce « l'un ou l'autre », sans passer par `Union` ; on peut donner un nom à ce couple (`Nombre = int | float`).
-- Une collection annotée indique aussi son contenu : `List[int]`, `Tuple[float, float]`, `Dict[str, str]` — ou leurs équivalents en minuscules `list[int]`, `tuple[...]`, `dict[...]`.
-- `Optional[str]` annonce « une chaîne, ou `None` » ; `-> None` annonce une fonction qui ne retourne rien d'exploitable.
 
 ---
 

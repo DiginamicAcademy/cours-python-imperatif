@@ -2,19 +2,11 @@
 
 # 03 - Les nombres
 
-## Objectifs
-
 Deux types suffisent pour commencer à compter : les entiers et les nombres à
 virgule. Les pièges ne sont pas dans l'écriture, mais dans ce que le second ne
 sait pas faire.
 
-À l'issue de ce chapitre, vous serez capable de :
-
-- **Écrire** un entier positif ou négatif, et **utiliser** les `_` comme séparateurs de lisibilité.
-- **Écrire** un nombre décimal (*flottant*) avec un point.
-- **Distinguer** `int` et `float`, et savoir laquelle des deux écritures votre programme a retenue.
-
-> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
+> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#03---les-nombres) · [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. Les nombres entiers — `int`
 
@@ -91,17 +83,6 @@ déterminera ce que vous pourrez faire du nombre.
 > opérations décimales simples donnent donc des résultats inattendus en fin de
 > nombre. Ce n'est pas un bug de Python : c'est la représentation elle-même. On ne
 > compare donc pas deux flottants avec un `==` sans précaution.
-
-## Points clés
-
-- Deux types pour les nombres : **`int`** pour les entiers, **`float`** pour les
-  décimaux.
-- La taille d'un `int` en Python dépend de la **mémoire disponible**, pas d'une
-  limite de 32 ou 64 bits.
-- Les **underscores** `_` dans un nombre sont ignorés : ils servent uniquement à
-  l'œil.
-- Un flottant s'écrit avec un **point** ; `-23.0` est un `float`, `-23` est un `int`.
-- Un `float` est une approximation binaire : on ne le compare pas à l'égalité stricte.
 
 ---
 

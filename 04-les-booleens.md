@@ -2,20 +2,11 @@
 
 # 04 - Les booléens
 
-## Objectifs
-
 Une valeur qui ne peut être que vraie ou fausse semble trop simple pour être
 utile. En réalité, tout le programme en dépend : ce sont les booléens qui
 décident, et ils se cachent dans des endroits surprenants.
 
-À l'issue de ce chapitre, vous serez capable de :
-
-- **Écrire** les deux seules valeurs booléennes de Python.
-- **Expliquer** pourquoi `bool` est une sous-classe de `int` et ce que ça implique.
-- **Utiliser** la fonction `bool()` pour déterminer la « véracité » d'une valeur.
-- **Retenir** quelles valeurs sont considérées fausses dans chaque type.
-
-> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
+> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#04---les-booléens) · [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. Deux valeurs, et pas une de plus
 
@@ -89,15 +80,6 @@ contient qui compte.
 Retenez cette table, car elle commande les conditions : une chaîne lue au clavier
 vide, une liste sans élément et un zéro se testeront tous les trois de la même
 façon.
-
-## Points clés
-
-- Un booléen vaut `True` ou `False`, **avec une majuscule** ; ce sont des mots réservés.
-- `bool` est une **sous-classe de `int`** : `True` vaut `1`, `False` vaut `0`.
-- Le transtypage implicite autorise `True + 3`, qui donne `4`.
-- `bool(valeur)` répond vrai ou faux : **le vide et le zéro sont faux**, tout le
-  reste est vrai.
-- `bool([0])` est `True` : c'est le **contenant** qui est jugé, pas le contenu.
 
 ---
 

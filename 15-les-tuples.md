@@ -2,21 +2,12 @@
 
 # 15 - Les tuples
 
-## Objectifs
-
 Une liste qui refuse qu'on la modifie, cela paraît inutile. C'est au contraire
 la structure la plus sûre du langage : impossible d'ajouter, d'oublier, de
 trier de travers. Et Python la récompense — un tuple va plus vite qu'une liste à
 contenu identique.
 
-À l'issue de ce chapitre, vous serez capable de :
-
-- **Déclarer** un tuple et **dire** ce qui le distingue d'une liste.
-- **Convertir** une liste en tuple et un tuple en liste.
-- **Distinguer** le tuple, immuable, des objets muables qu'il contient.
-- **Choisir** entre liste et tuple selon la taille de la collection et les opérations prévues.
-
-> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
+> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#15---les-tuples) · [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. Définir un tuple
 
@@ -182,14 +173,6 @@ print("Temps de création du tuple :", temps_tuple)
 Ce que l'on vérifie alors, et qui est stable, c'est l'affirmation du chapitre : à contenu égal, un tuple se crée plus vite et occupe moins de mémoire qu'une liste — Python n'a pas à prévoir de place pour des ajouts futurs.
 
 </details>
-
-## Points clés
-
-- Un tuple est une collection ordonnée **immuable** : ni ajout, ni retrait, ni remplacement d'élément.
-- `list()` et `tuple()` convertissent dans un sens comme dans l'autre ; c'est la façon propre de faire évoluer un tuple.
-- L'immuabilité porte sur les **références** du tuple : une liste qu'il contient reste modifiable.
-- Moins de méthodes, mais de meilleures performances : le tuple est le choix par défaut quand la taille est connue.
-- `TypeError: 'tuple' object does not support item assignment` = on a essayé d'écrire dans un tuple.
 
 ---
 

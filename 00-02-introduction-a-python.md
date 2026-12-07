@@ -2,20 +2,12 @@
 
 # 00.2 - Introduction à Python
 
-## Objectifs
-
 Avant d'écrire la première ligne, savoir ce qu'on manipule : un langage
 interprété, lu par un humain avant de l'être par la machine. Ce chapitre ne
 contient aucun exercice : lisez-le, et installez votre poste de travail dans le
 chapitre suivant.
 
-À l'issue de ce chapitre, vous serez capable de :
-
-- **Expliquer** ce que signifie « langage interprété » et ce qui le distingue d'un langage compilé.
-- **Citer** les atouts de Python qui en font un langage adapté aux débutants.
-- **Situer** les domaines d'utilisation de Python et les bibliothèques associées.
-
-> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
+> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#002---introduction-à-python) · [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. Un langage interprété
 
@@ -70,14 +62,6 @@ et dans tous les projets.
 
 Un travail pratique clos le cours : il mobilise l'ensemble de ces briques sur un
 jeu de données réel. Il est noté, son corrigé n'est donc pas publié avec le support.
-
-## Points clés
-
-- Python est **interprété** : le code est exécuté ligne par ligne, sans compilation préalable.
-- Sa **syntaxe lisible** et sa communauté en font un langage adapté aux débutants.
-- Il est **polyvalent** et **multiplateforme**, avec un écosystème de bibliothèques très riche.
-- Son essai récent vient surtout de la donnée et de l'IA, mais son usage courant reste le script et l'automatisation.
-- Le programme de ces deux jours : les briques impératives universelles, puis les réflexes de professionnalisation.
 
 ---
 

@@ -2,20 +2,10 @@
 
 # 01 - Les variables
 
-## Objectifs
-
 Une variable, c'est une étiquette collée sur une valeur. Toute la programmation
 tient presque dans cette image : on range, on retrouve, on remplace.
 
-À l'issue de ce chapitre, vous serez capable de :
-
-- **Créer** une variable et **réutiliser** sa valeur dans une expression.
-- **Décrire** les quatre étapes du cycle de vie d'une variable en Python.
-- **Appliquer** les règles de nommage imposées par le langage et la convention `snake_case`.
-- **Vérifier** qu'un nom n'est pas réservé par le langage avec le module `keyword`.
-- **Reconnaître** qu'une variable Python est un objet, et le voir dans le code.
-
-> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
+> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#01---les-variables) · [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. Ce que fait une variable
 
@@ -204,19 +194,6 @@ affecté à `var_2` n'a aucune incidence sur la validité du nom.
 - La liste des mots réservés change d'une version de Python à l'autre : comparez
   `print(keyword.kwlist)` sur votre machine avec la documentation officielle de
   votre version.
-
-## Points clés
-
-- Une variable **stocke une valeur pour la réutiliser** ; son nom est une
-  étiquette, pas une boîte.
-- Cycle de vie : **déclaration, affectation, lecture, suppression automatique**
-  par le ramasse-miettes.
-- Python pratique le **typage dynamique** : le type est déduit de la valeur, jamais
-  écrit.
-- Un nom de variable : pas de chiffre au départ, pas d'espace, que des caractères
-  alphanumériques et `_`, et jamais un mot réservé (`keyword.kwlist` pour vérifier).
-- Convention Python : **`snake_case`**.
-- **Toute variable est un objet** : on peut lui appliquer des méthodes.
 
 ---
 

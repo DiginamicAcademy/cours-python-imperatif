@@ -2,21 +2,12 @@
 
 # 09 - Les opérateurs mathématiques
 
-## Objectifs
-
 Vous savez ranger une valeur dans une variable et la retoucher avec une méthode
 de chaîne. Il manque le calcul : additionner, comparer, et se demander si
 quelque chose « est dedans ». Voici les sept opérateurs arithmétiques de Python
 et quelques-uns de leurs cousins.
 
-À l'issue de ce chapitre, vous serez capable de :
-
-- **Calculer** avec les sept opérateurs arithmétiques, y compris modulo et division entière.
-- **Appeler** une fonction d'une bibliothèque standard comme `math`.
-- **Mettre à jour** une variable avec les assignations composées (`+=`, `*=`…).
-- **Comparer** deux valeurs et **tester** l'appartenance d'un élément à une collection.
-
-> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
+> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#09---les-opérateurs-mathématiques) · [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. Les opérateurs de base
 
@@ -325,14 +316,6 @@ print(10 not in [2, 4, 6, 8])  # True
 ```
 
 </details>
-
-## Points clés
-
-- Sept opérateurs arithmétiques : `+` `-` `/` `*` `%` `//` `**` — dont deux posent des questions différentes d'une simple division.
-- Une bibliothèque standard comme `math` s'importe puis s'appelle avec un point : `math.sqrt()`.
-- Les assignations composées (`+=`, `-=`, `*=`, `/=`, `%=`) mettent une variable à jour à partir d'elle-même ; `x++` n'existe pas en Python.
-- Comparer s'écrit `==`, assigner s'écrit `=`, et `is` ne compare pas la valeur mais l'objet.
-- `in` / `not in` testent l'appartenance d'un élément à une chaîne ou à une collection.
 
 ---
 

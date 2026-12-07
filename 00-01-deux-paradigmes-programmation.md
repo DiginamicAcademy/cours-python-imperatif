@@ -2,21 +2,12 @@
 
 # 00.1 - Deux paradigmes : impératif et objet
 
-## Objectifs
-
 Ce cours enseigne la programmation impérative en Python. Et pourtant, il est
 question d'« objet » dès la première page. Pourquoi ? Parce qu'en Python, tout
 — ou presque — est objet. Pas de panique : on pose ici seulement les mots,
 les concepts reviendront pas à pas.
 
-À l'issue de ce chapitre, vous serez capable de :
-
-- **Définir** la programmation impérative et ce qu'on entend par « état d'un programme ».
-- **Opposer** programmation impérative et programmation déclarative.
-- **Expliquer** ce qu'est un objet et ce qu'il apporte par rapport à une simple suite d'instructions.
-- **Justifier** pourquoi un cours de Python « impératif » parle quand même d'objets.
-
-> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
+> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#001---deux-paradigmes -impératif-et-objet) · [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. La programmation impérative
 
@@ -109,17 +100,6 @@ le document qui fixe les conventions d'écriture du code Python) :
 <https://peps.python.org/pep-0008/>. Vous n'avez pas à la mémoriser. Gardez
 seulement l'idée qu'il existe une manière attendue d'écrire du Python, et que les
 outils de l'écosystème la vérifient pour vous.
-
-## Points clés
-
-- **Impératif = les étapes.** On décrit une séquence d'instructions qui modifie
-  l'état du programme, dans l'ordre.
-- **Déclaratif = le résultat.** On dit ce qu'on veut obtenir, la machine choisit
-  comment.
-- Un **objet** rassemble des variables (caractéristiques) et des fonctions
-  (actions) dans un même bloc cohérent.
-- En Python, **tout est objet** : on manipule des objets dès la première variable.
-- Il existe une manière attendue d'écrire du Python : la **PEP 8**.
 
 ---
 

@@ -2,22 +2,13 @@
 
 # 11 - Les structures conditionnelles
 
-## Objectifs
-
 Jusqu'ici, vos scripts lisaient leurs instructions de haut en bas, sans jamais
 bifurquer. Une condition, c'est la première bifurcation : on teste quelque
 chose, et on n'exécute du code **que** si le test passe. Tout le reste du
 chapitre est une affaire de détails — l'ordre des branches, l'indentation, et
 la place des gardes.
 
-À l'issue de ce chapitre, vous serez capable de :
-
-- **Écrire** une branche `if`, `elif`, `else` et **prévoir** laquelle sera exécutée.
-- **Respecter** le rôle de l'indentation, qui délimite les blocs en Python.
-- **Composer** des tests complexes avec `and`, `or`, `^` et `not`.
-- **Utiliser** le `match case`, y compris avec des motifs et des conditions gardes.
-
-> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
+> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#11---les-structures-conditionnelles) · [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. Une condition, des branches
 
@@ -339,14 +330,6 @@ Le motif `[r, g, b]` n'attrape que les couleurs à trois composantes, `[r, g, b,
 Vérification avec les sept couleurs proposées, dans l'ordre : `(12, 72, 89)` → `RGB` ; `(23, 77, 200, 1)` → `RGBA` ; `(0, 0, 0)` → `RGB de couleur noire` ; `(123, 123, 67, 1)` → `RGBA` ; `(255, 255, 255, 0)` → `RGBA`, car un alpha nul ne donne pas la priorité « blanche » ; `(255, 255, 255, 1)` → `RGBA de couleur blanche` ; `(0, 0, 0, 0)` → `RGBA`. On retrouve bien la ligne attendue.
 
 </details>
-
-## Points clés
-
-- Une condition ne peut exécuter qu'une seule branche, et les branches sont testées **dans l'ordre** : la plus restrictive passe en premier.
-- L'indentation remplace les accolades : sans décalage, il n'y a pas de bloc (`IndentationError`).
-- `and`, `or`, `^`, `not` composent les tests ; `or` reste vrai quand les deux le sont, `^` exige qu'un seul le soit.
-- Le `match case` compare des **motifs** (une forme, une longueur), et ses gardes `if` doivent précéder le cas général.
-- `break` n'est pas nécessaire entre deux `case` : on ne « tombe » jamais du cas précédent dans le suivant.
 
 ---
 

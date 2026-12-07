@@ -2,20 +2,10 @@
 
 # 02 - Les chaînes de caractères
 
-## Objectifs
-
 Écrire du texte en code, c'est choisir comment on le délimite, comment on passe à
 la ligne et comment on écrit un anti-slash sans que le langage y voie un ordre.
 
-À l'issue de ce chapitre, vous serez capable de :
-
-- **Écrire** une chaîne de caractères en simple ou en double quote, et **justifier** ce choix.
-- **Échapper** un caractère qui autrement aurait une signification pour le langage.
-- **Écrire** une chaîne s'étendant sur plusieurs lignes.
-- **Utiliser** les caractères spéciaux `\n`, `\t` et `\b`.
-- **Neutraliser** les anti-slashs d'un chemin Windows avec une chaîne brute (*raw string*).
-
-> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
+> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#02---les-chaînes-de-caractères) · [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. Délimiter une chaîne
 
@@ -125,18 +115,6 @@ print(pathraw)
 
 La première ligne est l'écriture classique : chaque `\` doit être échappé par un
 `\`. La seconde, plus lisible, est la chaîne brute : le texte est écrit tel quel.
-
-## Points clés
-
-- `''` et `""` décrivent la même chose : préférez les **doubles quotes**, qui
-  évitent d'échapper les apostrophes.
-- Les **triples quotes** `"""…"""` ou `'''…'''` écrivent une chaîne multilignes en
-  conservant la mise en forme.
-- `\n`, `\t`, `\b` sont des caractères spéciaux : le `\` **échappe** le caractère
-  suivant.
-- Un `r"…"` rend les anti-slashs **littéraux** : c'est la chaîne brute, précieuse
-  pour les chemins Windows et les expressions régulières.
-- Pour écrire un anti-slash dans une chaîne normale, on écrit `\\`.
 
 ---
 

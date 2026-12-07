@@ -2,22 +2,13 @@
 
 # 12 - Les modules standards de Python
 
-## Objectifs
-
 Vous avez déjà appelé `math.sqrt()` et `input()` sans jamais écrire ces
 fonctions. Elles vivent dans des **modules** : des fichiers Python que l'on
 importe au lieu de les réécrire. Ce chapitre ouvre la bibliothèque livrée avec
 Python — celle qu'on télécharge jamais, mais qu'on oublie souvent d'aller
 regarder.
 
-À l'issue de ce chapitre, vous serez capable de :
-
-- **Définir** ce qu'est un module et d'où viennent les fonctions déjà disponibles.
-- **Importer** un module de plusieurs façons et **choisir** la bonne.
-- **Manipuler** l'arborescence et les fichiers avec `os` puis `pathlib`.
-- **Explorer** un module inconnu avec `dir()`, et **créer** son propre module.
-
-> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
+> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#12---les-modules-standards-de-python) · [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. Ce qu'est un module
 
@@ -286,14 +277,6 @@ Ce corrigé réunit trois chapitres :
 Les fichiers de préparation portent l'extension `.xyz` pour l'un d'eux : il doit terminer dans `Divers`, ce qui prouve que le `case _` travaille.
 
 </details>
-
-## Points clés
-
-- Un module est un fichier Python contenant des fonctions ; la bibliothèque standard est installée avec Python, rien à télécharger.
-- `import random as rd` renomme, `from random import randint` isole une fonction — et expose à l'écraser par une variable du même nom. La forme explicite `random.randint()` reste la bonne pratique.
-- `pathlib.Path` remplace avantageusement `os.path` : un chemin est un objet, pas une chaîne, et `/` construit les chemins sur tous les systèmes.
-- `dir()` liste ce qu'un module contient, `help()` documente une fonction précise.
-- Un simple `.py` devient un module importable — à condition de ne pas lui donner le nom d'un module standard.
 
 ---
 

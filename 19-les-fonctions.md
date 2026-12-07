@@ -2,22 +2,12 @@
 
 # 19 - Les fonctions
 
-## Objectifs
-
 Jusqu'ici vous donniez vos instructions à l'ordinateur, ligne par ligne. Une
 fonction, c'est un morceau de code que vous nommez une fois pour l'appeler
 autant de fois que vous voulez — et que vous pouvez oublier une fois écrit.
 Tout le reste du cours, et tout programme un peu honnête, repose dessus.
 
-À l'issue de ce chapitre, vous serez capable de :
-
-- **Distinguer** la définition d'une fonction et son appel.
-- **Utiliser** `return` et dire ce que retourne une fonction qui n'en contient pas.
-- **Déclarer** des paramètres obligatoires et des paramètres par défaut, dans le bon ordre.
-- **Expliquer** ce que l'espace local d'une fonction voit de l'espace global, et l'inverse.
-- **Écrire** une fonction récursive à partir d'un exemple.
-
-> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
+> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#19---les-fonctions) · [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. Définitions
 
@@ -412,15 +402,6 @@ Le marquage `m[y][x] = -1` est la clé : la case visitée cesse d'être un chem
 
 - La recherche dichotomique et le parcours d'arborescence de ce chapitre sont deux visages de la même idée : un problème se résout en rappelant la même fonction sur une partie plus petite du problème.
 - La signature `def find_maze_exit(m: list[list[int]], x: int, y: int):` de la correction facultative annonce le chapitre suivant sur les [annotations de type](21-les-annotations-de-type.md) : vous pouvez déjà la lire comme « `m` est une liste de listes d'entiers, `x` et `y` sont des entiers ».
-
-## Points clés
-
-- Une fonction se **définit** avant d'être **appelée** ; l'interpréteur lit le script de haut en bas.
-- `return` renvoie une valeur **et sort** de la fonction : le code placé après n'est jamais exécuté.
-- Sans `return`, une fonction retourne quand même quelque chose : `None`.
-- Les paramètres par défaut se déclarent **après** les paramètres obligatoires.
-- L'espace local voit l'espace global, l'inverse est faux — mais un objet muable de l'espace global reste modifiable depuis la fonction.
-- Une fonction récursive s'appelle elle-même et a besoin d'un cas d'arrêt, sinon elle tourne jusqu'à l'épuisement.
 
 ---
 

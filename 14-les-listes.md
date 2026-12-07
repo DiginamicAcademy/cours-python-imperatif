@@ -2,22 +2,13 @@
 
 # 14 - Les listes
 
-## Objectifs
-
 Une variable ne peut ranger qu'une valeur. Dès qu'un programme doit tenir une
 commande, une liste de notes ou un panier, il lui faut un contenant : la liste.
 Vous en avez déjà écrit sans le savoir — `"coucou".split()` en produit une. Ici,
 on apprend à la remplir, la vider, la découper, sans se faire surprendre par
 les index.
 
-À l'issue de ce chapitre, vous serez capable de :
-
-- **Déclarer** une liste et **accéder** à un élément par son index, y compris négatif.
-- **Ajouter** et **retirer** des éléments avec `append()`, `extend()`, `insert()`, `remove()`, `pop()`.
-- **Découper** une liste avec une slice, bornes omises et pas compris.
-- **Exploiter** une liste avec `len()`, `index()`, `count()`, `sort()`, `filter()` et une `range`.
-
-> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
+> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#14---les-listes) · [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. Ce qu'est une liste
 
@@ -349,15 +340,6 @@ Quatre méthodes du chapitre travaillent ici :
 **Note sur le nom de la variable.** La correction d'origine écrivait `filter = filter(...)`. Cela fonctionne, mais **écrase** la fonction `filter()` pour tout le reste du script : un second filtrage plus bas échouerait sans raison apparente. C'est exactement le piège signalé au chapitre des modules à propos des imports — on nomme la variable `filtre`.
 
 </details>
-
-## Points clés
-
-- Une liste est **ordonnée** (index de `0` au dernier) et **muable** : les méthodes la modifient en place.
-- Ajouter : `append()` en fin, `extend()` plusieurs d'un coup, `insert(index, valeur)` à une position précise.
-- Retirer : `remove(valeur)` sur la première occurrence trouvée, `pop(index)` par position — et `pop()` retourne ce qu'il retire.
-- Une slice est `début inclus, fin exclue` ; les bornes peuvent être omises, négatives, et un troisième index donne le pas (`[::-1]` retourne).
-- `sort()` trie sur place et retourne `None` ; `sorted()` retourne une nouvelle liste.
-- `range()` et les slices partagent la même convention de borne exclue, et `range()` s'affiche avec `list()`.
 
 ---
 

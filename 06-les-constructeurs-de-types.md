@@ -2,20 +2,10 @@
 
 # 06 - Les constructeurs de types
 
-## Objectifs
-
 Écrire `12`, c'est déjà fabriquer un objet de type `int`. Voir les types comme
 des fabriques d'objets, c'est se donner le moyen de les converter sans deviner.
 
-À l'issue de ce chapitre, vous serez capable de :
-
-- **Dire** ce que fait Python quand il rencontre une valeur littérale.
-- **Écrire** une instanciation explicite avec le constructeur d'un type.
-- **Converter** une valeur d'un type à un autre avec `str()`, `int()`, `float()`, `bool()`.
-- **Prévoir** qu'une conversion peut échouer, et lire le message d'erreur.
-- **Consulter** le type d'une valeur avec `type()`.
-
-> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
+> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#06---les-constructeurs-de-types) · [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. Un type est une classe
 
@@ -130,16 +120,6 @@ plus directe.
   texte ne devient pas un entier directement. Essayez les deux.
 - `bool("")` et `bool("0")` ne se ressemblent pas autant qu'il y paraît :
   retrouvez la règle du chapitre 04, puis vérifiez-la avec `print()`.
-
-## Points clés
-
-- Chaque type Python est une **classe** ; une valeur littérale instancie un objet.
-- `12` et `int(12)` sont équivalents ; on écrit `12`, plus lisible.
-- Les noms de types servent aussi de **fonctions de conversion** : `str()`, `int()`,
-  `float()`, `bool()`.
-- Une conversion impossible lève une **erreur explicite** — `int("Python")` — qu'il
-  faut lire, pas redouter.
-- `type(valeur)` est le réflexe de contrôle : dans le doute, affichez le type.
 
 ---
 

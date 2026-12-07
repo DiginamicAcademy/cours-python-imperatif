@@ -2,22 +2,12 @@
 
 # 17 - Les dictionnaires
 
-## Objectifs
-
 Une liste range des valeurs dans un ordre : on demande « le troisième élément ».
 Un dictionnaire range des valeurs derrière des noms : on demande « le nom ».
 C'est la structure que l'on retrouve derrière une réponse de web service, un
 enregistrement chargé en mémoire ou un fichier de configuration.
 
-À l'issue de ce chapitre, vous serez capable de :
-
-- **Décrire** ce qu'est un dictionnaire Python et ce que l'on y associe.
-- **Consulter** une valeur avec `dict[clé]` ou avec `dict.get()`, et dire lequel employer quand la clé peut manquer.
-- **Modifier**, **ajouter** et **supprimer** une clé.
-- **Parcourir** un dictionnaire en clés, en valeurs ou en paires `(clé, valeur)`.
-- **Trier** les éléments d'un dictionnaire d'après leurs valeurs.
-
-> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
+> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#17---les-dictionnaires) · [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. Définition et création
 
@@ -366,14 +356,6 @@ print("moyenne d'âge des utilisateurs:", total / compteur)
 
 - Les dictionnaires sont la représentation naturelle d'une réponse de web service en JSON (JavaScript Object Notation) : les exercices de ce chapitre s'enchaînent exactement comme se lit un fichier de données réelles.
 - La méthode `sorted()` avec `key=lambda` est revue en détail dans le [chapitre consacré aux fonctions](19-les-fonctions.md) : c'est le moment d'y revenir si le tri vous a semblé magique.
-
-## Points clés
-
-- Un dictionnaire associe des **clés uniques** à des valeurs ; il est ordonné et muable.
-- `dict[clé]` soulève une erreur si la clé manque, `dict.get(clé)` renvoie `None` (ou la valeur de secours passée en second paramètre) : `get()` protège les boucles sur des données irrégulières.
-- Affecter `mon_dict[clé] = valeur` **modifie** une clé existante ou en **crée** une nouvelle ; `del mon_dict[clé]` la supprime.
-- Une boucle `for` parcourt les **clés** par défaut ; `keys()`, `values()` et `items()` donnent les trois autres lectures, et `items()` permet de séparer clé et valeur en deux variables.
-- On trie un dictionnaire en triant la liste de tuples rendue par `items()`, puis en reconvertissant le résultat avec `dict()`.
 
 ---
 

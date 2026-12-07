@@ -2,21 +2,12 @@
 
 # 13 - Les objets muables et immuables
 
-## Objectifs
-
 Deux lignes qui se ressemblent, deux résultats différents : `ma_string.upper()`
 ne change rien à `ma_string`, alors que `ma_liste.sort()` la change pour
 toujours. Ce n'est pas un caprice de Python, c'est une propriété des objets :
 certains se laissent modifier sur place, d'autres non.
 
-À l'issue de ce chapitre, vous serez capable de :
-
-- **Classer** les types que vous connaissez en objets muables et immuables.
-- **Prévoir** si une méthode modifie l'objet ou en retourne un nouveau.
-- **Écrire** la ligne d'affectation qu'exige une méthode appliquée à un objet immuable.
-- **Expliquer** une valeur « inchangée » qui surprend dans un débogage.
-
-> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
+> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#13---les-objets-muables-et-immuables) · [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. Les objets muables
 
@@ -77,14 +68,6 @@ print(nouvelle_string, string_immuable) # La string a enfin changé
 Les deux écritures sont valides : l'une garde l'originale intacte à côté du résultat, l'autre remplace la valeur dans la même variable. C'est le même choix qu'entre `sorted()` (retourne une nouvelle liste triée) et `liste.sort()` (trie sur place), que vous verrez au chapitre suivant.
 
 Le réflexe à prendre, pour chaque méthode d'un objet que vous manipulez : **modifie-t-elle sur place, ou retourne-t-elle un nouvel objet ?** La documentation officielle le dit toujours, mais tant que vous ne l'avez pas lu, le test est simple : appelez la méthode, puis affichez l'objet. S'il a changé, il est muable.
-
-## Points clés
-
-- Muables : listes, dictionnaires, sets — modifiés **en mémoire**, visibles partout où l'objet circule.
-- Immuables : chaînes, nombres, tuples — l'original reste intact, le résultat **se récupère** dans une variable.
-- Une méthode appelée sans affectation sur un objet immuable n'est pas perdue : elle est exécutée, puis son résultat est jeté.
-- Réaffecter la même variable (`x = x.upper()`) est équivalent à créer `nouvelle_x` : c'est une question de lisibilité, pas de fonctionnement.
-- En cas de doute sur une méthode, on affiche l'objet après l'appel : la muabilité se vérifie en deux lignes.
 
 ---
 

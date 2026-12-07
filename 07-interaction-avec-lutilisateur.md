@@ -2,20 +2,11 @@
 
 # 07 - Intéragir avec l'utilisateur
 
-## Objectifs
-
 Jusqu'ici vos programmes ne savaient que réciter. Avec `input()`, ils posent une
 question. Et avec cette question arrive le premier piège du parcours : tout ce
 que tape l'utilisateur est du texte.
 
-À l'issue de ce chapitre, vous serez capable de :
-
-- **Récupérer** une saisie clavier dans une variable avec `input()`.
-- **Afficher** une invite explicite avant la saisie.
-- **Convertir** une saisie vers le type réellement nécessaire.
-- **Expliquer** pourquoi une saisie numérique doit être convertie avant calcul.
-
-> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
+> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#07---intéragir-avec-lutilisateur) · [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. La fonction `input()`
 
@@ -113,16 +104,6 @@ Pour s'en convaincre, remplacez un instant `print(int(nombre) + 3.14)` par
 `print(type(int(nombre) + 3.14))`.
 
 </details>
-
-## Points clés
-
-- `input()` **lit une ligne du terminal** et rend son contenu ; le texte en argument
-  sert d'invite.
-- Le retour d'`input()` est **toujours une chaîne**, même pour `42`.
-- Une conversion explicite — `int()`, `float()` — précède tout calcul sur une saisie.
-- La forme courante est emboîtée : `int(input("... : "))`.
-- Sans conversion, une saisie non numérique fait échouer le programme : c'est le
-  comportement attendu à ce stade, et le chapitre 11 permettra de s'en prémunir.
 
 ---
 

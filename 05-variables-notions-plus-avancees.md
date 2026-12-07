@@ -2,22 +2,12 @@
 
 # 05 - Les variables, notions plus avancées
 
-## Objectifs
-
 Deux variables qui portent la même valeur ne sont pas deux boîtes identiques :
 ce sont parfois deux étiquettes collées sur le même objet. Ce chapitre installe
 cette image — c'est elle qui explique la moitié des comportements surprenants des
 débutants.
 
-À l'issue de ce chapitre, vous serez capable de :
-
-- **Lire** la valeur renvoyée par la fonction `id()` et dire ce qu'elle représente.
-- **Prévoir** si deux variables partagent le même objet, avant et après réaffectation.
-- **Écrire** une affectation multiple et une affectation parallèle.
-- **Échanger** les valeurs de deux variables sans variable temporaire.
-- **Repérer** les écritures compactes illisibles et les éviter.
-
-> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
+> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#05---les-variables-notions-plus-avancées) · [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. Ce que renvoie `id()`
 
@@ -208,18 +198,6 @@ puis affecte côté gauche. C'est ce qui rend l'écriture sûre là où, dans un
 langage, il faudrait une troisième variable.
 
 </details>
-
-## Points clés
-
-- `id()` renvoie un **identifiant d'objet**, pas une adresse mémoire ; deux `id()`
-  égaux signifient deux noms sur **un même objet**.
-- `b = a` **ne copie pas** : il ajoute une étiquette. `a = ...` **réaffecte** : il
-  déplace l'étiquette.
-- Affectation **multiple** : `a = b = c = 0`. Affectation **parallèle** :
-  `a, b = 2, 3`.
-- L'échange `a, b = b, a` ne demande aucune variable temporaire.
-- Une affectation parallèle à rallonge est une **dette de lisibilité** : on la
-  découpe.
 
 ---
 

@@ -2,21 +2,11 @@
 
 # 24 - Les environnements virtuels
 
-## Objectifs
-
 `pip install` écrit quelque part. Ce chapitre dit où, et comment faire que ce
 soit ailleurs pour chaque projet. C'est la dernière pierre du cours, et la
 première de tout ce qui suivra.
 
-À l'issue de ce chapitre, vous serez capable de :
-
-- **Décrire** ce qu'est un environnement virtuel et ce qu'il contient.
-- **Créer** un environnement virtuel, avec ou sans version de Python précisée.
-- **Activer** et **désactiver** un environnement selon le système d'exploitation.
-- **Vérifier** que l'on travaille bien avec l'interpréteur de cet environnement.
-- **Installer** des packages dans l'environnement, et constater qu'ils n'existent pas en dehors.
-
-> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
+> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#24---les-environnements-virtuels) · [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. Définition
 
@@ -142,14 +132,6 @@ C'est la seconde liste qui porte tout l'enjeu de ce chapitre : `requests` et `f
 
 - Tenez la main sur un cas concret : créez un environnement pour un dossier de travaux dirigés, activez-le, installez-y un package, puis désactivez-le et constatez avec `pip list` que le Python natif est resté intact.
 - Les environnements virtuels ne sont pas une fin en soi : ils deviennent un prérequis dès qu'un projet s'appuie sur des bibliothèques. C'est le cas du cours consacré à la programmation orientée objet, qui reprend celui-ci et suppose que l'on sait isoler un projet de l'installation partagée avant d'y installer quoi que ce soit. Ce chapitre clôt le cours impératif ; gardez-le sous la main, vous le rouvrirez au premier `pip install` du cours suivant.
-
-## Points clés
-
-- Un environnement virtuel est un Python **indépendant** de celui du système, avec ses propres bibliothèques, choisies selon le projet.
-- `py -3.11 -m venv env` crée l'environnement ; la version est optionnelle, le nom peut être un chemin complet.
-- On l'active avec `env/Scripts/activate` sous Windows, `source env/bin/activate` sous Linux et macOS ; `deactivate` le quitte.
-- `sys.executable`, ou `which python`, disent quel interpréteur répond — donc si vous êtes bien dans l'environnement.
-- Sous Windows, un terminal qui refuse le script d'activation se débloque avec `Set-ExecutionPolicy Unrestricted -Scope CurrentUser -Force`.
 
 ---
 

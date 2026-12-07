@@ -2,19 +2,11 @@
 
 # 18 - Les sets
 
-## Objectifs
-
 Un set répond à une question très concrète : « qu'est-ce que j'ai, enlevant les
 doublons ? ». Ni ordre, ni répétition : juste une collection de valeurs
 différentes, et des opérations pour les comparer entre elles.
 
-À l'issue de ce chapitre, vous serez capable de :
-
-- **Décrire** un set et les deux propriétés qui le distinguent d'une liste.
-- **Convertir** une collection en set pour éliminer ses doublons.
-- **Comparer** deux sets avec `difference()`, `intersection()` et `union()`.
-
-> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
+> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#18---les-sets) · [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. Définition
 
@@ -122,14 +114,6 @@ Deux particularités de ce jeu de données méritent un arrêt : `True` et `1` 
 > ⏭️ **Facultatif.**
 
 - La liste exhaustive des méthodes de set ([w3schools](https://www.w3schools.com/python/python_sets_methods.asp)) couvre notamment `symmetric_difference()`, `isdisjoint()` et `issubset()` : la correction de l'exercice 1 en utilise une que le chapitre ne détaille pas.
-
-## Points clés
-
-- Un set est **non ordonné** et **refuse les doublons** : c'est l'outil tout désigné pour purger une collection de ses répétitions.
-- `set(ma_liste)` convertit une liste en set et élimine les doublons d'un coup.
-- Les collections (listes, dictionnaires, autres sets) ne peuvent pas être membres d'un set : seules les données primitives y entrent.
-- `difference()`, `intersection()` et `union()` comparent des sets entre eux et retournent un nouveau set.
-- L'ordre d'affichage d'un set n'étant pas garanti, on ne s'appuie jamais dessus pour relire un résultat.
 
 ---
 

@@ -2,22 +2,13 @@
 
 # 16 - Les boucles
 
-## Objectifs
-
 « Printer chaque élément d'une liste » ne s'écrit pas en huit `print()`. Une
 boucle, c'est un ordre qu'on donne une fois et que Python répète — et tout
 l'enjeu est de savoir **quand il s'arrête**. Vous verrez ici les deux formes de
 boucles, les deux mots-clés qui les commandent, et une écriture compacte qu'il
 faut savoir lire plus que produire.
 
-À l'issue de ce chapitre, vous serez capable de :
-
-- **Parcourir** une collection, une chaîne ou un `range` avec `for`, et retrouver les index avec `enumerate()`.
-- **Répéter** une action avec `while` et **garantir** la condition de sortie.
-- **Interrompre** une itération avec `continue` ou une boucle avec `break`, et comprendre le `else` d'une boucle.
-- **Reconnaître** une compréhension de liste et utiliser `any()` / `all()` dans une condition.
-
-> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
+> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#16---les-boucles) · [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. La boucle `for`
 
@@ -513,15 +504,6 @@ Le reste est du déjà-vu : deux boucles **imbriquées** (une par niveau de pro
 **Limite assumée, et intéressante à nommer.** Ce code gère **deux** niveaux d'imbrication, pas trois : il est écrit pour la liste de l'énoncé. Une liste `[1, [2, [3, [4]]]]` lui rendrait une sous-liste dans `flat`. La version générale passe par une **fonction qui s'appelle elle-même** — la récursivité — et ce sera disponible après le chapitre [Les fonctions](19-les-fonctions.md).
 
 </details>
-
-## Points clés
-
-- `for` parcourt une collection (liste, chaîne, tuple, `range`) sans compteur ; `while` répète tant qu'une condition tient.
-- `enumerate()` donne l'index et la valeur dans le même tour — c'est la bonne réponse à « j'ai besoin de la position ».
-- Une boucle `while` doit **modifier** ce que teste sa condition, sinon elle ne s'arrête jamais.
-- `continue` saute la fin du tour en cours, `break` quitte la boucle ; le `else` d'une boucle s'exécute si aucun `break` n'a eu lieu.
-- Une compréhension de liste fabrique une **nouvelle** liste ; compacte n'est pas synonyme de lisible.
-- `any()` = au moins un vrai, `all()` = tous vrais ; les deux se marient très bien aux compréhensions.
 
 ---
 

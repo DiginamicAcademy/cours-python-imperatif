@@ -2,21 +2,12 @@
 
 # 20 - Les arguments flexibles
 
-## Objectifs
-
 Vous savez écrire `add(2, 3)`. Mais que fait-on quand on ne sait pas combien
 de valeurs l'appelant va transmettre, ou quand on veut accepter des options
 nommées sans multiplier les paramètres ? Deux écritures règlent ça, et vous les
 croiserez dans presque toute la documentation de Python.
 
-À l'issue de ce chapitre, vous serez capable de :
-
-- **Collecter** un nombre variable d'arguments positionnels avec `*args`.
-- **Collecter** un nombre variable d'arguments par mot-clé avec `**kwargs`.
-- **Combiner** les deux dans une même signature, dans le bon ordre.
-- **Reconnaître** les situations où cette souplesse est utile.
-
-> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
+> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#20---les-arguments-flexibles) · [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. Introduction
 
@@ -208,14 +199,6 @@ Le second appel, `affiche_details("Test", a=10, b=20)`, montre que `*args` peut 
 
 - `sum()` employée dans la correction de l'exercice 1 est une fonction intégrée qui additionne les éléments d'une séquence : elle remplace avantageusement l'accumulateur écrit à la main dans un `for`.
 - Les wrappers et les fonctions de log évoqués plus haut deviennent concrets quand on découvre les décorateurs, dans le cours consacré à la programmation orientée objet.
-
-## Points clés
-
-- `*args` rassemble les arguments positionnels supplémentaires dans un **tuple** ; `**kwargs` rassemble les arguments par mot-clé dans un **dictionnaire**.
-- Dans une signature, l'ordre est figé : arguments normaux, puis `*args`, puis `**kwargs`.
-- Les deux peuvent rester vides : rien n'oblige l'appelant à fournir quelque chose.
-- `**kwargs` se parcourt avec `.items()`, comme n'importe quel dictionnaire.
-- Cette souplesse sert aux wrappers, aux fonctions de log et aux fonctions utilitaires — pas à masquer une signature mal pensée.
 
 ---
 

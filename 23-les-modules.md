@@ -2,23 +2,12 @@
 
 # 23 - Les modules
 
-## Objectifs
-
 Vous savez écrire des fonctions. Un module, c'est le moment où vous acceptez
 qu'elles vivent dans un autre fichier que celui que vous avez sous les yeux —
 et où vous découvrez que quelqu'un a déjà écrit la moitié de ce que vous alliez
 écrire.
 
-À l'issue de ce chapitre, vous serez capable de :
-
-- **Décrire** ce qu'est un module et ce qu'il contient.
-- **Distinguer** les modules intégrés des modules personnalisés.
-- **Importer** un module entier, sous un alias, ou seulement l'élément dont on a besoin.
-- **Installer**, **lister** et **désinstaller** un package avec `pip`.
-- **Employer** trois modules intégrés : `math`, `random` et `re`.
-- **Écrire** un module de calcul documenté et annoté, puis l'importer dans un autre fichier.
-
-> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
+> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#23---les-modules) · [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. Définition de module
 
@@ -265,15 +254,6 @@ print(f"{x} / {y} = {quotient}")
 L'exercice referme le cours sur un objet complet : des fonctions (chapitre 19), leurs annotations de type (chapitre 21), leurs docstrings (chapitre 22), le tout rangé dans un module importable (chapitre 23).
 
 </details>
-
-## Points clés
-
-- Un module est un **fichier** de déclarations et de définitions (fonctions, classes, variables, instructions), réutilisables dans d'autres programmes Python.
-- Deux origines : les modules **intégrés**, disponibles par défaut, et les modules **personnalisés**, que vous écrivez pour découper votre propre code.
-- `import math` amène le module et impose le préfixe `math.` ; `import math as m` change ce préfixe en `m.` ; `from math import sqrt` amène la fonction seule, sans préfixe.
-- `dir(math)` liste les éléments d'un module : c'est le réflexe à avoir quand on découvre un module inconnu.
-- `pip install`, `pip list` et `pip uninstall` sont les trois commandes de gestion des packages, qui proviennent du PyPI (Python Package Index).
-- `math`, `random` et `re` sont trois modules intégrés : calcul, aléatoire, expressions régulières.
 
 ---
 
