@@ -13,7 +13,7 @@
 | Durée | 2 jours, soit 14 heures |
 | Mode de déroulement | Mixte : présentiel, distanciel ou combiné |
 | Encadrement | Formateur ou formatrice |
-| Version du cours | v0.3.29 |
+| Version du cours | v0.3.30 |
 | Mise à jour | 7 décembre 2026 |
 
 ## 2. Public visé
@@ -55,7 +55,7 @@ Ce sont les deux compétences de ce bloc que le module travaille ; les deux autr
 
 ## 5. Programme
 
-Le parcours est organisé sur deux journées de 7 heures, de 9h00 à 12h30 et de 13h30 à 17h00, avec une pause déjeuner de 12h30 à 13h30. Les durées des chapitres reprennent le calibrage du cours ; les extensions facultatives retenues sont intégrées au minutage et peuvent être abandonnées si le temps manque.
+Le parcours est organisé sur deux journées de 7 heures, de 9h00 à 12h30 et de 13h30 à 17h00, avec une pause déjeuner de 12h30 à 13h30. Les durées des chapitres reprennent le calibrage du cours ; les extensions facultatives retenues sont intégrées au minutage et peuvent être abandonnées si le temps manque. Les chapitres 18 et 20 sont eux-mêmes signalés facultatifs dans le cours : le minutage les prévoit, ils peuvent être sautés sans casser la suite.
 
 ### Journée 1 : les briques du langage
 
@@ -89,16 +89,16 @@ Le parcours est organisé sur deux journées de 7 heures, de 9h00 à 12h30 et de
 | --- | --- | --- |
 | 9h00 à 9h10 | Accueil | 10 min |
 | 9h10 à 9h55 | 14, Les listes | 45 min |
-| 9h55 à 10h15 | 15, Les tuples | 20 min |
-| 10h15 à 10h21 | Extension facultative du chapitre 15 | 6 min |
-| 10h21 à 11h16 | 16, Les boucles | 55 min |
-| 11h16 à 11h24 | Extension facultative du chapitre 16 | 8 min |
-| 11h24 à 11h59 | 17, Les dictionnaires | 35 min |
-| 11h59 à 12h14 | 18, Les sets | 15 min |
+| 9h55 à 10h50 | 15, Les boucles | 55 min |
+| 10h50 à 10h58 | Extension facultative du chapitre 15 | 8 min |
+| 10h58 à 11h33 | 16, Les dictionnaires | 35 min |
+| 11h33 à 11h53 | 17, Les tuples | 20 min |
+| 11h53 à 11h59 | Extension facultative du chapitre 17 | 6 min |
+| 11h59 à 12h14 | 18, Les sets (facultatif) | 15 min |
 | 12h14 à 12h30 | Présentation du TP et des modalités de rendu | 16 min |
 | 12h30 à 13h30 | Pause déjeuner | 1 h |
 | 13h30 à 14h15 | 19, Les fonctions | 45 min |
-| 14h15 à 14h40 | 20, Les arguments flexibles | 25 min |
+| 14h15 à 14h40 | 20, Les arguments flexibles (facultatif) | 25 min |
 | 14h40 à 15h00 | 21, Les annotations de type | 20 min |
 | 15h00 à 15h20 | 22, Les différentes documentations | 20 min |
 | 15h20 à 16h05 | 23, Les modules | 45 min |
@@ -151,7 +151,7 @@ La formation peut se dérouler en présentiel, en distanciel ou en mode mixte. �
 
 ## 10. Ressources
 
-Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy/cours-python-imperatif](https://github.com/DiginamicAcademy/cours-python-imperatif), version v0.3.29. Chaque chapitre est résumé ci-dessous avec les objectifs pédagogiques qu'il sert.
+Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy/cours-python-imperatif](https://github.com/DiginamicAcademy/cours-python-imperatif), version v0.3.30. Chaque chapitre est résumé ci-dessous avec les objectifs pédagogiques qu'il sert.
 
 ### Journée 1
 
@@ -174,16 +174,16 @@ Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy
 
 ### Journée 2
 
-- **14, Les listes.** Couvre la création, l'ajout et le retrait, l'indexation, les slices, les méthodes de liste et `range()`. Portée : O2, O5 et O8, en fournissant la collection ordonnée des traitements de données.
-- **15, Les tuples.** Définit les tuples, leur conversion avec les listes, leur immuabilité et leur intérêt. Portée : O2 et O3, en montrant une collection non modifiable et les effets de cette contrainte.
-- **16, Les boucles.** Présente `for` et `enumerate()`, la clause `else` de `for`, `while`, `continue`, `break`, les compréhensions de listes, `any()` et `all()`. Portée : O5 et O8, en donnant les répétitions et les filtres d'un traitement de données.
-- **17, Les dictionnaires.** Montre la création, l'accès, la modification, le parcours et le tri d'un dictionnaire. Portée : O2 et O8, en introduisant la structure qui range des valeurs derrière des noms.
-- **18, Les sets.** Définit les sets, l'unicité des valeurs et les opérations entre ensembles. Portée : O2 et O8, en fournissant les comparaisons et les dédoublonnages.
-- **19, Les fonctions.** Traite la définition, `return`, les paramètres, la hiérarchie du code, `lambda`, le passage par référence et la récursivité. Portée : O6 et O3, en apprenant à découper un programme et à suivre ce que deviennent les arguments.
-- **20, Les arguments flexibles.** Explique `*args`, `**kwargs`, leur combinaison et leurs usages courants. Portée : O6, en rendant les fonctions adaptables au nombre et à la forme des arguments.
+- **14, Les listes.** Couvre la création d'une liste, l'ajout et le retrait avec `append()`, `extend()`, `insert()`, `remove()` et `pop()`, l'accès par index, les slices avec pas, les méthodes `len()`, `index()`, `count()`, `sort()` et `filter()`, ainsi que `range()`. Portée : O2, O5 et O8, en fournissant la collection ordonnée et les parcours qui servent aux traitements de données.
+- **15, Les boucles.** Présente `for` et `enumerate()`, la clause `else` de `for`, `while`, `continue`, `break`, les compréhensions de listes, `any()` et `all()`. Portée : O5 et O8, en donnant les répétitions et les filtres d'un traitement de données.
+- **16, Les dictionnaires.** Montre la création, l'accès avec `dict[clé]` ou `get()`, la modification, le parcours et le tri d'un dictionnaire. Portée : O2 et O8, en introduisant la structure qui range des valeurs derrière des noms.
+- **17, Les tuples.** Définit les tuples, leur conversion avec les listes, leur immuabilité et leur intérêt. Portée : O2 et O3, en montrant une collection non modifiable et les effets de cette contrainte.
+- **18, Les sets.** Chapitre facultatif. Définit les sets, l'unicité des valeurs et les opérations entre ensembles avec `difference()`, `intersection()` et `union()`. Portée : O2 et O8, en fournissant les comparaisons et les dédoublonnages.
+- **19, Les fonctions.** Traite la définition et l'appel, `return`, les paramètres obligatoires et par défaut, les espaces global et local, les fonctions `lambda`, le passage par référence et la récursivité, avec la recherche dichotomique et le parcours d'arborescence. Portée : O6 et O3, en apprenant à découper un programme et à suivre ce que deviennent les arguments.
+- **20, Les arguments flexibles.** Chapitre facultatif. Explique `*args`, `**kwargs`, leur combinaison et leurs usages courants. Portée : O6, en rendant les fonctions adaptables au nombre et à la forme des arguments.
 - **21, Les annotations de type.** Montre comment annoter paramètres et retours, y compris l'union de types avec `|` depuis Python 3.10. Portée : O6, en documentant la signature des fonctions.
 - **22, Les différentes documentations.** Range les commentaires, les docstrings, la documentation de variable et la structure de documentation d'un fichier. Portée : O6 et O7, en rendant le code lisible et en apprenant à lire la documentation.
-- **23, Les modules.** Détaille l'import, `dir()`, `pip` pour installer, lister et désinstaller, les modules courants `math`, `random` et `re`, et la création d'un module. Portée : O7 et O6, en montant un projet en fichiers réutilisables et en installant un paquet tiers.
+- **23, Les modules.** Détaille l'import, l'alias, l'import ciblé, `dir()`, `pip` pour installer, lister et désinstaller, les modules courants `math`, `random` et `re`, puis la création d'un module de calcul documenté. Portée : O7 et O6, en montant un projet en fichiers réutilisables et en installant un paquet tiers.
 - **24, Les environnements virtuels.** Explique `venv`, la création et l'activation d'un environnement, et l'isolation des paquets installés. Portée : O7, en terminant l'installation d'un poste de travail propre à chaque projet.
 
 ### Travaux pratiques et documents d'appui
@@ -200,4 +200,4 @@ Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy
 
 ## 11. Mise à jour
 
-Syllabus mis à jour le 7 décembre 2026. Il correspond à la version v0.3.29 du cours. Le référentiel RNCP a été consulté le 7 décembre 2026 : fiche RNCP37873, [https://www.francecompetences.fr/recherche/rncp/37873/](https://www.francecompetences.fr/recherche/rncp/37873/).
+Syllabus mis à jour le 7 décembre 2026. Il correspond à la version v0.3.30 du cours. Le référentiel RNCP a été consulté le 7 décembre 2026 : fiche RNCP37873, [https://www.francecompetences.fr/recherche/rncp/37873/](https://www.francecompetences.fr/recherche/rncp/37873/).
