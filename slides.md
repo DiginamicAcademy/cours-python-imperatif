@@ -350,6 +350,7 @@ print(True + 3)
 ```
 
 - `True` vaut `1`, `False` vaut `0` : **transtypage implicite**.
+- En `bool()`, **tout entier non nul vaut `True`** : `2`, `3`, `-4`, et `0` vaut `False`.
 - Vous compterez des valeurs vraies sans le savoir.
 
 ---
@@ -359,17 +360,6 @@ print(True + 3)
 - Une chaîne vide, une liste vide, un dictionnaire vide, `0` : **faux**.
 - `[0]` est une liste **non vide**, donc **vraie** : le `0` qu'elle contient n'est pas jugé.
 - Réflexe : avant une conversion, on teste ce qu'on a.
-
----
-
-## Question de clôture
-
-Que vaut `True + 3` ?
-
-- A. Une erreur, on n'additionne pas un booléen avec un entier
-- B. `4`, grâce au transtypage implicite qui lit `True` comme l'entier 1
-- C. `True3`, le résultat étant une chaîne de caractères
-- D. `3`, le booléen étant ignoré dans une addition
 
 ---
 
@@ -383,17 +373,23 @@ Que vaut `True + 3` ?
 
 ## Les affectations multiples et parallèles
 
-- **Affectation simple** : `a = 2`.
-- **Multiple** : une seule valeur pour plusieurs noms.
-- **Parallèle** : plusieurs valeurs, plusieurs noms, sur la même ligne — avec des entiers, un tuple, ou un dictionnaire.
+- **Affectation simple** : `a = 2`.
+- **Multiple** : une seule valeur pour plusieurs noms.
+- **Parallèle** : plusieurs valeurs, plusieurs noms, sur la même ligne — avec des entiers, un tuple, ou un dictionnaire.
 
-L'exemple **à ne pas copier** :
+```python
+a = b = c = 0    # multiple : une valeur pour trois noms
+x, y = 2, 3      # parallèle : deux valeurs, deux noms
+x, y = y, x      # l'échange, sans variable temporaire
+```
+
+L'exemple **à ne pas copier** :
 
 ```python
 infos, name, address = message.content.split(':')[0], message.content.split('[')[0], message.content.split(';')[4]
 ```
 
-Une seule ligne, trois découpes différentes, trois variables : personne ne pourra la relire six mois plus tard.
+Une seule ligne, trois découpes différentes, trois variables : personne ne pourra la relire six mois plus tard.
 
 ---
 
@@ -454,6 +450,9 @@ error = int("Python") # lève une erreur
 - Lisez le message **jusqu'au bout** : il dit quelle erreur, et sur quelle valeur.
 - Une chaîne qui ne décrit pas un nombre ne devient pas un nombre.
 - À garder en tête pour le chapitre 07 : tout ce que saisit un utilisateur arrive en chaîne.
+
+
+<small>*La gestion des erreurs n'est pas un détail : c'est un sujet capital, et le cours orienté objet lui consacre un chapitre entier.*</small>
 
 ---
 
@@ -520,6 +519,7 @@ input(prompt='') -> str
 - La flèche annonce ce que la fonction renvoie : `str`, une chaîne. C'est le format de la documentation Python, vous le retrouverez partout.
 - Ce que l'utilisateur tape n'est jamais un nombre : il faut le **convertir** explicitement.
 - C'est le chapitre 06 qui fournit la clé : `int()`, `float()`.
+
 ---
 
 <!-- _class: lead -->
@@ -800,6 +800,7 @@ print(f"Bonjour, je m'appelle {prenom.capitalize()}, "
 - `{prenom.capitalize()}` : une méthode de chaîne, pas une réécriture à la main.
 - `{age:04d}` : une option de formatage, pas des zéros collés à la main.
 - `{date_naissance:%B %d %Y}` : les codes de date produisent « May 26 1992 ».
+
 ---
 
 <!-- _class: lead -->
@@ -1002,6 +1003,7 @@ print(nombre)           # 10 : rien n'a été stocké
 ```
 
 - Le réflexe pour chaque méthode : **modifie-t-elle sur place, ou retourne-t-elle un nouvel objet ?**
+
 ---
 
 <!-- _class: exercise -->
@@ -1127,6 +1129,7 @@ print(list(filtre))                           # [477]
 - `lambda x: x > 100` est une **fonction anonyme** : pas de nom, pas de `return`, une seule expression.
 - Dès qu'elle sert deux fois, ou qu'elle dépasse une ligne, donnez-lui un nom : `filter()` accepte n'importe quelle fonction.
 - `sort()` ne retourne **rien** : écrire `ma_liste = ma_liste.sort()` détruit la liste.
+
 ---
 
 ## Les ranges
@@ -1983,6 +1986,7 @@ source myenv/bin/activate
 - Par convention, on nomme cet environnement **`myenv`**.
 - Une fois activé, le terminal affiche son nom entre parenthèses.
 - Il se crée **dans le dossier du projet**.
+
 ---
 
 ## Vérifier, travailler, désactiver
