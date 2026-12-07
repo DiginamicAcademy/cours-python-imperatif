@@ -7,7 +7,7 @@ qu'elles vivent dans un autre fichier que celui que vous avez sous les yeux —
 et où vous découvrez que quelqu'un a déjà écrit la moitié de ce que vous alliez
 écrire.
 
-> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#23---les-modules) · [glossaire du cours](A-Glossaire-et-ressources.md).
+> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. Définition de module
 

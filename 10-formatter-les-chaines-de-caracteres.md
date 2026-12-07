@@ -8,7 +8,7 @@ glisser ; le second empile des morceaux et compte sur vous pour les bonnes
 conversions. Ce chapitre présente les cinq façons de faire, de la plus utilisée
 à la plus artisanale.
 
-> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#10---formatter-les-chaînes-de-caractères) · [glossaire du cours](A-Glossaire-et-ressources.md).
+> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. Injecter des variables avec les f-strings
 

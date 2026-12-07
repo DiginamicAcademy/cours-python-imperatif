@@ -8,7 +8,7 @@ importe au lieu de les réécrire. Ce chapitre ouvre la bibliothèque livrée av
 Python — celle qu'on télécharge jamais, mais qu'on oublie souvent d'aller
 regarder.
 
-> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#12---les-modules-standards-de-python) · [glossaire du cours](A-Glossaire-et-ressources.md).
+> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. Ce qu'est un module
 

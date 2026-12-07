@@ -6,7 +6,7 @@ Une valeur qui ne peut être que vraie ou fausse semble trop simple pour être
 utile. En réalité, tout le programme en dépend : ce sont les booléens qui
 décident, et ils se cachent dans des endroits surprenants.
 
-> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#04---les-booléens) · [glossaire du cours](A-Glossaire-et-ressources.md).
+> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. Deux valeurs, et pas une de plus
 

@@ -7,7 +7,7 @@ de valeurs l'appelant va transmettre, ou quand on veut accepter des options
 nommées sans multiplier les paramètres ? Deux écritures règlent ça, et vous les
 croiserez dans presque toute la documentation de Python.
 
-> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#20---les-arguments-flexibles) · [glossaire du cours](A-Glossaire-et-ressources.md).
+> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. Introduction
 

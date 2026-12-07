@@ -7,7 +7,7 @@ la structure la plus sûre du langage : impossible d'ajouter, d'oublier, de
 trier de travers. Et Python la récompense — un tuple va plus vite qu'une liste à
 contenu identique.
 
-> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#15---les-tuples) · [glossaire du cours](A-Glossaire-et-ressources.md).
+> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. Définir un tuple
 

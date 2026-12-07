@@ -6,7 +6,7 @@ Deux types suffisent pour commencer à compter : les entiers et les nombres à
 virgule. Les pièges ne sont pas dans l'écriture, mais dans ce que le second ne
 sait pas faire.
 
-> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#03---les-nombres) · [glossaire du cours](A-Glossaire-et-ressources.md).
+> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. Les nombres entiers — `int`
 

@@ -7,7 +7,7 @@ comme par le collègue qui le reprendra. Il existe plusieurs niveaux de
 documentation en Python, du commentaire posé sur une ligne jusqu'au document
 généré tout seul à partir du fichier source. Ce chapitre les range.
 
-> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#22---les-différentes-documentations) · [glossaire du cours](A-Glossaire-et-ressources.md).
+> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. La documentation en Python
 

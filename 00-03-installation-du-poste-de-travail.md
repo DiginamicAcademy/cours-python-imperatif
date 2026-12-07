@@ -7,7 +7,7 @@ Git pour récupérer et versionner le travail, VS Code pour l'écrire, et un
 notebook pour consigner ses notes exécutables. Prévoyez un moment calme : une
 installation bâclée se paie pendant tout le parcours.
 
-> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#003---installation-du-poste-de-travail) · [glossaire du cours](A-Glossaire-et-ressources.md).
+> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. Installer Python
 

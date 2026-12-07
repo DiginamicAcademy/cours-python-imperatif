@@ -7,7 +7,7 @@ de chaîne. Il manque le calcul : additionner, comparer, et se demander si
 quelque chose « est dedans ». Voici les sept opérateurs arithmétiques de Python
 et quelques-uns de leurs cousins.
 
-> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#09---les-opérateurs-mathématiques) · [glossaire du cours](A-Glossaire-et-ressources.md).
+> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. Les opérateurs de base
 

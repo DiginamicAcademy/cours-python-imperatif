@@ -7,7 +7,7 @@ interprété, lu par un humain avant de l'être par la machine. Ce chapitre ne
 contient aucun exercice : lisez-le, et installez votre poste de travail dans le
 chapitre suivant.
 
-> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#002---introduction-à-python) · [glossaire du cours](A-Glossaire-et-ressources.md).
+> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. Un langage interprété
 

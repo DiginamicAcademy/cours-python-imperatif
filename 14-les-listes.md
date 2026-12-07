@@ -8,7 +8,7 @@ Vous en avez déjà écrit sans le savoir — `"coucou".split()` en produit une.
 on apprend à la remplir, la vider, la découper, sans se faire surprendre par
 les index.
 
-> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#14---les-listes) · [glossaire du cours](A-Glossaire-et-ressources.md).
+> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. Ce qu'est une liste
 

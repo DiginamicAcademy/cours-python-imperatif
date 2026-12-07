@@ -5,7 +5,7 @@
 Écrire `12`, c'est déjà fabriquer un objet de type `int`. Voir les types comme
 des fabriques d'objets, c'est se donner le moyen de les converter sans deviner.
 
-> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#06---les-constructeurs-de-types) · [glossaire du cours](A-Glossaire-et-ressources.md).
+> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. Un type est une classe
 

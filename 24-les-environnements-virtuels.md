@@ -6,7 +6,7 @@
 soit ailleurs pour chaque projet. C'est la dernière pierre du cours, et la
 première de tout ce qui suivra.
 
-> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#24---les-environnements-virtuels) · [glossaire du cours](A-Glossaire-et-ressources.md).
+> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. Définition
 

@@ -7,7 +7,7 @@ ne change rien à `ma_string`, alors que `ma_liste.sort()` la change pour
 toujours. Ce n'est pas un caprice de Python, c'est une propriété des objets :
 certains se laissent modifier sur place, d'autres non.
 
-> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#13---les-objets-muables-et-immuables) · [glossaire du cours](A-Glossaire-et-ressources.md).
+> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. Les objets muables
 

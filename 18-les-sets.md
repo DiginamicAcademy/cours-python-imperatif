@@ -6,7 +6,7 @@ Un set répond à une question très concrète : « qu'est-ce que j'ai, enleva
 doublons ? ». Ni ordre, ni répétition : juste une collection de valeurs
 différentes, et des opérations pour les comparer entre elles.
 
-> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#18---les-sets) · [glossaire du cours](A-Glossaire-et-ressources.md).
+> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. Définition
 

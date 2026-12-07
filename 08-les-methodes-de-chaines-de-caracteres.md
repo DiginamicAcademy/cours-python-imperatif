@@ -6,7 +6,7 @@ Une chaîne sait faire beaucoup plus que se laisser afficher : elle se met en c
 se découpe, se cherche, se compte. C'est votre premier contact avec les méthodes
 portées par un objet — et l'atelier qui suit va vous le faire prendre aux doigts.
 
-> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#08---les-méthodes-de-chaînes-de-caractères) · [glossaire du cours](A-Glossaire-et-ressources.md).
+> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. Les méthodes liées à la casse
 

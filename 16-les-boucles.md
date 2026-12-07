@@ -8,7 +8,7 @@ l'enjeu est de savoir **quand il s'arrête**. Vous verrez ici les deux formes de
 boucles, les deux mots-clés qui les commandent, et une écriture compacte qu'il
 faut savoir lire plus que produire.
 
-> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#16---les-boucles) · [glossaire du cours](A-Glossaire-et-ressources.md).
+> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. La boucle `for`
 

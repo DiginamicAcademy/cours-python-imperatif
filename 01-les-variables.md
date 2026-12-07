@@ -5,7 +5,7 @@
 Une variable, c'est une étiquette collée sur une valeur. Toute la programmation
 tient presque dans cette image : on range, on retrouve, on remplace.
 
-> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#01---les-variables) · [glossaire du cours](A-Glossaire-et-ressources.md).
+> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. Ce que fait une variable
 

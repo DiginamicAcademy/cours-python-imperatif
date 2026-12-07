@@ -8,7 +8,7 @@ et vos collègues le sachent avant le premier appel. Ce chapitre n'ajoute aucune
 notion nouvelle à manipuler : seulement une manière d'écrire ce que l'on sait
 déjà.
 
-> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#21---les-annotations-de-type) · [glossaire du cours](A-Glossaire-et-ressources.md).
+> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. Introduction
 

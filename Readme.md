@@ -101,7 +101,7 @@ La première journée pose les données et la logique : types, chaînes, nombre
 - **Les chapitres sont à la racine du dépôt, dans l'ordre de lecture.** Chacun s'appuie sur la base laissée par le précédent : les suivre dans l'ordre est ce qui fait que rien ne manque.
 - **Chaque chapitre suit la même trame** : une phrase d'accroche, puis le
   cours lui-même avec ses ateliers. Les objectifs et les points clés sont
-  regroupés dans [Objectifs-et-points-cles.md](Objectifs-et-points-cles.md).
+  regroupés dans `Objectifs-et-points-cles.md`.
   Les exercices portent un titre « Exercice N — … » et leur correction se
   déplie juste en dessous (« Voir la correction ») : ils sont là pour
   s'entraîner, pas pour être notés.

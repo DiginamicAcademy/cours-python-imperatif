@@ -7,7 +7,7 @@ Un dictionnaire range des valeurs derrière des noms : on demande « le nom �
 C'est la structure que l'on retrouve derrière une réponse de web service, un
 enregistrement chargé en mémoire ou un fichier de configuration.
 
-> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#17---les-dictionnaires) · [glossaire du cours](A-Glossaire-et-ressources.md).
+> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. Définition et création
 

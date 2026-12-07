@@ -7,7 +7,7 @@ question d'« objet » dès la première page. Pourquoi ? Parce qu'en Python,
 — ou presque — est objet. Pas de panique : on pose ici seulement les mots,
 les concepts reviendront pas à pas.
 
-> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#001---deux-paradigmes -impératif-et-objet) · [glossaire du cours](A-Glossaire-et-ressources.md).
+> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. La programmation impérative
 

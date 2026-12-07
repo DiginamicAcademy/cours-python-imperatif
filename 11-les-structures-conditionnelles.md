@@ -8,7 +8,7 @@ chose, et on n'exécute du code **que** si le test passe. Tout le reste du
 chapitre est une affaire de détails — l'ordre des branches, l'indentation, et
 la place des gardes.
 
-> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#11---les-structures-conditionnelles) · [glossaire du cours](A-Glossaire-et-ressources.md).
+> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. Une condition, des branches
 

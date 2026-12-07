@@ -6,7 +6,7 @@ Jusqu'ici vos programmes ne savaient que réciter. Avec `input()`, ils posent un
 question. Et avec cette question arrive le premier piège du parcours : tout ce
 que tape l'utilisateur est du texte.
 
-> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#07---intéragir-avec-lutilisateur) · [glossaire du cours](A-Glossaire-et-ressources.md).
+> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. La fonction `input()`
 

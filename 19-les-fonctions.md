@@ -7,7 +7,7 @@ fonction, c'est un morceau de code que vous nommez une fois pour l'appeler
 autant de fois que vous voulez — et que vous pouvez oublier une fois écrit.
 Tout le reste du cours, et tout programme un peu honnête, repose dessus.
 
-> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#19---les-fonctions) · [glossaire du cours](A-Glossaire-et-ressources.md).
+> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. Définitions
 

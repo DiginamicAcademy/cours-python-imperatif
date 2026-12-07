@@ -5,7 +5,7 @@
 Écrire du texte en code, c'est choisir comment on le délimite, comment on passe à
 la ligne et comment on écrit un anti-slash sans que le langage y voie un ordre.
 
-> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#02---les-chaînes-de-caractères) · [glossaire du cours](A-Glossaire-et-ressources.md).
+> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. Délimiter une chaîne
 

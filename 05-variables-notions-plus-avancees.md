@@ -7,7 +7,7 @@ ce sont parfois deux étiquettes collées sur le même objet. Ce chapitre instal
 cette image — c'est elle qui explique la moitié des comportements surprenants des
 débutants.
 
-> 📖 [Objectifs et points clés](Objectifs-et-points-cles.md#05---les-variables-notions-plus-avancées) · [glossaire du cours](A-Glossaire-et-ressources.md).
+> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ## I. Ce que renvoie `id()`
 
