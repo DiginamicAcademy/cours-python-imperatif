@@ -255,6 +255,8 @@ Et l'usage impose le **snake_case** : `nombre_de_commandes`, pas `nombreDeComma
 # Créer une variable voie contenant le nombre à virgule (float) 9.75
 
 # Afficher les variables
+
+# Optionnel : annoter chaque variable avec son type (str, int, bool, float)
 ```
 
 ---
@@ -264,17 +266,15 @@ Et l'usage impose le **snake_case** : `nombre_de_commandes`, pas `nombreDeComma
 ## Correction — Créer ses premières variables
 
 ```python
-prenom = "Victor"
-age = 30
-majeur = True
-voie = 9.75
+prenom: str = "Victor"
+age: int = 30
+majeur: bool = True
+voie: float = 9.75
 
 print(prenom, age, majeur, voie)
 ```
 
 Deux pièges : le booléen s'écrit `True` avec une majuscule, et le nombre à virgule avec un **point** — `9,75` serait deux valeurs séparées par une virgule.
-
-**Qui corrige :** formateur au projecteur, puis vérification croisée en binôme.
 
 ---
 
@@ -349,11 +349,11 @@ print(nombre_entier_positif)
 ```python
 true_or_false = issubclass(bool, int)
 
-print(true_or_false) # True
+print(true_or_false)
 ```
 
 ```python
-print(True + 3) # 4
+print(True + 3)
 ```
 
 - `True` vaut `1`, `False` vaut `0` : **transtypage implicite**.
