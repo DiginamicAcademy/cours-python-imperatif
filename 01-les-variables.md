@@ -2,10 +2,19 @@
 
 # 01 - Les variables
 
+## 0. Introduction
+
 Une variable, c'est une étiquette collée sur une valeur. Toute la programmation
 tient presque dans cette image : on range, on retrouve, on remplace.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
+
+Au programme :
+
+- I. Ce que fait une variable
+- II. Des noms de variables valides
+- III. Affecter, et voir ce qu'on manipule
+- IV. Aller plus loin
 
 ## I. Ce que fait une variable
 
@@ -186,8 +195,6 @@ affecté à `var_2` n'a aucune incidence sur la validité du nom.
 </details>
 
 ## IV. Aller plus loin
-
-> ⏭️ **Facultatif.**
 
 - Référence sur les variables et les types en Python :
   <https://www.learnpython.org/en/Variables_and_Types>

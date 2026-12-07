@@ -2,6 +2,8 @@
 
 # 14 - Les listes
 
+## 0. Introduction
+
 Une variable ne peut ranger qu'une valeur. Dès qu'un programme doit tenir une
 commande, une liste de notes ou un panier, il lui faut un contenant : la liste.
 Vous en avez déjà écrit sans le savoir — `"coucou".split()` en produit une. Ici,
@@ -9,6 +11,15 @@ on apprend à la remplir, la vider, la découper, sans se faire surprendre par
 les index.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
+
+Au programme :
+
+- I. Ce qu'est une liste
+- II. Ajouter ou retirer des éléments
+- III. Récupérer les éléments d'une liste
+- IV. Les slices
+- V. Diverses méthodes de liste
+- VI. Les ranges
 
 ## I. Ce qu'est une liste
 

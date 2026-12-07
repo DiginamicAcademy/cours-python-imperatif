@@ -2,12 +2,20 @@
 
 # 00.1 - Deux paradigmes : impératif et objet
 
+## 0. Introduction
+
 Ce cours enseigne la programmation impérative en Python. Et pourtant, il est
 question d'« objet » dès la première page. Pourquoi ? Parce qu'en Python, tout
 — ou presque — est objet. Pas de panique : on pose ici seulement les mots,
 les concepts reviendront pas à pas.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
+
+Au programme :
+
+- I. La programmation impérative
+- II. La programmation orientée objet
+- III. Les standards de code
 
 ## I. La programmation impérative
 

@@ -2,12 +2,24 @@
 
 # 23 - Les modules
 
+## 0. Introduction
+
 Vous savez écrire des fonctions. Un module, c'est le moment où vous acceptez
 qu'elles vivent dans un autre fichier que celui que vous avez sous les yeux —
 et où vous découvrez que quelqu'un a déjà écrit la moitié de ce que vous alliez
 écrire.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
+
+Au programme :
+
+- I. Définition de module
+- II. Les types de modules
+- III. Importer un module
+- IV. Obtenir la liste des éléments d'un module
+- V. Installer, lister et désinstaller un package avec `pip`
+- VI. Présentation de quelques modules courants
+- VII. Exercices
 
 ## I. Définition de module
 

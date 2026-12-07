@@ -2,11 +2,21 @@
 
 # 18 - Les sets
 
+## 0. Introduction
+
 Un set répond à une question très concrète : « qu'est-ce que j'ai, enlevant les
 doublons ? ». Ni ordre, ni répétition : juste une collection de valeurs
 différentes, et des opérations pour les comparer entre elles.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
+
+Au programme :
+
+- I. Définition
+- II. Valeurs identiques interdites
+- III. Méthodes de sets entre eux
+- IV. Exercices
+- V. Aller plus loin
 
 ## I. Définition
 
@@ -110,8 +120,6 @@ Deux particularités de ce jeu de données méritent un arrêt : `True` et `1` 
 </details>
 
 ## V. Aller plus loin
-
-> ⏭️ **Facultatif.**
 
 - La liste exhaustive des méthodes de set ([w3schools](https://www.w3schools.com/python/python_sets_methods.asp)) couvre notamment `symmetric_difference()`, `isdisjoint()` et `issubset()` : la correction de l'exercice 1 en utilise une que le chapitre ne détaille pas.
 

@@ -2,11 +2,23 @@
 
 # 08 - Les méthodes de chaînes de caractères
 
+## 0. Introduction
+
 Une chaîne sait faire beaucoup plus que se laisser afficher : elle se met en casse,
 se découpe, se cherche, se compte. C'est votre premier contact avec les méthodes
 portées par un objet — et l'atelier qui suit va vous le faire prendre aux doigts.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
+
+Au programme :
+
+- I. Les méthodes liées à la casse
+- II. Remplacer et nettoyer
+- III. Séparer et joindre
+- IV. Contrôler une chaîne
+- V. Compter
+- VI. Chercher
+- VII. La fonction `help()`
 
 ## I. Les méthodes liées à la casse
 

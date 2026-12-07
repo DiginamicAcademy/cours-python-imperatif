@@ -2,6 +2,8 @@
 
 # 12 - Les modules standards de Python
 
+## 0. Introduction
+
 Vous avez déjà appelé `math.sqrt()` et `input()` sans jamais écrire ces
 fonctions. Elles vivent dans des **modules** : des fichiers Python que l'on
 importe au lieu de les réécrire. Ce chapitre ouvre la bibliothèque livrée avec
@@ -9,6 +11,13 @@ Python — celle qu'on télécharge jamais, mais qu'on oublie souvent d'aller
 regarder.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
+
+Au programme :
+
+- I. Ce qu'est un module
+- II. Les modules de la bibliothèque standard
+- III. La fonction `dir()`
+- IV. Créer son propre module
 
 ## I. Ce qu'est un module
 

@@ -2,12 +2,24 @@
 
 # 17 - Les dictionnaires
 
+## 0. Introduction
+
 Une liste range des valeurs dans un ordre : on demande « le troisième élément ».
 Un dictionnaire range des valeurs derrière des noms : on demande « le nom ».
 C'est la structure que l'on retrouve derrière une réponse de web service, un
 enregistrement chargé en mémoire ou un fichier de configuration.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
+
+Au programme :
+
+- I. Définition et création
+- II. Accéder aux valeurs d'un dictionnaire
+- III. Modifier, ajouter ou supprimer une clé
+- IV. Boucler sur un dictionnaire
+- V. Trier un dictionnaire
+- VI. Exercices
+- VII. Aller plus loin
 
 ## I. Définition et création
 
@@ -351,8 +363,6 @@ print("moyenne d'âge des utilisateurs:", total / compteur)
 </details>
 
 ## VII. Aller plus loin
-
-> ⏭️ **Facultatif.**
 
 - Les dictionnaires sont la représentation naturelle d'une réponse de web service en JSON (JavaScript Object Notation) : les exercices de ce chapitre s'enchaînent exactement comme se lit un fichier de données réelles.
 - La méthode `sorted()` avec `key=lambda` est revue en détail dans le [chapitre consacré aux fonctions](19-les-fonctions.md) : c'est le moment d'y revenir si le tri vous a semblé magique.

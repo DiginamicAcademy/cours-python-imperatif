@@ -2,12 +2,22 @@
 
 # 09 - Les opérateurs mathématiques
 
+## 0. Introduction
+
 Vous savez ranger une valeur dans une variable et la retoucher avec une méthode
 de chaîne. Il manque le calcul : additionner, comparer, et se demander si
 quelque chose « est dedans ». Voici les sept opérateurs arithmétiques de Python
 et quelques-uns de leurs cousins.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
+
+Au programme :
+
+- I. Les opérateurs de base
+- II. Les opérations avancées avec la bibliothèque `math`
+- III. L'opérateur d'assignation
+- IV. Les opérateurs de comparaison
+- V. L'opérateur d'appartenance `in`
 
 ## I. Les opérateurs de base
 

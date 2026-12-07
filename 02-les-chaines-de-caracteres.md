@@ -2,10 +2,18 @@
 
 # 02 - Les chaînes de caractères
 
+## 0. Introduction
+
 Écrire du texte en code, c'est choisir comment on le délimite, comment on passe à
 la ligne et comment on écrit un anti-slash sans que le langage y voie un ordre.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
+
+Au programme :
+
+- I. Délimiter une chaîne
+- II. Les chaînes multilignes
+- III. Caractères spéciaux et échappement
 
 ## I. Délimiter une chaîne
 

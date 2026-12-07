@@ -2,6 +2,8 @@
 
 # 10 - Formatter les chaînes de caractères
 
+## 0. Introduction
+
 Afficher `"Résultat : 42"` ne se fait pas de la même main qu'afficher
 `"Résultat : " + str(42)`. Le premier écrit un **modèle** où la valeur vient se
 glisser ; le second empile des morceaux et compte sur vous pour les bonnes
@@ -9,6 +11,14 @@ conversions. Ce chapitre présente les cinq façons de faire, de la plus utilis�
 à la plus artisanale.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
+
+Au programme :
+
+- I. Injecter des variables avec les f-strings
+- II. Réutiliser une chaîne avec la méthode `format()`
+- III. Les options de formatage
+- IV. Concaténer avec l'opérateur `%`
+- V. Concaténer avec l'opérateur `+`
 
 ## I. Injecter des variables avec les f-strings
 

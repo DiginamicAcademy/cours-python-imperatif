@@ -2,12 +2,20 @@
 
 # 05 - Les variables, notions plus avancées
 
+## 0. Introduction
+
 Deux variables qui portent la même valeur ne sont pas deux boîtes identiques :
 ce sont parfois deux étiquettes collées sur le même objet. Ce chapitre installe
 cette image — c'est elle qui explique la moitié des comportements surprenants des
 débutants.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
+
+Au programme :
+
+- I. Ce que renvoie `id()`
+- II. Les affectations multiples
+- III. Les affectations parallèles
 
 ## I. Ce que renvoie `id()`
 

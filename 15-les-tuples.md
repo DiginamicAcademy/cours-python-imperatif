@@ -2,12 +2,21 @@
 
 # 15 - Les tuples
 
+## 0. Introduction
+
 Une liste qui refuse qu'on la modifie, cela paraît inutile. C'est au contraire
 la structure la plus sûre du langage : impossible d'ajouter, d'oublier, de
 trier de travers. Et Python la récompense — un tuple va plus vite qu'une liste à
 contenu identique.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
+
+Au programme :
+
+- I. Définir un tuple
+- II. Convertir entre liste et tuple
+- III. Immuable, mais pas blindé
+- IV. Quel intérêt ?
 
 ## I. Définir un tuple
 

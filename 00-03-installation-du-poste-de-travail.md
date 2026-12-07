@@ -2,12 +2,21 @@
 
 # 00.3 - Installation du poste de travail
 
+## 0. Introduction
+
 On équipe la machine une bonne fois pour toutes : Python pour exécuter du code,
 Git pour récupérer et versionner le travail, VS Code pour l'écrire, et un
 notebook pour consigner ses notes exécutables. Prévoyez un moment calme : une
 installation bâclée se paie pendant tout le parcours.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
+
+Au programme :
+
+- I. Installer Python
+- II. Installer Git
+- III. Installer et configurer VS Code
+- IV. Préparer son espace de notes : Obsidian
 
 ## I. Installer Python
 

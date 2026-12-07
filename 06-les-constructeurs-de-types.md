@@ -2,10 +2,18 @@
 
 # 06 - Les constructeurs de types
 
+## 0. Introduction
+
 Écrire `12`, c'est déjà fabriquer un objet de type `int`. Voir les types comme
 des fabriques d'objets, c'est se donner le moyen de les converter sans deviner.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
+
+Au programme :
+
+- I. Un type est une classe
+- II. Converter d'un type à un autre
+- III. Aller plus loin
 
 ## I. Un type est une classe
 
@@ -113,8 +121,6 @@ plus directe.
 </details>
 
 ## III. Aller plus loin
-
-> ⏭️ **Facultatif.**
 
 - `float("3.14")` fonctionne, `int("3.14")` échoue : un nombre à virgule écrit en
   texte ne devient pas un entier directement. Essayez les deux.

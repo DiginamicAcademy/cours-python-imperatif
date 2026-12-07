@@ -2,12 +2,23 @@
 
 # 22 - Les différentes documentations
 
+## 0. Introduction
+
 Un code qui marche ne suffit pas : il faut qu'il se lise, par votre futur vous
 comme par le collègue qui le reprendra. Il existe plusieurs niveaux de
 documentation en Python, du commentaire posé sur une ligne jusqu'au document
 généré tout seul à partir du fichier source. Ce chapitre les range.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
+
+Au programme :
+
+- I. La documentation en Python
+- II. Les commentaires
+- III. Les docstrings
+- IV. Documenter une variable
+- V. Les annotations de type comme documentation
+- VI. Structure de documentation de fichier
 
 ## I. La documentation en Python
 

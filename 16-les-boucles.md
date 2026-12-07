@@ -2,6 +2,8 @@
 
 # 16 - Les boucles
 
+## 0. Introduction
+
 « Printer chaque élément d'une liste » ne s'écrit pas en huit `print()`. Une
 boucle, c'est un ordre qu'on donne une fois et que Python répète — et tout
 l'enjeu est de savoir **quand il s'arrête**. Vous verrez ici les deux formes de
@@ -9,6 +11,15 @@ boucles, les deux mots-clés qui les commandent, et une écriture compacte qu'il
 faut savoir lire plus que produire.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
+
+Au programme :
+
+- I. La boucle `for`
+- II. La boucle `for… else`
+- III. La boucle `while`
+- IV. `continue` et `break`
+- V. Les compréhensions de listes
+- VI. `any()` et `all()`
 
 ## I. La boucle `for`
 

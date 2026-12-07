@@ -2,12 +2,20 @@
 
 # 00.2 - Introduction à Python
 
+## 0. Introduction
+
 Avant d'écrire la première ligne, savoir ce qu'on manipule : un langage
 interprété, lu par un humain avant de l'être par la machine. Ce chapitre ne
 contient aucun exercice : lisez-le, et installez votre poste de travail dans le
 chapitre suivant.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
+
+Au programme :
+
+- I. Un langage interprété
+- II. Ce qui fait la force de Python
+- III. Ce que vous allez faire de ces deux jours
 
 ## I. Un langage interprété
 

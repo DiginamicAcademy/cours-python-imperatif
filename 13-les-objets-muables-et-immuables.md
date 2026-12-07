@@ -2,12 +2,20 @@
 
 # 13 - Les objets muables et immuables
 
+## 0. Introduction
+
 Deux lignes qui se ressemblent, deux résultats différents : `ma_string.upper()`
 ne change rien à `ma_string`, alors que `ma_liste.sort()` la change pour
 toujours. Ce n'est pas un caprice de Python, c'est une propriété des objets :
 certains se laissent modifier sur place, d'autres non.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
+
+Au programme :
+
+- I. Les objets muables
+- II. Les objets immuables
+- III. Ce que ça change dans votre code
 
 ## I. Les objets muables
 

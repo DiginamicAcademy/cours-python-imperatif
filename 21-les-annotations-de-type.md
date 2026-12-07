@@ -2,6 +2,8 @@
 
 # 21 - Les annotations de type
 
+## 0. Introduction
+
 Python ne demande jamais « quel type est cette variable ? » avant de l'exécuter.
 Les annotations de type consistent à le lui dire quand même, pour que l'éditeur
 et vos collègues le sachent avant le premier appel. Ce chapitre n'ajoute aucune
@@ -9,6 +11,12 @@ notion nouvelle à manipuler : seulement une manière d'écrire ce que l'on sai
 déjà.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
+
+Au programme :
+
+- I. Introduction
+- II. Les nouveautés de la 3.10
+- III. Les annotations usuelles
 
 ## I. Introduction
 

@@ -2,6 +2,8 @@
 
 # 11 - Les structures conditionnelles
 
+## 0. Introduction
+
 Jusqu'ici, vos scripts lisaient leurs instructions de haut en bas, sans jamais
 bifurquer. Une condition, c'est la première bifurcation : on teste quelque
 chose, et on n'exécute du code **que** si le test passe. Tout le reste du
@@ -9,6 +11,14 @@ chapitre est une affaire de détails — l'ordre des branches, l'indentation, et
 la place des gardes.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
+
+Au programme :
+
+- I. Une condition, des branches
+- II. L'importance de l'indentation
+- III. L'opérateur ternaire
+- IV. Les opérateurs logiques
+- V. Le `match case`
 
 ## I. Une condition, des branches
 

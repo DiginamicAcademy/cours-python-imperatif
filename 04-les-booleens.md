@@ -2,11 +2,19 @@
 
 # 04 - Les booléens
 
+## 0. Introduction
+
 Une valeur qui ne peut être que vraie ou fausse semble trop simple pour être
 utile. En réalité, tout le programme en dépend : ce sont les booléens qui
 décident, et ils se cachent dans des endroits surprenants.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
+
+Au programme :
+
+- I. Deux valeurs, et pas une de plus
+- II. Le booléen, un entier qui s'ignore
+- III. La fonction `bool()` : une valeur est-elle « vraie » ?
 
 ## I. Deux valeurs, et pas une de plus
 

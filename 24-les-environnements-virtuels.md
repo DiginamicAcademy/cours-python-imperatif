@@ -2,11 +2,20 @@
 
 # 24 - Les environnements virtuels
 
+## 0. Introduction
+
 `pip install` écrit quelque part. Ce chapitre dit où, et comment faire que ce
 soit ailleurs pour chaque projet. C'est la dernière pierre du cours, et la
 première de tout ce qui suivra.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
+
+Au programme :
+
+- I. Définition
+- II. Création d'un environnement Python
+- III. Exercices
+- IV. Aller plus loin
 
 ## I. Définition
 
@@ -127,8 +136,6 @@ C'est la seconde liste qui porte tout l'enjeu de ce chapitre : `requests` et `f
 </details>
 
 ## IV. Aller plus loin
-
-> ⏭️ **Facultatif.**
 
 - Tenez la main sur un cas concret : créez un environnement pour un dossier de travaux dirigés, activez-le, installez-y un package, puis désactivez-le et constatez avec `pip list` que le Python natif est resté intact.
 - Les environnements virtuels ne sont pas une fin en soi : ils deviennent un prérequis dès qu'un projet s'appuie sur des bibliothèques. C'est le cas du cours consacré à la programmation orientée objet, qui reprend celui-ci et suppose que l'on sait isoler un projet de l'installation partagée avant d'y installer quoi que ce soit. Ce chapitre clôt le cours impératif ; gardez-le sous la main, vous le rouvrirez au premier `pip install` du cours suivant.

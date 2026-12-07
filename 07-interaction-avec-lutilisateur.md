@@ -2,6 +2,8 @@
 
 # 07 - Intéragir avec l'utilisateur
 
+## 0. Introduction
+
 Jusqu'ici vos programmes ne savaient que réciter. Avec `input()`, ils posent une
 question. Et avec cette question arrive le premier piège du parcours : tout ce
 que tape l'utilisateur est du texte.

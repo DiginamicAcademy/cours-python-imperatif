@@ -2,12 +2,27 @@
 
 # 19 - Les fonctions
 
+## 0. Introduction
+
 Jusqu'ici vous donniez vos instructions à l'ordinateur, ligne par ligne. Une
 fonction, c'est un morceau de code que vous nommez une fois pour l'appeler
 autant de fois que vous voulez — et que vous pouvez oublier une fois écrit.
 Tout le reste du cours, et tout programme un peu honnête, repose dessus.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
+
+Au programme :
+
+- I. Définitions
+- II. Le mot clé `return`
+- III. Valeur de retour d'une fonction
+- IV. Les paramètres d'une fonction
+- V. Hiérarchie du code
+- VI. Les fonctions `lambda`
+- VII. Passage d'un paramètre par référence
+- VIII. Récursivité
+- IX. Exercices
+- X. Aller plus loin
 
 ## I. Définitions
 
@@ -397,8 +412,6 @@ Le marquage `m[y][x] = -1` est la clé : la case visitée cesse d'être un chem
 </details>
 
 ## X. Aller plus loin
-
-> ⏭️ **Facultatif.**
 
 - La recherche dichotomique et le parcours d'arborescence de ce chapitre sont deux visages de la même idée : un problème se résout en rappelant la même fonction sur une partie plus petite du problème.
 - La signature `def find_maze_exit(m: list[list[int]], x: int, y: int):` de la correction facultative annonce le chapitre suivant sur les [annotations de type](21-les-annotations-de-type.md) : vous pouvez déjà la lire comme « `m` est une liste de listes d'entiers, `x` et `y` sont des entiers ».

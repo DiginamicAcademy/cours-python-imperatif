@@ -2,12 +2,24 @@
 
 # 20 - Les arguments flexibles
 
+## 0. Introduction
+
 Vous savez écrire `add(2, 3)`. Mais que fait-on quand on ne sait pas combien
 de valeurs l'appelant va transmettre, ou quand on veut accepter des options
 nommées sans multiplier les paramètres ? Deux écritures règlent ça, et vous les
 croiserez dans presque toute la documentation de Python.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
+
+Au programme :
+
+- I. Introduction
+- II. `*args` : arguments de fonction positionnels
+- III. `**kwargs` : arguments de fonction par mot-clé
+- IV. Combinaison de `*args` et `**kwargs`
+- V. Utilisations courantes
+- VI. Exercices
+- VII. Aller plus loin
 
 ## I. Introduction
 
@@ -194,8 +206,6 @@ Le second appel, `affiche_details("Test", a=10, b=20)`, montre que `*args` peut 
 </details>
 
 ## VII. Aller plus loin
-
-> ⏭️ **Facultatif.**
 
 - `sum()` employée dans la correction de l'exercice 1 est une fonction intégrée qui additionne les éléments d'une séquence : elle remplace avantageusement l'accumulateur écrit à la main dans un `for`.
 - Les wrappers et les fonctions de log évoqués plus haut deviennent concrets quand on découvre les décorateurs, dans le cours consacré à la programmation orientée objet.
