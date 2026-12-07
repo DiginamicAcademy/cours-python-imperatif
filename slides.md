@@ -25,7 +25,7 @@ footer: "![height:20px](assets/Logo-diginamic-color-blk.png)"
 
 # Python impératif — les fondamentaux
 
-## Deux journées, de la variable à l'environnement virtuel
+## De la variable à l'environnement virtuel
 
 ---
 
@@ -38,42 +38,37 @@ footer: "![height:20px](assets/Logo-diginamic-color-blk.png)"
 ## Ce que couvre ce cours
 
 - Les briques que vous retrouverez dans tous les langages et tous les projets.
-- Jour 1 : les fondations — variables, types, chaînes, saisie, opérateurs, conditions, modules.
-- Jour 2 : les conteneurs, les boucles, les fonctions, puis les réflexes professionnels — documenter, découper, isoler.
 - Un travail pratique clos le cours : il mobilise l'ensemble de ces briques sur un jeu de données réel.
 
 ---
 
-<!-- _class: lead -->
+## Programme — de la variable aux conditions
 
-# Jour 1
-
-## Des variables aux objets muables et immuables
+| Chapitre | Titre |
+|---|---|
+| 00.1 | Deux paradigmes : impératif et objet |
+| 00.2 | Introduction à Python |
+| 00.3 | Installation du poste de travail |
+| 01 | Les variables |
+| 02 | Les chaînes de caractères |
+| 03 | Les nombres |
+| 04 | Les booléens |
+| 05 | Les variables, notions plus avancées |
 
 ---
 
-## Agenda du jour 1
+## Programme — des chaînes aux objets muables
 
-| Chapitre | Titre | Durée |
-|---|---|---|
-| 00.1 | Deux paradigmes : impératif et objet | 15 min |
-| 00.2 | Introduction à Python | 10 min |
-| 00.3 | Installation du poste de travail | 30 min |
-| 01 | Les variables | 20 min |
-| 02 | Les chaînes de caractères | 15 min |
-| 03 | Les nombres | 10 min |
-| 04 | Les booléens | 10 min |
-| 05 | Les variables, notions plus avancées | 25 min |
-| 06 | Les constructeurs de types | 15 min |
-| 07 | Intéragir avec l'utilisateur | 10 min |
-| 08 | Les méthodes de chaînes de caractères | 35 min |
-| 09 | Les opérateurs mathématiques | 30 min |
-| 10 | Formatter les chaînes de caractères | 30 min |
-| 11 | Les structures conditionnelles | 40 min (+ 12 fac.) |
-| 12 | Les modules standards de Python | 30 min (+ 8 fac.) |
-| 13 | Les objets muables et immuables | 15 min |
-
-≈ 340 min de lecture et d'ateliers, extensions facultatives non comptées.
+| Chapitre | Titre |
+|---|---|
+| 06 | Les constructeurs de types |
+| 07 | Intéragir avec l'utilisateur |
+| 08 | Les méthodes de chaînes de caractères |
+| 09 | Les opérateurs mathématiques |
+| 10 | Formatter les chaînes de caractères |
+| 11 | Les structures conditionnelles |
+| 12 | Les modules standards de Python |
+| 13 | Les objets muables et immuables |
 
 ---
 
@@ -97,10 +92,27 @@ footer: "![height:20px](assets/Logo-diginamic-color-blk.png)"
 
 ## Impératif, déclaratif, objet
 
-- **Impératif** = les étapes. **Déclaratif** = le résultat attendu, la machine choisit comment.
-- En SQL on déclare ce qu'on veut récupérer ; en Python on écrit le comment.
-- La programmation orientée objet est une autre manière d'imaginer, construire et organiser son code — ce sera le cours suivant.
-- Les standards de code (PEP 8) fixent le style attendu : un code lisible par d'autres.
+**Impératif** : les étapes, dans l'ordre.
+
+```python
+total = 0
+total = total + 3
+print(total)
+```
+
+**Déclaratif** : le résultat voulu, la machine choisit comment.
+
+```sql
+SELECT nom FROM clients WHERE ville = 'Lyon';
+```
+
+**Objet** : des responsabilités, pas des étapes.
+
+```python
+class Chien:
+    def aboyer(self):
+        print("Wouf")
+```
 
 ---
 
@@ -1014,39 +1026,29 @@ Un collègue écrit `notes.sort()` puis `print(sorted(notes))` et s'étonne du r
 
 ---
 
-## Clôture du jour 1
+## Clôture de la première partie
 
 - Vous savez manipuler les quatre types de base, décider, répéter un peu, et appeler une méthode.
-- Ce que le jour 2 vient vérifier : les **conteneurs** (liste, tuple, dictionnaire, set), les **vraies boucles**, et les **fonctions**.
+- Ce que la suite vient vérifier : les **conteneurs** (liste, tuple, dictionnaire, set), les **vraies boucles**, et les **fonctions**.
 - Avant de partir : relire les cases cochées de vos ateliers, et noter la question qui vous reste.
 
 ---
 
-<!-- _class: lead -->
+## Programme — des conteneurs à l'environnement virtuel
 
-# Jour 2
-
-## Des conteneurs à l'environnement virtuel
-
----
-
-## Agenda du jour 2
-
-| Chapitre | Titre | Durée |
-|---|---|---|
-| 14 | Les listes | 45 min |
-| 15 | Les tuples | 20 min (+ 6 fac.) |
-| 16 | Les boucles | 55 min (+ 8 fac.) |
-| 17 | Les dictionnaires | 35 min |
-| 18 | Les sets | 15 min |
-| 19 | Les fonctions | 45 min |
-| 20 | Les arguments flexibles | 25 min |
-| 21 | Les annotations de type | 20 min |
-| 22 | Les différentes documentations | 20 min |
-| 23 | Les modules | 45 min |
-| 24 | Les environnements virtuels | 30 min |
-
-≈ 355 min de lecture et d'ateliers, extensions facultatives non comptées.
+| Chapitre | Titre |
+|---|---|
+| 14 | Les listes |
+| 15 | Les tuples |
+| 16 | Les boucles |
+| 17 | Les dictionnaires |
+| 18 | Les sets |
+| 19 | Les fonctions |
+| 20 | Les arguments flexibles |
+| 21 | Les annotations de type |
+| 22 | Les différentes documentations |
+| 23 | Les modules |
+| 24 | Les environnements virtuels |
 
 ---
 
@@ -2072,16 +2074,14 @@ Le chemin affiché par la vérification doit se trouver **dans le dossier de l'e
 **TP-01 — Analyser deux jeux de données**
 
 - Un premier exercice sur trente citations d'un auteur, un second sur le Titanic avec le seul module `csv`.
-- Environ deux heures, **en dehors des deux journées**, plus un approfondissement.
-- Il mobilise l'ensemble des briques des deux jours, sur des données réelles.
+- **En dehors des séances**, plus un approfondissement.
+- Il mobilise l'ensemble des briques du cours, sur des données réelles.
 - Deux choses que le cours n'a pas faites y sont écrites noir sur blanc.
 
 ---
 
-## Clôture des deux jours
+## Clôture du cours
 
-- Jour 1 : les briques — variables, types, chaînes, saisie, opérateurs, conditions, modules standards.
-- Jour 2 : les conteneurs, les boucles, les fonctions, puis documenter, découper, isoler.
 - Ce qui reste à faire pour vous : le TP, et un projet à vous, du début à la fin.
 - Le cours suivant prend la suite : la programmation orientée objet.
 
