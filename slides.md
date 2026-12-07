@@ -42,33 +42,19 @@ footer: "![height:20px](assets/Logo-diginamic-color-blk.png)"
 
 ---
 
-## Programme — de la variable aux conditions
+## Le programme des 24 chapitres
 
-| Chapitre | Titre |
-|---|---|
-| 00.1 | Deux paradigmes : impératif et objet |
-| 00.2 | Introduction à Python |
-| 00.3 | Installation du poste de travail |
-| 01 | Les variables |
-| 02 | Les chaînes de caractères |
-| 03 | Les nombres |
-| 04 | Les booléens |
-| 05 | Les variables, notions plus avancées |
-
----
-
-## Programme — des chaînes aux objets muables
-
-| Chapitre | Titre |
-|---|---|
-| 06 | Les constructeurs de types |
-| 07 | Intéragir avec l'utilisateur |
-| 08 | Les méthodes de chaînes de caractères |
-| 09 | Les opérateurs mathématiques |
-| 10 | Formatter les chaînes de caractères |
-| 11 | Les structures conditionnelles |
-| 12 | Les modules standards de Python |
-| 13 | Les objets muables et immuables |
+| # | Chapitre | # | Chapitre | # | Chapitre |
+|---|---|---|---|---|---|
+| 00.1 | Deux paradigmes | 07 | Interagir avec l'utilisateur | 16 | Les boucles |
+| 00.2 | Introduction à Python | 08 | Méthodes de chaînes | 17 | Les dictionnaires |
+| 00.3 | Installation du poste | 09 | Opérateurs mathématiques | 18 | Les sets |
+| 01 | Les variables | 10 | Formater les chaînes | 19 | Les fonctions |
+| 02 | Les chaînes de caractères | 11 | Conditions | 20 | Arguments flexibles |
+| 03 | Les nombres | 12 | Modules standards | 21 | Annotations de type |
+| 04 | Les booléens | 13 | Muable et immuable | 22 | Documentation |
+| 05 | Variables avancées | 14 | Les listes | 23 | Les modules |
+| 06 | Constructeurs de types | 15 | Les tuples | 24 | Environnements virtuels |
 
 ---
 
@@ -1037,24 +1023,6 @@ Un collègue écrit `notes.sort()` puis `print(sorted(notes))` et s'étonne du r
 - Vous savez manipuler les quatre types de base, décider, répéter un peu, et appeler une méthode.
 - Ce que la suite vient vérifier : les **conteneurs** (liste, tuple, dictionnaire, set), les **vraies boucles**, et les **fonctions**.
 - Avant de partir : relire les cases cochées de vos ateliers, et noter la question qui vous reste.
-
----
-
-## Programme — des conteneurs à l'environnement virtuel
-
-| Chapitre | Titre |
-|---|---|
-| 14 | Les listes |
-| 15 | Les tuples |
-| 16 | Les boucles |
-| 17 | Les dictionnaires |
-| 18 | Les sets |
-| 19 | Les fonctions |
-| 20 | Les arguments flexibles |
-| 21 | Les annotations de type |
-| 22 | Les différentes documentations |
-| 23 | Les modules |
-| 24 | Les environnements virtuels |
 
 ---
 
