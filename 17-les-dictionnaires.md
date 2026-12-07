@@ -19,8 +19,6 @@ enregistrement chargé en mémoire ou un fichier de configuration.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
----
-
 ## I. Définition et création
 
 Le dictionnaire Python est une structure de donnée régie par l'association clé - valeur. Il est l'équivalent du tableau associatif en PHP, ou de la Map en JavaScript. Il peut avoir une syntaxe proche du JSON lorsque ses clés sont des strings, ce qui le rend très adapté pour le web.
@@ -33,8 +31,6 @@ mon_dict = {
     "prenom": "Gérard"
 }
 ```
-
----
 
 ## II. Accéder aux valeurs d'un dictionnaire
 
@@ -83,8 +79,6 @@ print(mon_dict.get(3, "La clé demandée n'existe pas !"))
 > 📓 Conseil d'utilisation
 >
 > Utiliser `dict.get(clé)` au lieu de `dict[clé]` permet de boucler sur une liste de dictionnaires aux données incomplètes sans risquer de planter la boucle si une clé n'existe pas dans l'un d'entre eux.
-
----
 
 ## III. Modifier, ajouter ou supprimer une clé
 
@@ -136,8 +130,6 @@ if 2 in mon_dict: # contrôler la présence de la clé pour éviter de soulever 
 print(mon_dict)
 ```
 
----
-
 ## IV. Boucler sur un dictionnaire
 
 Il est possible de boucler sur un dictionnaire directement avec une boucle `for`, et cela va, par défaut, **boucler sur les clés**.
@@ -186,8 +178,6 @@ for key, value in mon_dict.items(): # Séparation de la clé et la valeur en 2 v
     print(f"la clé {key} a pour valeur {value}")
 ```
 
----
-
 ## V. Trier un dictionnaire
 
 On peut utiliser les méthodes `sort()` et `sorted()` en passant en paramètre la liste de tuples obtenue à partir de la méthode `dict.items()`, et utiliser le paramètre `key` pour utiliser une fonction `lambda` de tri (nous verrons les fonctions lambda dans le [chapitre consacré aux fonctions](19-les-fonctions.md)). Enfin, la liste de tuples triée obtenue peut être reconvertie en dictionnaire.
@@ -207,8 +197,6 @@ mon_dict = {
 sorted_dict = sorted(mon_dict.items(), key=lambda x: x[1])
 print(dict(sorted_dict))
 ```
-
----
 
 ## VI. Exercices
 
@@ -265,7 +253,7 @@ mes_sites = {
 
 > 📌 [Documentation de pprint](https://docs.python.org/fr/3/library/pprint.html)
 
-### Exercice 1 — Ajouter un utilisateur (~4 min)
+### Exercice 1 — Ajouter un utilisateur
 
 ```python
 # Ajouter un nouvel utilisateur à "Mon super site" avec le nom, prénom, date de naissance et nombre d'abonnés de votre choix et printer le dictionnaire obtenu avec pprint pour obtenir un résultat plus lisible
@@ -291,9 +279,7 @@ pprint(mes_sites)
 
 </details>
 
----
-
-### Exercice 2 — Supprimer une abonnée (~4 min)
+### Exercice 2 — Supprimer une abonnée
 
 ```python
 # Supprimer l'abonnée Patricia Kaas et printer le dictionnaire obtenu avec pprint
@@ -312,9 +298,7 @@ pprint(mes_sites)
 
 </details>
 
----
-
-### Exercice 3 — Somme des abonnés de tous les sites (~6 min)
+### Exercice 3 — Somme des abonnés de tous les sites
 
 ```python
 # Retourner la somme du nombre d'abonnés de tous les utilisateurs de tous les sites à l'aide d'une boucle
@@ -338,9 +322,7 @@ print("nombre total d'abonné de tous les utilisateurs:", total)
 
 </details>
 
----
-
-### Exercice 4 — Moyenne d'âge des utilisateurs (~6 min)
+### Exercice 4 — Moyenne d'âge des utilisateurs
 
 ```python
 # Retourner la moyenne des âges en années des utilisateurs
@@ -378,16 +360,12 @@ print("moyenne d'âge des utilisateurs:", total / compteur)
 
 </details>
 
----
-
 ## VII. Aller plus loin
 
 > ⏭️ **Facultatif.**
 
 - Les dictionnaires sont la représentation naturelle d'une réponse de web service en JSON (JavaScript Object Notation) : les exercices de ce chapitre s'enchaînent exactement comme se lit un fichier de données réelles.
 - La méthode `sorted()` avec `key=lambda` est revue en détail dans le [chapitre consacré aux fonctions](19-les-fonctions.md) : c'est le moment d'y revenir si le tri vous a semblé magique.
-
----
 
 ## Points clés
 

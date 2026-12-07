@@ -18,13 +18,9 @@ croiserez dans presque toute la documentation de Python.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
----
-
 ## I. Introduction
 
 En Python, `*args` et `**kwargs` sont des concepts puissants pour gérer les arguments de fonction de manière flexible. Ils permettent de traiter un nombre variable d'arguments positionnels (`*args`) et d'arguments par mot-clé (`**kwargs`) dans une fonction.
-
----
 
 ## II. `*args` : arguments de fonction positionnels
 
@@ -39,8 +35,6 @@ ma_fonction(1, 2, 3, 4, 5)
 ```
 
 Dans cet exemple, la fonction `ma_fonction` accepte un nombre variable d'arguments positionnels, puis les affiche un par un.
-
----
 
 ## III. `**kwargs` : arguments de fonction par mot-clé
 
@@ -57,8 +51,6 @@ ma_fonction(nom="Alice", age=30, ville="Paris")
 ```
 
 Dans cet exemple, la fonction `ma_fonction` accepte un nombre variable d'arguments par mot-clé, puis les affiche avec leur nom et leur valeur.
-
----
 
 ## IV. Combinaison de `*args` et `**kwargs`
 
@@ -77,8 +69,6 @@ ma_fonction("Premier", 2, 3, nom="Alice", age=30, ville="Paris")
 
 Dans cet exemple, `arg1` est un argument positionnel, `*args` reçoit les arguments positionnels supplémentaires, et `**kwargs` reçoit les arguments par mot-clé.
 
----
-
 ## V. Utilisations courantes
 
 `*args` et `**kwargs` sont couramment utilisés pour créer des fonctions flexibles qui peuvent traiter un nombre variable d'arguments. Voici quelques utilisations courantes :
@@ -87,11 +77,9 @@ Dans cet exemple, `arg1` est un argument positionnel, `*args` reçoit les argume
 - Créer des fonctions de log pour enregistrer des informations sur les appels de fonctions, notamment les arguments et les valeurs de retour.
 - Créer des fonctions utilitaires qui doivent interagir avec un grand nombre d'arguments.
 
----
-
 ## VI. Exercices
 
-### Exercice 1 — Somme et affichage avec `*args` (~5 min)
+### Exercice 1 — Somme et affichage avec `*args`
 
 ```python
 # 1. Créez une fonction `addition` qui prend un nombre variable d'arguments et retourne leur somme. Testez la fonction.
@@ -125,9 +113,7 @@ liste_arguments(1, 2, 3, 4)     # Devrait afficher chaque nombre sur une nouvell
 
 </details>
 
----
-
-### Exercice 2 — Informations et produit avec `**kwargs` (~7 min)
+### Exercice 2 — Informations et produit avec `**kwargs`
 
 ```python
 # 1. Créez une fonction `infos_personnelles` qui prend un nombre variable d'arguments par mot-clé et affiche ces informations. Testez la fonction.
@@ -177,9 +163,7 @@ print(multiplication_kwargs(x=1, y=10, z=0.5))  # Devrait afficher 5.0
 
 </details>
 
----
-
-### Exercice 3 — Tout combiner (~3 min)
+### Exercice 3 — Tout combiner
 
 ```python
 # 1. Créez une fonction `affiche_details` qui accepte un argument positionnel, un nombre variable d'arguments positionnels et un nombre variable d'arguments par mot-clé. Testez la fonction.
@@ -218,16 +202,12 @@ Le second appel, `affiche_details("Test", a=10, b=20)`, montre que `*args` peut 
 
 </details>
 
----
-
 ## VII. Aller plus loin
 
 > ⏭️ **Facultatif.**
 
 - `sum()` employée dans la correction de l'exercice 1 est une fonction intégrée qui additionne les éléments d'une séquence : elle remplace avantageusement l'accumulateur écrit à la main dans un `for`.
 - Les wrappers et les fonctions de log évoqués plus haut deviennent concrets quand on découvre les décorateurs, dans le cours consacré à la programmation orientée objet.
-
----
 
 ## Points clés
 

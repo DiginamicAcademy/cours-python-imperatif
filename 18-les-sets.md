@@ -16,8 +16,6 @@ différentes, et des opérations pour les comparer entre elles.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
----
-
 ## I. Définition
 
 Le set est un type de Collection dans Python. Il n'est **pas ordonné**, c'est-à-dire que l'ordre des éléments n'est pas préservé, et **non modifiable**. On ne peut ni ajouter, ni enlever des éléments après son initialisation. Il s'initialise avec des accolades. Il peut contenir tout type de données primitives (les collections sont exclues).
@@ -25,8 +23,6 @@ Le set est un type de Collection dans Python. Il n'est **pas ordonné**, c'est-�
 ```python
 mon_set = {"mon", "super", "set"}
 ```
-
----
 
 ## II. Valeurs identiques interdites
 
@@ -41,8 +37,6 @@ print(duplicats_interdit) # {1, 2, 3}
 my_list = [1, 2, 3, 1]
 print(set(my_list)) # {1, 2, 3}
 ```
-
----
 
 ## III. Méthodes de sets entre eux
 
@@ -86,11 +80,9 @@ print(union) # {'rhubarbe', 'kaki', 'orange', 'banane', 'poire', 'pomme'}
 
 > 📌 [Liste exhaustive des méthodes de set](https://www.w3schools.com/python/python_sets_methods.asp).
 
----
-
 ## IV. Exercices
 
-### Exercice 1 — Union, éléments communs, éléments distincts (~7 min)
+### Exercice 1 — Union, éléments communs, éléments distincts
 
 ```python
 # A l'aide d'une méthode de set
@@ -125,15 +117,11 @@ Deux particularités de ce jeu de données méritent un arrêt : `True` et `1` 
 
 </details>
 
----
-
 ## V. Aller plus loin
 
 > ⏭️ **Facultatif.**
 
 - La liste exhaustive des méthodes de set ([w3schools](https://www.w3schools.com/python/python_sets_methods.asp)) couvre notamment `symmetric_difference()`, `isdisjoint()` et `issubset()` : la correction de l'exercice 1 en utilise une que le chapitre ne détaille pas.
-
----
 
 ## Points clés
 

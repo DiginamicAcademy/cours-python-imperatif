@@ -17,8 +17,6 @@ des fabriques d'objets, c'est se donner le moyen de les converter sans deviner.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
----
-
 ## I. Un type est une classe
 
 ### A. Déclarer une variable, c'est instancier
@@ -43,8 +41,6 @@ analyse la valeur écrite à droite du signe égal.
 
 Gardez pourtant la seconde en tête : elle devient indispensable quand le type n'est
 pas devinable, c'est-à-dire quand la valeur arrive d'une conversion.
-
----
 
 ## II. Converter d'un type à un autre
 
@@ -82,9 +78,7 @@ langage : une chaîne qui ne décrit pas un nombre ne devient pas un nombre.
 Vous verrez au chapitre 07 pourquoi ce détail est capital : tout ce que saisit un
 utilisateur arrive sous forme de chaîne, et se convertit donc **explicitement**.
 
----
-
-### Exercice 1 — Types et conversions (≈ 7 min)
+### Exercice 1 — Types et conversions
 
 Complétez les trois `print()` du script ci-dessous, sans modifier les variables déjà
 déclarées.
@@ -128,8 +122,6 @@ plus directe.
 
 </details>
 
----
-
 ## III. Aller plus loin
 
 > ⏭️ **Facultatif.**
@@ -138,8 +130,6 @@ plus directe.
   texte ne devient pas un entier directement. Essayez les deux.
 - `bool("")` et `bool("0")` ne se ressemblent pas autant qu'il y paraît :
   retrouvez la règle du chapitre 04, puis vérifiez-la avec `print()`.
-
----
 
 ## Points clés
 

@@ -18,8 +18,6 @@ les concepts reviendront pas à pas.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
----
-
 ## I. La programmation impérative
 
 ### A. Décrire des étapes
@@ -51,8 +49,6 @@ Les deux approches coexistent et se complètent. En SQL (le langage des bases de
 données), on déclare ce qu'on veut récupérer ; en Python, on écrit le comment.
 Retenez simplement cette distinction : **impératif = les étapes, déclaratif = le
 résultat attendu**.
-
----
 
 ## II. La programmation orientée objet
 
@@ -103,8 +99,6 @@ utiliserez en appelant des méthodes sur des chaînes de caractères plus loin d
 ce cours. Pas besoin de savoir *construire* un objet pour commencer : il faut
 surtout accepter que **votre variable est un objet**.
 
----
-
 ## III. Les standards de code
 
 Écrire du code qui fonctionne ne suffit pas : il faut écrire du code que quelqu'un
@@ -115,8 +109,6 @@ le document qui fixe les conventions d'écriture du code Python) :
 <https://peps.python.org/pep-0008/>. Vous n'avez pas à la mémoriser. Gardez
 seulement l'idée qu'il existe une manière attendue d'écrire du Python, et que les
 outils de l'écosystème la vérifient pour vous.
-
----
 
 ## Points clés
 

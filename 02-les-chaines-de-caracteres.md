@@ -17,8 +17,6 @@ la ligne et comment on écrit un anti-slash sans que le langage y voie un ordre.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
----
-
 ## I. Délimiter une chaîne
 
 ### A. Simple quote ou double quote
@@ -51,8 +49,6 @@ String doubleQuote = "Ok, là j'accepte.";
 
 Autant prendre la bonne habitude dès le premier langage.
 
----
-
 ## II. Les chaînes multilignes
 
 Une chaîne ordinaire ne peut pas s'étendre sur plusieurs lignes du fichier source.
@@ -79,8 +75,6 @@ print(simple_quote_triple)
 Notez le troisième exemple : en plus de passer à la ligne, les triples quotes
 laissent les apostrophes tranquilles. C'est ce qui en fait l'outil naturel pour les
 blocages de documentation de fonction, que vous croiserez au chapitre 22.
-
----
 
 ## III. Caractères spéciaux et échappement
 
@@ -131,8 +125,6 @@ print(pathraw)
 
 La première ligne est l'écriture classique : chaque `\` doit être échappé par un
 `\`. La seconde, plus lisible, est la chaîne brute : le texte est écrit tel quel.
-
----
 
 ## Points clés
 

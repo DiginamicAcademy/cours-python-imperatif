@@ -17,8 +17,6 @@ chapitre suivant.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
----
-
 ## I. Un langage interprété
 
 Python a été créé par **Guido van Rossum**, et une version 1.0 est publiée en
@@ -37,8 +35,6 @@ Le prix de ce confort : un programme interprété s'exécute généralement moi
 qu'un programme compilé. Pour l'immense majorité des scripts d'entreprise, la
 différence est imperceptible — et le temps gagné à écrire le code est bien
 supérieur au temps perdu à l'exécuter.
-
----
 
 ## II. Ce qui fait la force de Python
 
@@ -59,8 +55,6 @@ gagner en popularité au fil des années, notamment dans la **science des donné
 (*data science*), les mathématiques et l'**intelligence artificielle** (**IA**).
 Son essor récent vient surtout de ces trois domaines.
 
----
-
 ## III. Ce que vous allez faire de ces deux jours
 
 Ce cours ne cherche pas à couvrir tout Python : il couvre la **programmation
@@ -76,8 +70,6 @@ et dans tous les projets.
 
 Un travail pratique clos le cours : il mobilise l'ensemble de ces briques sur un
 jeu de données réel. Il est noté, son corrigé n'est donc pas publié avec le support.
-
----
 
 ## Points clés
 

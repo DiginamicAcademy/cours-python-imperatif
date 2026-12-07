@@ -8,7 +8,7 @@ Ce dossier garde le **TP de fin de cours**, qui porte sur l'ensemble du programm
 
 | Élément | Détail |
 | --- | --- |
-| [TP-01-analyse-donnees.md](TP-01-analyse-donnees.md) | l'énoncé du TP : deux jeux de données à exploiter, ≈ 2 h + un approfondissement |
+| [TP-01-analyse-donnees.md](TP-01-analyse-donnees.md) | l'énoncé du TP : deux jeux de données à exploiter |
 | `data/titanic_survival.csv` | les 14 colonnes des passagers du Titanic, données du TP |
 | [`citations-hors-ligne/`](citations-hors-ligne/README.md) | le corpus de citations qui remplace le module en ligne quand le réseau manque |
 

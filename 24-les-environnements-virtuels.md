@@ -18,15 +18,11 @@ première de tout ce qui suivra.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
----
-
 ## I. Définition
 
 Un environnement virtuel est une version de python indépendante de la version installée sur le système d'exploitation. Il contiendra également des librairies différentes que le python natif, en fonction des besoin du projet.
 
 ![Deux sorties de `pip list` côte à côte : à gauche, un interpréteur déjà chargé de bibliothèques de données ; à droite, un environnement neuf où ne figurent que `pip`, `setuptools` et `wheel`](assets/venv-pip-list.png)
-
----
 
 ## II. Création d'un environnement Python
 
@@ -70,11 +66,9 @@ Vous devriez voir le chemin de dossier de l'interpréteur courant, et il devrait
 deactivate
 ```
 
----
-
 ## III. Exercices
 
-### Exercice 1 — Création et activation d'un environnement virtuel (~7 min)
+### Exercice 1 — Création et activation d'un environnement virtuel
 
 1. Ouvrez un terminal.
 2. Créez un environnement virtuel nommé `myenv` en utilisant Python 3.11.
@@ -103,9 +97,7 @@ python -c "import sys; print(sys.executable)"
 
 </details>
 
----
-
-### Exercice 2 — Installation de packages dans l'environnement virtuel (~7 min)
+### Exercice 2 — Installation de packages dans l'environnement virtuel
 
 1. Assurez-vous que l'environnement virtuel `myenv` est activé.
 2. Installez les packages `requests` et `flask`.
@@ -124,9 +116,7 @@ pip list
 
 </details>
 
----
-
-### Exercice 3 — Désactivation de l'environnement virtuel (~6 min)
+### Exercice 3 — Désactivation de l'environnement virtuel
 
 1. Avec l'environnement virtuel `myenv` activé, désactivez l'environnement.
 2. Vérifiez que l'environnement virtuel est désactivé et afficher de nouveau la liste des packages qui sont installés.
@@ -146,16 +136,12 @@ C'est la seconde liste qui porte tout l'enjeu de ce chapitre : `requests` et `f
 
 </details>
 
----
-
 ## IV. Aller plus loin
 
 > ⏭️ **Facultatif.**
 
 - Tenez la main sur un cas concret : créez un environnement pour un dossier de travaux dirigés, activez-le, installez-y un package, puis désactivez-le et constatez avec `pip list` que le Python natif est resté intact.
 - Les environnements virtuels ne sont pas une fin en soi : ils deviennent un prérequis dès qu'un projet s'appuie sur des bibliothèques. C'est le cas du cours consacré à la programmation orientée objet, qui reprend celui-ci et suppose que l'on sait isoler un projet de l'installation partagée avant d'y installer quoi que ce soit. Ce chapitre clôt le cours impératif ; gardez-le sous la main, vous le rouvrirez au premier `pip install` du cours suivant.
-
----
 
 ## Points clés
 

@@ -9,8 +9,6 @@ leur définition, puis les ressources de référence — la documentation offici
 en tête. Chaque terme se travaille dans le chapitre indiqué entre parenthèses :
 c'est là qu'il est manipulé, pas ici.
 
----
-
 ## Acronymes
 
 | Sigle | Signification | En clair |
@@ -32,8 +30,6 @@ c'est là qu'il est manipulé, pas ici.
 | **venv** | virtual environment | le module qui crée un environnement virtuel, c'est-à-dire un Python isolé pour un projet |
 | **VS Code** | Visual Studio Code | l'éditeur installé au chapitre d'ouverture : gratuit, multiplateforme, extensible |
 | **XOR** | eXclusive OR | le « ou » exclusif : vrai quand un seul des deux opérandes est vrai |
-
----
 
 ## Termes techniques clés
 
@@ -81,8 +77,6 @@ c'est là qu'il est manipulé, pas ici.
 - **`*args` et `**kwargs`** — les deux écritures qui laissent une fonction accepter autant d'arguments positionnels ou nommés qu'on lui en passe (chap. 20).
 - **Valeur de retour** — ce qu'une fonction rend par `return` ; sans `return`, elle rend quand même `None`, la valeur du rien (chap. 19).
 
----
-
 ## Ressources utiles
 
 ### La documentation du langage
@@ -104,8 +98,6 @@ c'est là qu'il est manipulé, pas ici.
 - **pip** — <https://pypi.org/project/pip/> — l'outil derrière `pip install`, `pip list`, `pip uninstall`.
 - **Le module `venv`** — <https://docs.python.org/3.11/library/venv.html> — la création et l'activation d'un environnement virtuel.
 - **quote** — <https://pypi.org/project/quote/> — le paquet de citations employé par le travail pratique de fin de cours.
-
----
 
 ## Dans ce cours
 

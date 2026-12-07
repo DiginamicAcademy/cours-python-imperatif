@@ -17,8 +17,6 @@ que tape l'utilisateur est du texte.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
----
-
 ## I. La fonction `input()`
 
 ### A. Poser une question, stocker la réponse
@@ -58,9 +56,7 @@ maîtrisez pas les conditions (chapitre 11), cette conversion peut échouer si
 l'utilisateur tape autre chose qu'un nombre : le programme s'arrête sur une erreur,
 et c'est acceptable à ce stade.
 
----
-
-### Exercice 1 — Recueillir une fiche (≈ 4 min)
+### Exercice 1 — Recueillir une fiche
 
 Complétez le script : demandez le nom, le prénom et l'âge de l'utilisateur, puis
 affichez toutes les informations à la fin du script.
@@ -90,7 +86,7 @@ convertis en `int`.
 
 </details>
 
-### Exercice 2 — Calculer à partir d'une saisie (≈ 5 min)
+### Exercice 2 — Calculer à partir d'une saisie
 
 Complétez le script : demandez à l'utilisateur un nombre entier, puis affichez ce
 nombre auquel vous aurez préalablement ajouté `3.14`.
@@ -117,8 +113,6 @@ Pour s'en convaincre, remplacez un instant `print(int(nombre) + 3.14)` par
 `print(type(int(nombre) + 3.14))`.
 
 </details>
-
----
 
 ## Points clés
 

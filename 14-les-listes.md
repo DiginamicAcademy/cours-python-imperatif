@@ -19,8 +19,6 @@ les index.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
----
-
 ## I. Ce qu'est une liste
 
 Les listes permettent de **représenter des collections d'objets** dans Python. Elles sont appelées `array` ou tableau dans PHP ou JavaScript. Elles vont pouvoir contenir des types d'objets différents ou non, et on va pouvoir faire des opérations d'ajout, de suppression, de modification.
@@ -35,8 +33,6 @@ liste_mix     = [1, "Super", True, [1, 2, "Bonjour"]]
 Les listes reposent sur un système d'index, ce qui en fait des objets **ordonnés**. Les fonctions qui sont appliquées à une liste vont changer la valeur de la liste en mémoire : c'est un objet [muable](13-les-objets-muables-et-immuables.md).
 
 Ce dernier point est le plus important du chapitre. `liste_mix` contient un nombre, une chaîne, un booléen **et une autre liste** : une liste n'est pas une « ligne de cases », c'est une suite de références vers des objets, de n'importe quel type.
-
----
 
 ## II. Ajouter ou retirer des éléments
 
@@ -98,8 +94,6 @@ print(liste) # [1, 2, 4]
 
 `pop()` se distingue de `remove()` sur deux points : elle travaille par **index**, et elle **retourne** l'élément retiré — `x = liste.pop()` retire et récupère en même temps.
 
----
-
 ## III. Récupérer les éléments d'une liste
 
 Pour accéder à un élément d'une liste, on utilise des index qui représentent l'ordre dans lequel l'élément est disposé.
@@ -118,8 +112,6 @@ print(ma_liste[-2])    # Retourne l'avant-dernier élément de la liste
 > ⚠️ **Index.** L'indice du premier élément d'une liste est toujours `0`. Le
 > deuxième est `1`. Et `ma_liste[-1]` est le dernier, sans avoir à connaître la
 > longueur de la liste.
-
----
 
 ## IV. Les slices
 
@@ -170,8 +162,6 @@ print(ma_liste[::-1])  # [6, 5, 4, 3, 2, 1] - entièreté de la liste en sens in
 ```
 
 `[::-1]` — pas de -1, donc parcours à l'envers — est le réflexe le plus utile de toute cette section : il retourne une liste en trois caractères, sans tri et sans copie manuelle.
-
----
 
 ## V. Diverses méthodes de liste
 
@@ -244,8 +234,6 @@ Le `lambda x: x > 100` est une **fonction écrite en ligne**, sans nom : « pr
 
 `join()` permet de joindre les éléments d'une liste dans une même chaîne, tandis que `split()` permet de séparer une chaîne en une liste (voir [Les méthodes de chaînes de caractères](08-les-methodes-de-chaines-de-caracteres.md)).
 
----
-
 ## VI. Les ranges
 
 Retourne un objet de type `range` qui, converti en liste, vous donne une suite de nombres avec un incrément de 1, commençant à la valeur `x` jusqu'à la valeur `y` exclue. Un troisième paramètre peut être ajouté pour paramétrer le pas.
@@ -264,9 +252,7 @@ Retrouvez la convention des slices : la borne de fin est exclue. `range(1, 10)`
 > `list()`, sinon l'affichage vous surprendra ! Sans conversion, on affiche
 > l'objet `range` lui-même, et son nom — pas les nombres qu'il contient.
 
----
-
-### Exercice 1 — Plonger dans une liste (~5 min)
+### Exercice 1 — Plonger dans une liste
 
 ```python
 # Printer le nombre 5 à partir de la liste suivante
@@ -293,9 +279,7 @@ print(liste[2][:2])
 
 </details>
 
----
-
-### Exercice 2 — Un texte, des phrases, un ordre inverse (~12 min)
+### Exercice 2 — Un texte, des phrases, un ordre inverse
 
 ```python
 # A partir du texte suivant, créer une liste contenant chacune des phrases
@@ -330,9 +314,7 @@ Dernier détail : la **dernière** phrase du texte se termine par `."` sans esp
 
 </details>
 
----
-
-### Exercice 3 — Insérer, trier… et filtrer (~10 min)
+### Exercice 3 — Insérer, trier… et filtrer
 
 ```python
 # Ajouter/insérer 2 en dernier élément de la liste
@@ -367,8 +349,6 @@ Quatre méthodes du chapitre travaillent ici :
 **Note sur le nom de la variable.** La correction d'origine écrivait `filter = filter(...)`. Cela fonctionne, mais **écrase** la fonction `filter()` pour tout le reste du script : un second filtrage plus bas échouerait sans raison apparente. C'est exactement le piège signalé au chapitre des modules à propos des imports — on nomme la variable `filtre`.
 
 </details>
-
----
 
 ## Points clés
 

@@ -19,8 +19,6 @@ portées par un objet — et l'atelier qui suit va vous le faire prendre aux doi
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
----
-
 ## I. Les méthodes liées à la casse
 
 La **casse** — *case* en anglais — décrit ce qui a trait aux lettres majuscules et
@@ -58,13 +56,11 @@ print(phrase.title())      # "Bonjour Tout Le Monde"
 `capitalize()` met une majuscule au **début de la chaîne** et ramène le reste en
 minuscules ; `title()` en met une à **chaque mot**.
 
-> 🧪 **Atelier rapide (3 min)**
+> 🧪 **Atelier rapide**
 >
 > Besoin concret : afficher l'identité des utilisateurs d'un site selon la norme
 > `NOM Prénom`. Avec ce que vous savez déjà, quelles méthodes appliquez-vous à la
 > chaîne saisie, et dans quel ordre ? Testez votre réponse sur `"jean dupont"`.
-
----
 
 ## II. Remplacer et nettoyer
 
@@ -110,8 +106,6 @@ concerne.
 `rstrip()` et `lstrip()` ont le même comportement que `strip()`, sauf que l'on choisit
 de l'appliquer uniquement à **droite** (*right*) ou à **gauche** (*left*) de la chaîne.
 
----
-
 ## III. Séparer et joindre
 
 ### A. `split()`
@@ -152,8 +146,6 @@ join  = "|".join(liste) # soulève une erreur
 La liste contenait des entiers, pas des chaînes : la méthode refuse. Vous verrez au
 chapitre 14 comment transformer tous les éléments d'une liste d'un coup.
 
----
-
 ## IV. Contrôler une chaîne
 
 ### A. `islower()` et `isupper()`
@@ -180,8 +172,6 @@ C'est le contrôle réflexe avant une conversion : plutôt que de tenter `int()
 l'aveugle, on vérifie d'abord que la saisie ne contient que des chiffres. Le
 chapitre 11 l'utilisera dans une condition.
 
----
-
 ## V. Compter
 
 ### `count()`
@@ -196,8 +186,6 @@ print("coucou".count("cou ")) # 0, car il n'y a pas d'espace après 'cou' dans '
 
 Deux détails à retenir : la recherche **respecte la casse** (un `C` majuscule n'est
 pas un `c`), et elle est **littérale** (l'espace fait partie du morceau cherché).
-
----
 
 ## VI. Chercher
 
@@ -249,8 +237,6 @@ comparaison respecte la casse.
 > 💡 **Usage concret** : déterminer si un fichier reçu est bien une image, c'est-à-dire
 > si son nom se termine par `.png`, `.jpg` ou `.gif` — avec `endswith()`.
 
----
-
 ## VII. La fonction `help()`
 
 Il existe énormément de fonctions et de méthodes en Python, rien que pour les chaînes.
@@ -266,9 +252,7 @@ help('str.join')
 La liste complète des méthodes de chaîne est rappelée dans l'annexe
 [Vocabulaire et ressources](A-Glossaire-et-ressources.md).
 
----
-
-### Exercice 1 — Chaîner les remplacements (≈ 4 min)
+### Exercice 1 — Chaîner les remplacements
 
 En chaînant la méthode `replace()`, transformez la phrase suivante en
 `Au clair du soleil`, puis affichez le résultat.
@@ -295,7 +279,7 @@ vos chaînages dans l'ordre où les opérations ont du sens, et vérifiez le ré
 
 </details>
 
-### Exercice 2 — Compter une lettre (≈ 3 min)
+### Exercice 2 — Compter une lettre
 
 Comptez le nombre de `e` dans la phrase suivante, puis affichez le résultat.
 
@@ -318,7 +302,7 @@ d'abord : `phrase.lower().count('e')`.
 
 </details>
 
-### Exercice 3 — Nettoyer une chaîne (≈ 6 min)
+### Exercice 3 — Nettoyer une chaîne
 
 Transformez la phrase suivante pour qu'elle devienne exactement `Python c'est trop
 cool`. **Une seule ligne de code** est autorisée pour la transformation, puis affichez
@@ -352,7 +336,7 @@ de saisie.
 
 </details>
 
-### Exercice 4 — Compter des phrases (≈ 4 min)
+### Exercice 4 — Compter des phrases
 
 Comptez le nombre de phrases dans ce texte, puis affichez le résultat.
 
@@ -380,8 +364,6 @@ des `!` et des `?`. Ces limites sont normales : elles se règlent avec les cond
 les boucles des chapitres suivants.
 
 </details>
-
----
 
 ## Points clés
 

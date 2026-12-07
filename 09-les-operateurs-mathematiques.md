@@ -18,8 +18,6 @@ et quelques-uns de leurs cousins.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
----
-
 ## I. Les opérateurs de base
 
 Sept opérateurs couvrent l'essentiel de l'arithmétique :
@@ -40,8 +38,6 @@ Ce sont `%` et `//` qui surprennent le plus : `29 / 5` demande « combien font
 > est pair, répartir des éléments par groupes, faire tourner un cycle… tout cela
 > passe par le reste d'une division.
 
----
-
 ## II. Les opérations avancées avec la bibliothèque `math`
 
 La bibliothèque `math` fournit des fonctions pour des **opérations mathématiques** plus complexes. On l'**importe** avec le mot-clé `import`, puis on appelle ses fonctions (le chapitre [Les modules standards](12-les-modules-standards-de-python.md) détaille ce mécanisme).
@@ -60,8 +56,6 @@ print(arrondi) # 3
 
 📚 [Fonctions proposées par la bibliothèque `math`](https://docs.python.org/3/library/math.html)
 
----
-
 ## III. L'opérateur d'assignation
 
 Comme vous le pratiquez depuis le début du cours, l'opérateur d'assignation d'une valeur à une variable est `=`. Il peut être **couplé à un opérateur mathématique** pour mettre à jour la variable à partir d'elle-même.
@@ -79,8 +73,6 @@ Tous les opérateurs de la table précédente se combinent ainsi : `-=` et `%=`
 > ⚠️ Contrairement à beaucoup d'autres langages de programmation, Python
 > n'autorise pas l'incrémentation d'une variable `x` avec la syntaxe `x++`.
 > On écrit `x += 1`.
-
----
 
 ## IV. Les opérateurs de comparaison
 
@@ -106,8 +98,6 @@ Chacun renvoie un booléen : `True` ou `False`. C'est ce résultat qui nourrira
 > plus léger. Python n'a pas cette double forme : `==` compare la valeur, `is`
 > compare l'identité de l'objet en mémoire.
 
----
-
 ## V. L'opérateur d'appartenance `in`
 
 L'opérateur `in` permet de déterminer si oui ou non un élément est présent dans une collection d'objets. Son contraire s'écrit `not in`.
@@ -126,9 +116,7 @@ print("test" not in ma_liste) # True
 
 Sur une chaîne de caractères, `in` cherche donc une **sous-chaîne** : `"trop"` est bien dans la phrase, alors qu'une lettre isolée comme `'x'` n'y figure pas.
 
----
-
-### Exercice 1 — Calculs de base (~4 min)
+### Exercice 1 — Calculs de base
 
 ```python
 # 1. Calculez la somme de 15 et 23
@@ -183,9 +171,7 @@ print("2 à la puissance de 10 est :", puissance)
 
 </details>
 
----
-
-### Exercice 2 — Fonctions de la bibliothèque `math` (~3 min)
+### Exercice 2 — Fonctions de la bibliothèque `math`
 
 ```python
 import math
@@ -220,9 +206,7 @@ Notez la syntaxe `math.sqrt()` : le point signifie « la fonction `sqrt` **du 
 
 </details>
 
----
-
-### Exercice 3 — Assignations composées (~4 min)
+### Exercice 3 — Assignations composées
 
 ```python
 # 1. Initialisez la variable a avec la valeur 10, puis ajoutez 5 à a
@@ -268,9 +252,7 @@ print("e après calcul du reste de la division par 4 :", e)
 
 </details>
 
----
-
-### Exercice 4 — Opérateurs de comparaison (~3 min)
+### Exercice 4 — Opérateurs de comparaison
 
 ```python
 # 1. Vérifiez si 15 est supérieur à 10
@@ -308,9 +290,7 @@ Pour la question 5, `is` teste l'identité (même objet en mémoire), pas l'éga
 
 </details>
 
----
-
-### Exercice 5 — Opérateur d'appartenance (~3 min)
+### Exercice 5 — Opérateur d'appartenance
 
 ```python
 # 1. Vérifiez si le caractère 'a' est présent dans la chaîne "programmation"
@@ -345,8 +325,6 @@ print(10 not in [2, 4, 6, 8])  # True
 ```
 
 </details>
-
----
 
 ## Points clés
 

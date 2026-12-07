@@ -16,8 +16,6 @@ sait pas faire.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
----
-
 ## I. Les nombres entiers — `int`
 
 ### A. Écrire un entier
@@ -54,8 +52,6 @@ nombre_entier_negatif = -1_000_000
 nombre_entier_negatif_simplifie = -1_0_0_0_0_0_0 # à éviter, mais possible
 print(nombre_entier_negatif, nombre_entier_negatif_simplifie)
 ```
-
----
 
 ## II. Les nombres décimaux — `float`
 
@@ -95,8 +91,6 @@ déterminera ce que vous pourrez faire du nombre.
 > opérations décimales simples donnent donc des résultats inattendus en fin de
 > nombre. Ce n'est pas un bug de Python : c'est la représentation elle-même. On ne
 > compare donc pas deux flottants avec un `==` sans précaution.
-
----
 
 ## Points clés
 

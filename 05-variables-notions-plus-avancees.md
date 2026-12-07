@@ -19,8 +19,6 @@ débutants.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
----
-
 ## I. Ce que renvoie `id()`
 
 ### A. Un identifiant, pas une adresse mémoire
@@ -72,8 +70,6 @@ identifiants se ressembler puis diverger que l'image devient solide.
 > valeur, il ajoute une deuxième étiquette sur le même objet. `a = 42` détache
 > l'étiquette `a` et la colle sur un nouvel objet.
 
----
-
 ## II. Les affectations multiples
 
 Les **affectations multiples** déclarent et affectent plusieurs variables à la même
@@ -87,8 +83,6 @@ a = b = c = 0
 
 La seconde ligne, commentée ici, ne s'écrirait jamais : Python refuse d'affecter une
 valeur à une valeur.
-
----
 
 ## III. Les affectations parallèles
 
@@ -151,9 +145,7 @@ Une seule ligne, trois découpes différentes, trois variables : personne ne po
 la relire six mois plus tard. Quand l'affectation parallèle dépasse deux ou trois
 termes évidents, reprenez-la en lignes séparées.
 
----
-
-### Exercice 1 — Utiliser la fonction `id()` (≈ 3 min)
+### Exercice 1 — Utiliser la fonction `id()`
 
 - Initialisez une variable `x` avec une valeur entière.
 - Utilisez la fonction `id()` pour afficher l'identifiant de `x`.
@@ -172,7 +164,7 @@ obtenus **dans le même programme**.
 
 </details>
 
-### Exercice 2 — Passage par référence (≈ 5 min)
+### Exercice 2 — Passage par référence
 
 - Déclarez une variable `a` et assignez-lui une valeur entière.
 - Affectez la valeur de `a` à une nouvelle variable `b`. Affichez leurs identifiants.
@@ -196,7 +188,7 @@ l'objet `1`. C'est exactement ce que montrait le schéma du début du chapitre.
 
 </details>
 
-### Exercice 3 — Affectations multiple et parallèle (≈ 5 min)
+### Exercice 3 — Affectations multiple et parallèle
 
 - Initialisez deux variables `message1` et `message2` avec des chaînes de caractères différentes en même temps.
 - Utilisez l'affectation parallèle pour échanger les valeurs de `message1` et `message2`.
@@ -216,8 +208,6 @@ puis affecte côté gauche. C'est ce qui rend l'écriture sûre là où, dans un
 langage, il faudrait une troisième variable.
 
 </details>
-
----
 
 ## Points clés
 

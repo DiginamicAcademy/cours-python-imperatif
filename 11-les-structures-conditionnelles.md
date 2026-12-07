@@ -19,8 +19,6 @@ la place des gardes.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
----
-
 ## I. Une condition, des branches
 
 La **conditionnelle** est un **pilier de la programmation**. Elle permet de tester une affirmation ou une expression, qui retourne `True` ou `False`. C'est dans les conditions que nous utilisons les [opérateurs de comparaison](09-les-operateurs-mathematiques.md).
@@ -83,8 +81,6 @@ else:                           # ne sera jamais évaluée
 
 Dès qu'une branche est vraie, les suivantes ne sont **pas** évaluées. C'est commode, et c'est aussi ce qui rend l'ordre des tests important : placez le plus restrictif en premier.
 
----
-
 ## II. L'importance de l'indentation
 
 En Python, **l'indentation est extrêmement importante** : c'est elle qui remplace les accolades de la plupart des autres langages pour délimiter un bloc. Il est donc important que le code situé dans une des branches de la condition **soit décalé d'un cran** par rapport à la condition elle-même.
@@ -99,8 +95,6 @@ print("majeur") # ce code soulèvera une erreur IndentationError
 > viennent : boucles, fonctions, `match case`. Un bloc non indenté n'est pas un
 > bloc moins important, c'est une erreur — ou pire, un bloc qui fait autre chose
 > que ce que vous vouliez.
-
----
 
 ## III. L'opérateur ternaire
 
@@ -124,8 +118,6 @@ print(min_value) # Output: 10
 ```
 
 Lisez-le de gauche à droite comme une phrase : « `min_value` vaut `x` **si** `x` est plus petit que `y`, **sinon** `y` ».
-
----
 
 ## IV. Les opérateurs logiques
 
@@ -164,8 +156,6 @@ Matrice des opérateurs logiques :
 | 1 | 1 | 1 | 1 | 0 | 0 |
 
 La dernière ligne est celle qui piège le plus : `A OR B` est vrai dès qu'**au moins** une des deux est vraie, y compris les deux. Si vous voulez « l'un ou l'autre, mais pas les deux », c'est `^` (OU exclusif) qu'il faut.
-
----
 
 ## V. Le `match case`
 
@@ -230,9 +220,7 @@ for coord in coords:
 > pas obligatoire entre les différents cas : un cas exécuté ne « tombe » pas dans
 > le suivant.
 
----
-
-### Exercice 1 — Pair, impair, ou n'importe quoi (~8 min)
+### Exercice 1 — Pair, impair, ou n'importe quoi
 
 ```python
 # Demander à l'utilisateur de taper un nombre
@@ -262,9 +250,7 @@ Deux points à voir :
 
 </details>
 
----
-
-### Exercice 2 — Le OU exclusif (~7 min)
+### Exercice 2 — Le OU exclusif
 
 ```python
 # Demander à un utilisateur de taper un mot
@@ -304,9 +290,7 @@ Un mot contenant les deux lettres (`"chat"` n'a que `a`, `"cheval"` a les deux) 
 
 </details>
 
----
-
-### Exercice 3 — Couleurs en match case (~12 min, facultatif)
+### Exercice 3 — Couleurs en match case (facultatif)
 
 ```python
 # A l'aide d'un match case et d'une boucle, printer "RGB" lorsque la couleur présente dans la liste suivante est une couleur au format RGB (Red Green Blue), et printer "RGBA" lorsque la couleur est au format RGBA (Red Green Blue Alpha).
@@ -355,8 +339,6 @@ Le motif `[r, g, b]` n'attrape que les couleurs à trois composantes, `[r, g, b,
 Vérification avec les sept couleurs proposées, dans l'ordre : `(12, 72, 89)` → `RGB` ; `(23, 77, 200, 1)` → `RGBA` ; `(0, 0, 0)` → `RGB de couleur noire` ; `(123, 123, 67, 1)` → `RGBA` ; `(255, 255, 255, 0)` → `RGBA`, car un alpha nul ne donne pas la priorité « blanche » ; `(255, 255, 255, 1)` → `RGBA de couleur blanche` ; `(0, 0, 0, 0)` → `RGBA`. On retrouve bien la ligne attendue.
 
 </details>
-
----
 
 ## Points clés
 

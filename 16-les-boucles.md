@@ -19,8 +19,6 @@ faut savoir lire plus que produire.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
----
-
 ## I. La boucle `for`
 
 La boucle `for` est très pratique pour **boucler sur les éléments d'une collection**.
@@ -59,8 +57,6 @@ for index, char in enumerate(ma_liste):
 
 C'est l'`enumerate()` du chapitre sur les tuples, retrouvé ici dans une boucle : deux variables après le `for`, parce que `enumerate()` fournit un couple `(index, valeur)` à chaque tour — on le « déballle » directement.
 
----
-
 ## II. La boucle `for… else`
 
 Cette boucle se comporte comme une boucle `for` à l'exception qu'une branche `else` est placée **au niveau du `for`** (et non dans le `if` de l'intérieur) : elle s'exécute si la boucle s'est terminée normalement, c'est-à-dire si aucun `break` n'a été rencontré.
@@ -79,8 +75,6 @@ else:
 Lisons le parcours : aucun élément n'est `True`, donc aucun `break` n'est exécuté, la boucle va jusqu'au bout, et le `else` s'affiche. Si un seul `True` s'était trouvé, le `break` aurait coupé la boucle **et** sauté le `else`.
 
 C'est une particularité de Python, qui surprend même des développeurs expérimentés : le `else` d'une boucle répond à « **est-ce que je suis allé au bout ?** », pas à « est-ce que le test a échoué ? ». Il est à son place quand on cherche quelque chose : `else` = « je ne l'ai pas trouvé ».
-
----
 
 ## III. La boucle `while`
 
@@ -106,8 +100,6 @@ while x < total:
 > de la boucle.
 
 Le choix entre les deux boucles se pose dès qu'on écrit : avec un **nombre d'éléments à parcourir**, prenez `for` ; avec une **condition à attendre** — une saisie valide, une valeur atteinte, un fichier à lire — prenez `while`. Si vous vous surprenez à écrire un compteur et à l'incrémenter vous-même dans un `while`, c'est généralement un `for` qui demande à sortir.
-
----
 
 ## IV. `continue` et `break`
 
@@ -144,8 +136,6 @@ for x in ma_liste:
 ```
 
 À comparer avec `continue` : ici le `4` et le `5` ne seront jamais traités, la boucle est terminée. `break` est le geste naturel dès qu'on a **trouvé ce qu'on cherchait** — continuer à chercher coûte du temps pour rien.
-
----
 
 ## V. Les compréhensions de listes
 
@@ -197,8 +187,6 @@ Les deux blocs font la même chose. Pour lire une compréhension, retrouvez l'or
 > Cette ligne est un cas d'école : elle fonctionne, et personne ne la relit sans
 > la dérouler dans sa tête. Un `for` explicite sur six lignes aurait été plus
 > clair — et c'est l'exemple à éviter, pas à copier.
-
----
 
 ## VI. `any()` et `all()`
 
@@ -265,9 +253,7 @@ if any([x < 10 for x in notes]):
 
 **Une précision utile.** Le deuxième exemple de la version d'origine testait `x >= 10`, ce qui est vrai pour presque toutes les notes : le message s'affichait donc quoi qu'il arrive, pour une raison inverse de celle annoncée. Pour repérer une note sous 10, la condition est `x < 10` — c'est ce que montre le code ci-dessus, et c'est ce que vous écrirez à l'exercice 7.
 
----
-
-### Exercice 1 — L'intrus (~3 min)
+### Exercice 1 — L'intrus
 
 ```python
 # A l'aide d'une boucle, parcourir la liste suivante à la recherche de l'intrus
@@ -297,9 +283,7 @@ for name in liste:
 
 </details>
 
----
-
-### Exercice 2 — La somme, sans `sum()` (~4 min)
+### Exercice 2 — La somme, sans `sum()`
 
 ```python
 # Sans utiliser la fonction sum(), retourner la somme de la liste suivante à l'aide d'une boucle
@@ -328,9 +312,7 @@ Attention tout de même au résultat affiché : le calcul fait intervenir des n
 
 </details>
 
----
-
-### Exercice 3 — Le factoriel de 10 (~4 min)
+### Exercice 3 — Le factoriel de 10
 
 ```python
 # A l'aide d'une boucle et d'une range, calculer le factoriel de 10 (Résultat: 3 628 800) (1*2*3*4*5*6*7*8*9*10)
@@ -359,9 +341,7 @@ Le `range(1, 11)` mérite un arrêt sur image : la borne de fin est **exclue**,
 
 </details>
 
----
-
-### Exercice 4 — Oui, ou non (~5 min)
+### Exercice 4 — Oui, ou non
 
 ```python
 # A l'aide d'une boucle while, demander à l'utilisateur de "Taper oui, ou non.", et tant que ce dernier n'a pas tapé "non", continuer de lui demander "Taper oui, ou non."
@@ -392,9 +372,7 @@ Deux détails à repérer :
 
 </details>
 
----
-
-### Exercice 5 — Index et valeurs (~3 min)
+### Exercice 5 — Index et valeurs
 
 ```python
 # A partir de la liste suivante printer le résultat suivant à l'aide d'une boucle :
@@ -428,9 +406,7 @@ Le dernier élément est une **liste** : la f-string l'affiche `[1, 2, 3]` sans
 
 </details>
 
----
-
-### Exercice 6 — Compréhension avec `else` (~5 min)
+### Exercice 6 — Compréhension avec `else`
 
 ```python
 # A l'aide d'une compréhension de liste générer une nouvelle liste suivant les règles suivante :
@@ -462,9 +438,7 @@ Un seul nombre de la liste est multiple de 5 : `90`, qui devient `180`. Les aut
 
 </details>
 
----
-
-### Exercice 7 — Tous les palindromes sont-ils là ? (~5 min)
+### Exercice 7 — Tous les palindromes sont-ils là ?
 
 ```python
 # A l'aide d'une compréhension de liste et de all() printer une fois True ou False si toutes les chaînes de caractères contenues dans la liste sont des palindromes.
@@ -499,9 +473,7 @@ Ici, `"coloc"` retourné donne `"coloc"` ✓, `"kayak"`, `"malayalam"`, `"pop"`,
 
 </details>
 
----
-
-### Exercice 8 — Aplatir et trier (~8 min, facultatif)
+### Exercice 8 — Aplatir et trier (facultatif)
 
 ```python
 # A l'aide de boucles imbriquées, créer une nouvelle liste "flat", qui sera une liste aplatie de "liste", ayant les éléments classés dans l'ordre décroissant : [7, 6, 5, 4, 3, 2, 1]
@@ -541,8 +513,6 @@ Le reste est du déjà-vu : deux boucles **imbriquées** (une par niveau de pro
 **Limite assumée, et intéressante à nommer.** Ce code gère **deux** niveaux d'imbrication, pas trois : il est écrit pour la liste de l'énoncé. Une liste `[1, [2, [3, [4]]]]` lui rendrait une sous-liste dans `flat`. La version générale passe par une **fonction qui s'appelle elle-même** — la récursivité — et ce sera disponible après le chapitre [Les fonctions](19-les-fonctions.md).
 
 </details>
-
----
 
 ## Points clés
 

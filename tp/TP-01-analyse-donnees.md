@@ -1,20 +1,15 @@
 # TP - Analyser deux jeux de données
 
-> **Nature :** TP de fin de cours, **noté** · **Durée :** ≈ 2 h (exercices 1 et 2) + ≈ 45 min d'approfondissement · **Prérequis :** les 24 chapitres du cours
-
----
+> **Nature :** TP de fin de cours, **noté** · **Prérequis :** les 24 chapitres du cours
 
 ## En bref
 
 | Rubrique | Détail |
 | --- | --- |
 | Nature | TP de fin de cours — tout le programme appliqué sur deux jeux de données réels |
-| Durée | ≈ 2 h pour les exercices exigés, + ≈ 45 min pour l'approfondissement |
 | Travail | individuel |
 | Livrables | `citations.py`, `titanic.py`, et `auteurs.py` + `classement_the.csv` si vous faites l'approfondissement |
 | Notation | rendu pour notation, une note pour l'ensemble du TP ; l'approfondissement n'est pas exigé |
-
----
 
 ## Contexte
 
@@ -23,8 +18,6 @@ Vous récupérez deux jeux de données que personne n'a jamais ouverts.
 D'un côté, un **corpus de citations littéraires** servi par une petite bibliothèque que l'on installe avec `pip` : on lui demande un auteur, elle rend des citations avec le livre d'origine. De l'autre, la **liste des passagers du Titanic** : 14 colonnes, un siècle, et tout ce que les archives ont laissé de trous.
 
 Deux formats différents, un seul métier : récupérer, découper, compter, trier, et rendre un résultat lisible. C'est exactement le programme du cours, réuni dans trois programmes courts.
-
----
 
 ## Objectifs
 
@@ -38,8 +31,6 @@ Deux formats différents, un seul métier : récupérer, découper, compter, tr
 - **Croiser** des ensembles (`set`) et des dictionnaires pour comparer plusieurs sources.
 - **Écrire** un CSV de sortie avec les colonnes demandées.
 
----
-
 ## Matériel
 
 | Élément | Où |
@@ -49,8 +40,6 @@ Deux formats différents, un seul métier : récupérer, découper, compter, tr
 | Le repli hors-ligne des citations | `tp/citations-hors-ligne/` — son [README](citations-hors-ligne/README.md) explique le mécanisme |
 
 Le reste s'installe.
-
----
 
 ## Préparatifs
 
@@ -89,8 +78,6 @@ Deux causes, deux remèdes.
 
   Le repli expose la **même fonction** `quote(auteur, limit=...)` et rend les **mêmes dictionnaires** `quote`, `book`, `author`. Tout le reste de votre code est inchangé.
 
----
-
 ## Aide-mémoire : deux choses que ce cours n'a pas faites
 
 Ce TP vous demande d'ouvrir un fichier et de lire du CSV. Vous ne l'avez pas fait en cours — le cours consacré à la programmation orientée objet y passe deux chapitres ; pour aujourd'hui, ces lignes suffisent.
@@ -109,9 +96,7 @@ with open("data/titanic_survival.csv", encoding="utf-8", newline="") as fichier:
 
 Pour découper un texte en mots, avec `re` (chapitre 23) : `re.findall(r"\w+", texte.lower())` rend la liste des mots, ponctuation retirée.
 
----
-
-## Exercice 1 - Trente citations d'un auteur (≈ 45 min)
+## Exercice 1 - Trente citations d'un auteur
 
 Récupérez **30 citations d'Edgar Allan Poe** avec le module `quote` (ou son repli hors-ligne), puis répondez aux deux questions ci-dessous dans un fichier `citations.py`.
 
@@ -128,9 +113,7 @@ Récupérez **30 citations d'Edgar Allan Poe** avec le module `quote` (ou son re
 
 Le contenu exact de ces deux inventaires n'est pas attendu tel quel : le corpus de citations bouge d'une exécution à l'autre, et il arrive de recevoir moins de 30 citations. Ce qui est regardé, c'est la méthode et la forme du résultat : ordre décroissant réel, seuil appliqué, découpage en mots propre.
 
----
-
-## Exercice 2 - Le Titanic, avec le seul module `csv` (≈ 50 min)
+## Exercice 2 - Le Titanic, avec le seul module `csv`
 
 Le fichier `data/titanic_survival.csv` décrit les passagers. Colonnes utiles :
 
@@ -157,9 +140,7 @@ Les autres (`name`, `sex`, `sibsp`, `parch`, `ticket`, `fare`, `cabin`, `embarke
 
 **Données sales (au choix, quelques lignes de commentaire suffisent) :** dix lignes du fichier portent deux canots dans la même case (`13 15`, `5 7`, `C D`...). Recomptez en découpant ces cases sur les espaces : le total du canot 13 change. Expliquez en deux lignes pourquoi les deux décomptes diffèrent, et lequel vous rendez à la question 3. Le décompte attendu reste celui demandé ci-dessus.
 
----
-
-## Exercice 1 bis - Approfondissement : seize auteurs (≈ 45 min, non exigé)
+## Exercice 1 bis - Approfondissement : seize auteurs (non exigé)
 
 | | |
 | --- | --- |
@@ -180,8 +161,6 @@ Récupérez **30 citations pour chacun de ces 16 auteurs**, puis répondez aux t
 
 Un ensemble commun tout petit — parfois vide — est un résultat normal : 16 auteurs, 30 citations chacun, une seule intersection. Pour vous rassurer, refaites le calcul sur deux auteurs seulement, où le résultat se contrôle à l'œil.
 
----
-
 ## Livrables attendus
 
 | Fichier | Contenu | Exigé |
@@ -193,15 +172,11 @@ Un ensemble commun tout petit — parfois vide — est un résultat normal : 16
 
 Vos programmes doivent s'exécuter depuis le dossier `tp/`, là où se trouvent `data/` et `citations-hors-ligne/`.
 
----
-
 ## Rendu
 
 Rendez les fichiers du tableau ci-dessus **sans archive et sans dossier supplémentaire**, sur le canal de rendu indiqué en séance. Le TP est noté : une note pour l'ensemble, pas une note par question.
 
 Un programme qui ne s'exécute pas rend le reste inexploitable : faites tourner vos fichiers une dernière fois avant de les déposer.
-
----
 
 ## ✅ Auto-évaluation
 
@@ -217,8 +192,6 @@ Avant de rendre, vérifiez que :
 - [ ] Mes arrondis sont expliqués, et mes résultats sont comparés aux ordres de grandeur annoncés.
 - [ ] (Approfondissement) Mon `classement_the.csv` porte exactement les deux colonnes demandées, et s'ouvre sans tableur.
 - [ ] Aucun test de débogage ne traîne dans le code rendu, et mes noms de variables restent compréhensibles.
-
----
 
 ## Où puiser dans le cours
 

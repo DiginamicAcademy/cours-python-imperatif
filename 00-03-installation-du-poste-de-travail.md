@@ -19,8 +19,6 @@ installation bâclée se paie pendant tout le parcours.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
----
-
 ## I. Installer Python
 
 1. Rendez-vous sur [python.org](https://www.python.org), cliquez sur l'onglet **Downloads** et téléchargez la dernière version de **Python 3** (3.11 ou plus récent).
@@ -62,21 +60,17 @@ Le chapitre final de ce cours y est consacré pour de bon. Pour l'instant, reten
 seulement que Python installé « globalement » suffit pour apprendre : vous travaillerez
 en environnement virtuel dès que vous travaillerez sur un vrai projet.
 
----
-
 ## II. Installer Git
 
 1. Rendez-vous sur [le site de Git](https://git-scm.com/downloads) et téléchargez la version correspondant à votre système.
 2. Laissez toutes les options par défaut et cliquez sur **Next** à chaque écran jusqu'à la fin de l'installation.
 
-> 🧪 **Atelier rapide (2 min)**
+> 🧪 **Atelier rapide**
 >
 > Ouvrez Git Bash (ou votre terminal habituel) et lancez `git --version`. La
 > commande doit répondre un numéro de version. Si elle ne répond pas, fermez et
 > rouvrez le terminal : l'inscription au `PATH` ne devient visible qu'au
 > démarrage d'une nouvelle session.
-
----
 
 ## III. Installer et configurer VS Code
 
@@ -124,8 +118,6 @@ par ligne, pendant que le programme s'arrête sur votre point d'arrêt.
 C'est l'outil le plus utile de votre parcours d'apprentissage : au lieu de deviner
 ce que contient une variable, vous la regardez.
 
----
-
 ## IV. Préparer son espace de notes : Obsidian
 
 [Obsidian](https://obsidian.md) est un logiciel de notes en Markdown, gratuit, qui
@@ -149,8 +141,6 @@ essaiables.
 
 1. Ouvrez un terminal et placez-vous dans le dossier `Python` nouvellement créé.
 2. Lancez un `git clone` avec l'URL du dépôt du cours que vous avez reçue : c'est par ce dépôt que le support et les exercices vous sont fournis, et c'est là que vous reprendrez votre travail d'une session à l'autre.
-
----
 
 ## Points clés
 

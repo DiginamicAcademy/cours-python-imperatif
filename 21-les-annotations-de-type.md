@@ -19,8 +19,6 @@ déjà.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
----
-
 ## I. Introduction
 
 Python étant un langage **interprété**, il est typé dynamiquement. Ce qui signifie que les types sont associés aux valeurs au moment de l'exécution, mais l'annotation de type permet d'introduire une forme de typage statique facultatif pour améliorer la qualité et la lisibilité du code. Cette pratique augmente considérablement la qualité et la lisibilité de votre code, et est donc une pratique répandue en milieu professionnel.
@@ -42,8 +40,6 @@ print(add(x, z)) # soulèvera une erreur explicite
 
 L'annotation n'affecte pas l'exécution du code, mais elle peut être utilisée par des outils (comme le greffon SonarLint dans un éditeur de code) et des IDE (Integrated Development Environment, un environnement de développement) pour détecter des erreurs potentielles et améliorer la documentation du code. Elle permet aussi de profiter de l'auto-complétion dans la plupart des IDE modernes, facilitant grandement le développement et empêchant un bon nombre de bugs.
 
----
-
 ## II. Les nouveautés de la 3.10
 
 Depuis la version 3.10, les annotations de types ont été améliorées.
@@ -62,8 +58,6 @@ Nombre = int | float
 def addition(a: Nombre, b: Nombre) -> Nombre: 
     return a + b
 ```
-
----
 
 ## III. Les annotations usuelles
 
@@ -153,8 +147,6 @@ def creer_personne(nom: str, age: int) -> Personne:
 ```
 
 La classe n'est pas encore étudiée dans ce cours : l'exemple sert seulement à montrer qu'un nom de classe est une annotation comme une autre. Vous le retrouverez en détail dans le cours consacré à la programmation orientée objet.
-
----
 
 ## Points clés
 

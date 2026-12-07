@@ -18,8 +18,6 @@ certains se laissent modifier sur place, d'autres non.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
----
-
 ## I. Les objets muables
 
 > ⚠️ *Python fait une distinction entre les objets muables et immuables.*
@@ -33,8 +31,6 @@ Exemples d'objets muables :
 - sets
 
 Concrètement : l'objet est modifié **là où il est**. Partout où il est déjà référencé, on voit le changement — inutile de réaffecter la variable.
-
----
 
 ## II. Les objets immuables
 
@@ -51,8 +47,6 @@ Exemples d'objets immuables :
 > ce cours. Python, lui, passe toujours l'objet ; simplement, un objet immuable ne
 > peut pas être modifié sur place, donc on repart toujours d'un nouvel objet. Ce
 > qui compte opérationnellement : **le résultat se récupère**, il ne se devine pas.
-
----
 
 ## III. Ce que ça change dans votre code
 
@@ -83,8 +77,6 @@ print(nouvelle_string, string_immuable) # La string a enfin changé
 Les deux écritures sont valides : l'une garde l'originale intacte à côté du résultat, l'autre remplace la valeur dans la même variable. C'est le même choix qu'entre `sorted()` (retourne une nouvelle liste triée) et `liste.sort()` (trie sur place), que vous verrez au chapitre suivant.
 
 Le réflexe à prendre, pour chaque méthode d'un objet que vous manipulez : **modifie-t-elle sur place, ou retourne-t-elle un nouvel objet ?** La documentation officielle le dit toujours, mais tant que vous ne l'avez pas lu, le test est simple : appelez la méthode, puis affichez l'objet. S'il a changé, il est muable.
-
----
 
 ## Points clés
 

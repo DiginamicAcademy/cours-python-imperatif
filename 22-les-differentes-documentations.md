@@ -18,8 +18,6 @@ généré tout seul à partir du fichier source. Ce chapitre les range.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
----
-
 ## I. La documentation en Python
 
 La documentation est un moyen de communication clé de la programmation, car elle rend votre code plus lisible, facilite la collaboration et permet aux autres développeurs de comprendre et d'utiliser votre code.
@@ -30,8 +28,6 @@ Il existe plusieurs types de documentation couramment utilisés pour rendre le c
 
 Elle est également utile pour générer automatiquement des documentations conviviales pour les utilisateurs de vos bibliothèques et modules.
 
----
-
 ## II. Les commentaires
 
 Les commentaires sont le moyen le plus simple de documenter votre code. Ils sont destinés aux développeurs qui lisent le code source et ne sont pas inclus dans la documentation générée automatiquement.
@@ -39,8 +35,6 @@ Les commentaires sont le moyen le plus simple de documenter votre code. Ils sont
 ```python
 # Ceci est un commentaire simple
 ```
-
----
 
 ## III. Les docstrings
 
@@ -126,8 +120,6 @@ def division(dividende, diviseur):
     return dividende / diviseur
 ```
 
----
-
 ## IV. Documenter une variable
 
 La documentation de variable est utilisée pour expliquer le but d'une variable, en particulier lorsqu'elle n'est pas évidente.
@@ -135,8 +127,6 @@ La documentation de variable est utilisée pour expliquer le but d'une variable,
 ```python
 nombre_de_clients: int = 100  # Le nombre total de clients dans la base de données
 ```
-
----
 
 ## V. Les annotations de type comme documentation
 
@@ -148,8 +138,6 @@ def addition(a: int, b: int) -> int:
 ```
 
 C'est le sujet du [chapitre précédent](21-les-annotations-de-type.md) : les deux pratiques se cumulent, une docstring explique le **quoi**, l'annotation rappelle le **type**.
-
----
 
 ## VI. Structure de documentation de fichier
 
@@ -225,8 +213,6 @@ def calcul...
 ```
 
 Ce gabarit est un modèle de début de fichier, pas un programme : la ligne `def calcul...` marque l'emplacement où l'écrivain du fichier déclarera ses fonctions, et les `${...}` sont des champs à remplacer (ou à remplir automatiquement par l'éditeur) à la création de chaque fichier.
-
----
 
 ## Points clés
 

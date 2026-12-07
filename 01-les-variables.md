@@ -17,8 +17,6 @@ tient presque dans cette image : on range, on retrouve, on remplace.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
----
-
 ## I. Ce que fait une variable
 
 ### A. Stocker pour réutiliser
@@ -54,8 +52,6 @@ confort de développement certain, en contrepartie d'une perte de performance :
 vous ne gérez jamais la mémoire vous-même, et vous payez ce service en vitesse
 d'exécution.
 
----
-
 ## II. Des noms de variables valides
 
 ### A. Les règles imposées par le langage
@@ -85,8 +81,6 @@ reliés par des `_`, comme `nombre_de_commandes`. D'autres langages préfèrent 
 [camel case](https://fr.wikipedia.org/wiki/Camel_case) (`nombreDeCommandes`) ou
 d'autres syntaxes. En Python, écrivez en `snake_case` : votre code deviendra
 immédiatement reconnaissable comme du Python.
-
----
 
 ## III. Affecter, et voir ce qu'on manipule
 
@@ -120,9 +114,7 @@ une variable Python possède des caractéristiques et sait faire des choses. Nou
 n'irons pas plus loin sur ce point dans ce cours, mais gardez-le en tête : quand
 vous écrivez `ma_chaine.upper()`, vous utilisez exactement le même mécanisme.
 
----
-
-### Exercice 1 — Créer ses premières variables (≈ 5 min)
+### Exercice 1 — Créer ses premières variables
 
 Complétez le script suivant, puis exécutez-le.
 
@@ -164,7 +156,7 @@ autres langages lèverait une erreur), et le nombre à virgule s'écrit avec un 
 
 </details>
 
-### Exercice 2 — Repérer les noms invalides (≈ 5 min)
+### Exercice 2 — Repérer les noms invalides
 
 Le script ci-dessous ne s'exécute pas. Supprimez les variables dont le nom est
 invalide, jusqu'à ce qu'il s'exécute sans erreur.
@@ -203,8 +195,6 @@ affecté à `var_2` n'a aucune incidence sur la validité du nom.
 
 </details>
 
----
-
 ## IV. Aller plus loin
 
 > ⏭️ **Facultatif.**
@@ -214,8 +204,6 @@ affecté à `var_2` n'a aucune incidence sur la validité du nom.
 - La liste des mots réservés change d'une version de Python à l'autre : comparez
   `print(keyword.kwlist)` sur votre machine avec la documentation officielle de
   votre version.
-
----
 
 ## Points clés
 

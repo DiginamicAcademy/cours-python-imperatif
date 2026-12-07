@@ -19,8 +19,6 @@ Tout le reste du cours, et tout programme un peu honnête, repose dessus.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
----
-
 ## I. Définitions
 
 Les fonctions sont des **instructions préalablement définies** et qui s'appliqueront dans le code lorsque la fonction sera **appelée**.
@@ -40,8 +38,6 @@ result = add(2, 3)
 print(result)
 ```
 
----
-
 ## II. Le mot clé `return`
 
 Le mot clé `return` permet de signaler à la fonction qu'elle doit **retourner une valeur**. Une fois le `return` exécuté, nous **sortons** de la fonction et toute ligne de code qui se situerait à la suite de cette instruction `return` ne sera **jamais exécutée**.
@@ -55,8 +51,6 @@ def increment(x):
 print(increment(2))
 ```
 
----
-
 ## III. Valeur de retour d'une fonction
 
 Une fonction retourne **toujours** quelque chose, même s'il n'y a pas de `return` dans sa définition. Ainsi la valeur retournée dans ce cas sera `None`.
@@ -68,8 +62,6 @@ def do_nothing():
 
 print(do_nothing())
 ```
-
----
 
 ## IV. Les paramètres d'une fonction
 
@@ -98,8 +90,6 @@ print(dire_bonjour())           # Coucou mystérieux inconnu !
 ```
 
 > ⚠️ Si vous définissez des paramètres par défaut avec des paramètres obligatoires, vous devez vous assurer que les paramètres par défaut sont déclarés après tous les paramètres requis.
-
----
 
 ## V. Hiérarchie du code
 
@@ -169,23 +159,17 @@ pprint(locals())
 
 On voit ici que `variable_local` n'est pas accessible depuis l'espace global, mais que l'intégralité de l'espace global depuis l'intérieur de la fonction `faire_un_truc()` est disponible.
 
----
-
 ## VI. Les fonctions `lambda`
 
 Les fonctions `lambda` ou fonctions anonymes sont des fonctions n'ayant pas de nom et qui sont placées en paramètres d'autres fonctions. Elles sont alors appelées des `callback`.
 
 Les fonctions anonymes sont présentes dans l'exemple de la méthode `filter()` du chapitre sur [les listes](14-les-listes.md), et dans le chapitre pour [trier un dictionnaire](17-les-dictionnaires.md).
 
----
-
 ## VII. Passage d'un paramètre par référence
 
 Comme nous l'avons vu lorsque nous avons parlé des [objets muables et immuables](13-les-objets-muables-et-immuables.md), certains objets sont passés par **valeur**, d'autres par **référence**. Les objets [immuables](13-les-objets-muables-et-immuables.md) comme les nombres sont passés par **valeur**, c'est-à-dire qu'une **copie** de l'objet est créée lorsqu'ils sont appelés dans la fonction, et l'objet originel **n'est pas altéré**.
 
 Au contraire, les listes qui sont des objets **muables**, vont être passées par **référence**, c'est-à-dire par **adresse mémoire**, et seront altérées dans la fonction. On en a vu un exemple dans le code du titre « Espace global et espace local ».
-
----
 
 ## VIII. Récursivité
 
@@ -264,11 +248,9 @@ def show_tree(dir=".", indent=""):
 show_tree()
 ```
 
----
-
 ## IX. Exercices
 
-### Exercice 1 — Une fonction racine carrée (~5 min)
+### Exercice 1 — Une fonction racine carrée
 
 ```python
 # Créer une fonction square_root prenant un nombre en paramètre, et retournant la racine carrée de ce nombre (vous pouvez utiliser le module math)
@@ -291,9 +273,7 @@ print(square_root(4))
 
 </details>
 
----
-
-### Exercice 2 — Une fonction qui ne retourne rien (~5 min)
+### Exercice 2 — Une fonction qui ne retourne rien
 
 ```python
 # Créer une fonction extendator ne prenant aucun paramètre, et qui ne retourne rien.
@@ -323,9 +303,7 @@ C'est le cas d'école vu plus haut : la liste est un objet muable de l'espace g
 
 </details>
 
----
-
-### Exercice 3 — Composer deux fonctions (~5 min)
+### Exercice 3 — Composer deux fonctions
 
 ```python
 # Créer une fonction add prenant en paramètres deux nombres et qui retourne l'addition de ses deux nombres
@@ -354,9 +332,7 @@ print(add(carre(2), carre(3)))
 
 </details>
 
----
-
-### Exercice 4 — Le labyrinthe (~20 min, facultatif)
+### Exercice 4 — Le labyrinthe (facultatif)
 
 ```python
 # Le labyrinthe
@@ -430,16 +406,12 @@ Le marquage `m[y][x] = -1` est la clé : la case visitée cesse d'être un chem
 
 </details>
 
----
-
 ## X. Aller plus loin
 
 > ⏭️ **Facultatif.**
 
 - La recherche dichotomique et le parcours d'arborescence de ce chapitre sont deux visages de la même idée : un problème se résout en rappelant la même fonction sur une partie plus petite du problème.
 - La signature `def find_maze_exit(m: list[list[int]], x: int, y: int):` de la correction facultative annonce le chapitre suivant sur les [annotations de type](21-les-annotations-de-type.md) : vous pouvez déjà la lire comme « `m` est une liste de listes d'entiers, `x` et `y` sont des entiers ».
-
----
 
 ## Points clés
 

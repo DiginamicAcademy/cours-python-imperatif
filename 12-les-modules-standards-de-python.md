@@ -19,13 +19,9 @@ regarder.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
----
-
 ## I. Ce qu'est un module
 
 Les modules sont des **fichiers Python contenant des fonctions**. Certains modules sont inclus de base avec Python, d'autres peuvent être téléchargés depuis internet. Ces derniers relèvent des *paquets* installés avec `pip` : c'est le sujet du chapitre [Les modules](23-les-modules.md), plus loin dans le cours.
-
----
 
 ## II. Les modules de la bibliothèque standard
 
@@ -107,8 +103,6 @@ print(p.suffix)          # Print l'extension du fichier
 
 Un `Path` est un **objet** qui connaît son nom, son extension, son contenu : on manipule un chemin au lieu de bricoler une chaîne de caractères. C'est l'écriture à préférer aujourd'hui. Notez que l'exemple suppose que le dossier `Documents` existe déjà : `touch()` crée un fichier, pas les dossiers qui le précèdent.
 
----
-
 ## III. La fonction `dir()`
 
 Permet de dresser une liste des fonctions disponibles dans un module. Utile pour savoir quelles fonctionnalités offre un module.
@@ -123,8 +117,6 @@ Les noms entourés de doubles underscores (`__name__`, `__doc__`, …) appartien
 
 > 📌 Je vous renvoie à [la fonction `help`](08-les-methodes-de-chaines-de-caracteres.md) pour obtenir une aide sur la fonction particulière d'un module : `help(random.randint)` affiche la documentation de cette seule fonction.
 
----
-
 ## IV. Créer son propre module
 
 Pour créer son propre module il suffit de créer un nouveau fichier Python. Dans le fichier où l'on veut importer ce module, un simple `import nom_du_fichier` suffit à importer tout son contenu.
@@ -136,9 +128,7 @@ Concrètement : vous écrivez vos fonctions dans `outils.py`, et n'importe quel
 > d'écraser tout leur contenu : c'est votre fichier qui serait importé à la place
 > du vrai module, et l'erreur se propage loin de sa cause.
 
----
-
-### Exercice 1 — Cinq nombres dans un fichier (~6 min)
+### Exercice 1 — Cinq nombres dans un fichier
 
 ```python
 # Créer un script python écrivant 5 entiers aléatoires entre 0 et 100 dans un fichier .txt dans votre dossier 'Documents'
@@ -184,9 +174,7 @@ Trois remarques :
 
 </details>
 
----
-
-### Exercice 2 — Un âge avec `datetime` (~5 min)
+### Exercice 2 — Un âge avec `datetime`
 
 ```python
 # Avec l'aide du module datetime, afficher l'âge de la personne possédant la date de naissance suivante
@@ -216,9 +204,7 @@ Le résultat arrondit l'année bissextile au plus juste sur de longues périodes
 
 </details>
 
----
-
-### Exercice 3 — Un trieur de fichiers (~8 min, facultatif)
+### Exercice 3 — Un trieur de fichiers (facultatif)
 
 ```python
 # A l'aide du module zipfile, extraire l'archive sources.zip
@@ -300,8 +286,6 @@ Ce corrigé réunit trois chapitres :
 Les fichiers de préparation portent l'extension `.xyz` pour l'un d'eux : il doit terminer dans `Divers`, ce qui prouve que le `case _` travaille.
 
 </details>
-
----
 
 ## Points clés
 

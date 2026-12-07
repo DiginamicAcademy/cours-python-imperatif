@@ -18,8 +18,6 @@ contenu identique.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
----
-
 ## I. Définir un tuple
 
 Les tuples sont des collections comme [les listes](14-les-listes.md) à l'exception qu'ils sont [immuables](13-les-objets-muables-et-immuables.md), et qu'**on ne peut plus modifier leur contenu une fois initialisé**.
@@ -31,8 +29,6 @@ mon_tuple_mix = ("coucou", True, 45, [1, 2, 3])
 ```
 
 Comme une liste, un tuple accepte des types différents et peut contenir une autre collection. Comme une liste aussi, il est **ordonné** : `mon_tuple[0]` vaut `1`, `mon_tuple[-1]` vaut `3`. Ce qui change, c'est ce que vous avez le droit de faire **après**.
-
----
 
 ## II. Convertir entre liste et tuple
 
@@ -47,8 +43,6 @@ print(tuple([1, 2, 3])) # (1, 2, 3)
 
 Ces deux allers-retours sont le moyen le plus simple de travailler sur un tuple : on le convertit en liste, on modifie, on reconvertit. Vous ferez exactement cela dans l'exercice 1.
 
----
-
 ## III. Immuable, mais pas blindé
 
 On ne peut certes pas modifier un tuple, mais on peut modifier les **objets muables** qui appartiennent au tuple.
@@ -62,8 +56,6 @@ print(mon_tuple_mix)     # ('coucou', True, 45, [42, 2, 3])
 
 Lisons la ligne de droite à gauche : `mon_tuple_mix[3]` désigne la liste `[1, 2, 3]` — le tuple, lui, ne bouge pas, on ne remplace aucun de ses éléments — puis `[0] = 42` modifie **cette liste**, qui est muable. Ce que le tuple garantit, c'est la stabilité de **ses références** : ni ajout, ni retrait, ni remplacement d'un élément (`mon_tuple_mix[1] = 200` lève une `TypeError`). Ce qu'il ne garantit pas, c'est le contenu des objets muables qu'il héberge.
 
----
-
 ## IV. Quel intérêt ?
 
 Les tuples proposent moins de fonctionnalités mais apportent de **meilleures performances**. C'est une structure de données à privilégier lorsque l'on sait d'avance le nombre d'éléments qu'il y aura dans notre collection et qu'on n'a pas besoin d'y faire des opérations d'ajout, de modification ou de suppression.
@@ -76,9 +68,7 @@ Trois situations où le tuple est le bon choix :
 
 Le réflexe inverse est tout aussi simple : dès qu'il faut ajouter, retirer ou trier, on prend une liste.
 
----
-
-### Exercice 1 — Créer, convertir, reconvertir (~4 min)
+### Exercice 1 — Créer, convertir, reconvertir
 
 ```python
 # 1. Créez un tuple avec les éléments suivants : 10, 20, 30, 40. Affichez ce tuple.
@@ -115,9 +105,7 @@ Essayez, pour voir, d'écrire `mon_tuple[0] = 15` à la place de l'étape 2 : P
 
 </details>
 
----
-
-### Exercice 2 — Modifier sans modifier (~4 min)
+### Exercice 2 — Modifier sans modifier
 
 ```python
 # 1. Créez un tuple contenant une chaîne de caractères, un nombre, et une liste. Affichez ce tuple.
@@ -148,9 +136,7 @@ print("Tuple après modification indirecte :", mon_tuple_mix)
 
 </details>
 
----
-
-### Exercice 3 — Tuple ou liste, la course (~6 min, facultatif)
+### Exercice 3 — Tuple ou liste, la course (facultatif)
 
 ```python
 # 1. Créez un tuple contenant les nombres de 1 à 1000. Utilisez la fonction range() pour vous aider.
@@ -196,8 +182,6 @@ print("Temps de création du tuple :", temps_tuple)
 Ce que l'on vérifie alors, et qui est stable, c'est l'affirmation du chapitre : à contenu égal, un tuple se crée plus vite et occupe moins de mémoire qu'une liste — Python n'a pas à prévoir de place pour des ajouts futurs.
 
 </details>
-
----
 
 ## Points clés
 

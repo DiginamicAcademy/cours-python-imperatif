@@ -19,13 +19,9 @@ conversions. Ce chapitre présente les cinq façons de faire, de la plus utilis�
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
----
-
 > 📌 Ce chapitre est présenté dans l'**ordre décroissant d'utilisation** : on
 > commence par ce que vous écrirez tout le temps, et on finit par ce que vous
 > croiserez dans du code ancien.
-
----
 
 ## I. Injecter des variables avec les f-strings
 
@@ -62,8 +58,6 @@ print(phrase)
 > 📘 **Compatibilité.** Les f-strings sont apparues avec la version 3.7 de Python
 > et sont maintenant la méthode à privilégier.
 
----
-
 ## II. Réutiliser une chaîne avec la méthode `format()`
 
 La méthode `format()` était la méthode principale utilisée pour concaténer des variables dans une chaîne avant l'arrivée des f-strings. Reprenons l'exemple précédent.
@@ -97,8 +91,6 @@ Avec les indices, un même argument peut servir plusieurs fois : c'est ce que `
 > modèle `"Bonjour {prenom}"` peut vivre dans un fichier de configuration, puis
 > être rempli plus tard. Une f-string, elle, a besoin de la variable au moment où
 > elle s'écrit.
-
----
 
 ## III. Les options de formatage
 
@@ -152,8 +144,6 @@ print(f"{flute_a_bec:.35}...") # n'affichera que les 35 premiers caractères sui
 
 Le point suivi d'un nombre (`:.35`) limite donc la longueur affichée : pratique pour tenir une ligne dans un tableau ou un titre.
 
----
-
 ## IV. Concaténer avec l'opérateur `%`
 
 On peut utiliser le caractère `%` pour intégrer des variables dans une chaîne préparée.
@@ -170,8 +160,6 @@ print(concat) # sera casté en float
 
 Cette écriture, héritée du langage C, se lit encore dans beaucoup de scripts : `%d` pour un entier, `%f` pour un à virgule. Elle n'a plus de raison d'être dans du code neuf, mais il faut la reconnaître.
 
----
-
 ## V. Concaténer avec l'opérateur `+`
 
 Fastidieux, et vulnérable aux erreurs de conversion.
@@ -185,9 +173,7 @@ print("Je concatene " + str(x) + " et " + str(y) + " avec +, quel plaisir.")
 
 Chaque valeur qui n'est pas déjà une chaîne doit passer par `str()`, faute de quoi Python refuse d'additionner du texte et un nombre. C'est précisément ce travail que les quatre écritures précédentes font à votre place.
 
----
-
-### Exercice 1 — Le bulletin de naissance (~10 min)
+### Exercice 1 — Le bulletin de naissance
 
 ```python
 # À partir des variables suivantes, et sans les modifier, formater la chaîne suivante pour obtenir le résultat suivant :
@@ -230,8 +216,6 @@ Trois mécanismes du chapitre sont mobilisés d'un coup :
 **Sur le mois en anglais.** L'abréviation renvoyée par `%b` dépend de la locale configurée sur la machine. Par défaut, Python n'applique pas la locale système : le mois sort donc en anglais (`May`), ce qui est exactement ce que l'énoncé attend. Si vous localizez votre environnement, la sortie changera — ce n'est pas une erreur de votre code.
 
 </details>
-
----
 
 ## Points clés
 

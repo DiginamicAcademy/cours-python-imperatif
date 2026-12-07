@@ -17,8 +17,6 @@ décident, et ils se cachent dans des endroits surprenants.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
----
-
 ## I. Deux valeurs, et pas une de plus
 
 Un **booléen** (type `bool`) ne peut avoir que deux valeurs, **vraie** ou
@@ -32,8 +30,6 @@ bool_false = False
 Attention à l'écriture : `True` et `False` prennent une majuscule initiale, et ce
 sont des mots réservés du langage — vous ne pouvez pas les utiliser comme noms de
 variables. `true`, `TRUE` ou `vrai` soulèveraient une erreur.
-
----
 
 ## II. Le booléen, un entier qui s'ignore
 
@@ -62,8 +58,6 @@ print(True + 3) # 4
 Ce n'est pas une coquetterie : vous manipulerez cette propriété sans le savoir
 quand vous compterez des éléments valides — chaque valeur vraie comptant pour 1.
 Le chapitre 11, sur les conditions, rendra ce réflexe utile.
-
----
 
 ## III. La fonction `bool()` : une valeur est-elle « vraie » ?
 
@@ -95,8 +89,6 @@ contient qui compte.
 Retenez cette table, car elle commande les conditions : une chaîne lue au clavier
 vide, une liste sans élément et un zéro se testeront tous les trois de la même
 façon.
-
----
 
 ## Points clés
 
