@@ -8,12 +8,12 @@
 | Titre RNCP visé | TP - Concepteur développeur d'applications (RNCP37873), niveau 6 |
 | Certificateur | Ministère du Travail et des Solidarités |
 | Fiche France Compétences | [https://www.francecompetences.fr/recherche/rncp/37873/](https://www.francecompetences.fr/recherche/rncp/37873/) |
-| Bloc travaillé | RNCP37873BC01, Développer une application sécurisée (bloc obligatoire du titre) |
+| Bloc travaillé | RNCP37873BC01, Développer une application sécurisée |
 | Bloc optionnel déclaré | Aucun |
 | Durée | 2 jours, soit 14 heures |
 | Mode de déroulement | Mixte : présentiel, distanciel ou combiné |
 | Encadrement | Formateur ou formatrice |
-| Version du cours | v0.3.2 |
+| Version du cours | v0.3.5 |
 | Mise à jour | 7 décembre 2026 |
 
 ## 2. Public visé
@@ -55,7 +55,7 @@ Ces deux compétences sont celles que le module travaille dans ce bloc ; les aut
 
 ## 5. Programme
 
-Le parcours est organisé sur deux journées de 7 heures, de 9h00 à 12h30 et de 13h30 à 17h00, avec une pause déjeuner de 12h30 à 13h30. Les durées des chapitres reprennent celles du parcours en deux journées ; les extensions facultatives sont intégrées au minutage et peuvent être abandonnées si le temps manque.
+Le parcours est organisé sur deux journées de 7 heures, de 9h00 à 12h30 et de 13h30 à 17h00, avec une pause déjeuner de 12h30 à 13h30. Les durées des chapitres reprennent celles du cours ; les extensions facultatives sont intégrées au minutage et peuvent être abandonnées si le temps manque.
 
 ### Journée 1 : des données aux conditions
 
@@ -110,13 +110,13 @@ Le parcours est organisé sur deux journées de 7 heures, de 9h00 à 12h30 et de
 
 | Support | Durée | Modalité |
 | --- | --- | --- |
-| TP-01, Analyser deux jeux de données | environ 2 h, plus environ 45 min d'approfondissement facultatif | Travail individuel, hors temps de présence, rendu noté |
+| TP-01, Analyser deux jeux de données | environ 2 h, plus un approfondissement facultatif | Travail individuel, hors temps de présence, rendu noté |
 
 Le TP mobilise l'ensemble du programme sur deux jeux de données réels : un corpus de citations littéraires récupéré avec un module tiers, puis les passagers du Titanic lus avec le seul module standard `csv`. Les livrables exigés sont `citations.py` et `titanic.py` ; l'approfondissement facultatif produit `auteurs.py` et `classement_the.csv`.
 
 ## 6. Méthodes pédagogiques
 
-- **Chapitres courts et progressifs.** Chaque chapitre suit la même trame : objectifs, cours, ateliers, puis "Points clés".
+- **Chapitres courts et progressifs.** Chaque chapitre ouvre sur une phrase d'accroche, puis déroule le cours et ses ateliers ; les objectifs et les points clés sont regroupés dans le document "Objectifs et points clés", consultable en ligne.
 - **Alternance de lecture et de pratique.** Les ateliers sont placés dans le chapitre qui enseigne la notion qu'ils pratiquent ; leur correction se déplie sous l'énoncé, ce qui permet de contrôler immédiatement son travail.
 - **Entraînement formatif.** Les ateliers de chapitre ne sont pas notés : ils servent à pratiquer la notion avant d'avancer.
 - **Progression linéaire.** Chaque chapitre s'appuie sur les acquis du précédent ; les deux journées proposées peuvent être suivies en présentiel, en distanciel ou en mode mixte.
@@ -125,7 +125,7 @@ Le TP mobilise l'ensemble du programme sur deux jeux de données réels : un cor
 
 ## 7. Moyens
 
-- **Support de cours en ligne**, rédigé en Markdown : chapitres, glossaire, énoncé du TP et corrigés d'ateliers intégrés aux chapitres.
+- **Support de cours en ligne**, rédigé en Markdown : chapitres, glossaire, Objectifs et points clés, énoncé du TP et corrigés d'ateliers intégrés aux chapitres.
 - **Version PDF** du support, reconstituée à chaque version du cours.
 - **Poste de travail** équipé de Python 3.11 ou plus récent, d'un terminal et de VS Code (ou de tout autre éditeur de texte).
 - **Jeux de données du TP** : le fichier des passagers du Titanic et le corpus de citations hors-ligne, qui permet de travailler sans réseau.
@@ -138,7 +138,7 @@ Le TP mobilise l'ensemble du programme sur deux jeux de données réels : un cor
 Deux instruments sont prévus :
 
 - **QCM évaluatif** : 15 questions à choix unique, 20 minutes, seuil de réussite fixé à 0,7 (11 réponses justes sur 15). Il porte sur les chapitres 01 à 24.
-- **TP intégrateur noté** : travail individuel d'environ 2 h, hors temps de présence, complété par environ 45 min d'approfondissement facultatif. Les livrables exigés sont `citations.py` et `titanic.py` ; l'approfondissement produit `auteurs.py` et `classement_the.csv`. Une note unique porte sur l'ensemble du TP.
+- **TP intégrateur noté** : travail individuel d'environ 2 h, hors temps de présence, complété par un approfondissement facultatif. Les livrables exigés sont `citations.py` et `titanic.py` ; l'approfondissement produit `auteurs.py` et `classement_the.csv`. Une note unique porte sur l'ensemble du TP.
 
 Les ateliers des chapitres sont formatifs et ne sont pas notés ; leur correction est fournie sous l'énoncé. Le TP comporte une auto-évaluation sous forme de liste de contrôle, à remplir avant le rendu.
 
@@ -150,7 +150,7 @@ La formation peut se dérouler en présentiel, en distanciel ou en mode mixte. �
 
 ## 10. Ressources
 
-Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy/cours-python-imperatif](https://github.com/DiginamicAcademy/cours-python-imperatif), version v0.3.2. Chaque chapitre est résumé ci-dessous avec les objectifs pédagogiques qu'il sert.
+Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy/cours-python-imperatif](https://github.com/DiginamicAcademy/cours-python-imperatif), version v0.3.5. Chaque chapitre est résumé ci-dessous avec les objectifs pédagogiques qu'il sert.
 
 ### Journée 1
 
@@ -188,7 +188,8 @@ Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy
 ### Travaux pratiques et documents d'appui
 
 - **TP-01, Analyser deux jeux de données.** Fait analyser deux jeux de données réels : des citations littéraires récupérées par un paquet tiers et les passagers du Titanic lus avec le module `csv`. Portée : O8, en mobilisant O6 pour les fonctions, O7 pour l'installation et les modules, O2 pour les collections, O4 pour l'affichage et O5 pour les conditions.
-- **Readme du cours.** Donne le sommaire, le parcours en deux journées, les prérequis et les objectifs. Portée : O1 à O8, en servant de point d'entrée et de vue d'ensemble.
+- **Objectifs et points clés.** Rassemble, chapitre par chapitre, les objectifs d'apprentissage et les points clés, avec un renvoi depuis chaque chapitre. Portée : O1 à O8, en rendant explicite ce que l'apprenant doit savoir faire et retenir à chaque étape.
+- **Readme du cours.** Donne le sommaire, le parcours en deux journées, les prérequis et les objectifs généraux. Portée : O1 à O8, en servant de point d'entrée et de vue d'ensemble.
 - **Glossaire et ressources.** Rassemble les sigles, les termes techniques et la documentation officielle, avec un renvoi au chapitre où chaque terme est manipulé. Portée : O7, en fournissant les références pour lire la documentation.
 - **Travaux pratiques : mode d'emploi.** Explique comment travailler depuis le dossier du TP, les livrables attendus et l'environnement virtuel conseillé. Portée : O8 et O7, en cadrant le rendu du TP.
 - **Repli hors-ligne des citations.** Fournit un corpus de citations et un module de remplacement pour travailler sans réseau. Portée : O7 et O8, en permettant de poursuivre le TP quand l'accès réseau manque.
@@ -198,4 +199,4 @@ Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy
 
 ## 11. Mise à jour
 
-Syllabus mis à jour le 7 décembre 2026. Il correspond à la version v0.3.2 du cours. Le référentiel RNCP a été consulté le 7 décembre 2026 : fiche RNCP37873, [https://www.francecompetences.fr/recherche/rncp/37873/](https://www.francecompetences.fr/recherche/rncp/37873/).
+Syllabus mis à jour le 7 décembre 2026. Il correspond à la version v0.3.5 du cours. Le référentiel RNCP a été consulté le 7 décembre 2026 : fiche RNCP37873, [https://www.francecompetences.fr/recherche/rncp/37873/](https://www.francecompetences.fr/recherche/rncp/37873/).
