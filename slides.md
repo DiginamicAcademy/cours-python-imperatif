@@ -148,11 +148,6 @@ python --version    # Windows
 python3 --version   # macOS et Linux
 ```
 
-| Système | Commande |
-|---|---|
-| Windows | `python --version` |
-| macOS et Linux | `python3 --version` |
-
 ![w:760 Invite de commandes Python](assets/invitePython.png)
 
 ---
@@ -160,7 +155,7 @@ python3 --version   # macOS et Linux
 ## Installer et configurer VS Code
 
 - Extension **Python** (publiée par `ms-python`), puis un fichier `.py` et `print('Coucou')`.
-- Le triangle lance le script dans le terminal intégré.
+- Le triangle d'exécution, en haut à droite, lance le script : `Coucou` s'affiche dans le terminal intégré.
 
 ---
 
@@ -217,15 +212,16 @@ print(ma_variable + 3) # 7
 ## Un type, dès la première variable
 
 ```python
-age = 42           # int
-age = "quarante-deux"   # str : la même variable, un autre type
-print(type(age))   # <class 'str'>
+nombre: int = 42
+prix: float = 9.75
+nom: str = "Robin"
+majeur: bool = True
 ```
 
-- Python ne fait pas déclarer le type : il le déduit de la valeur.
-- La même variable peut changer de type en cours de route, et c'est le piège du début.
-- `type(x)` dit ce que contient `x`. Les annotations de type viendront plus loin, quand le code aura plusieurs fonctions.
-
+- Le type s'écrit après le nom, avant le `=`.
+- Il ne change rien à l'exécution : Python reste dynamique.
+- Il documente la variable, et l'éditeur s'en sert pour signaler une erreur.
+- Les détails viendront plus loin, au chapitre des annotations.
 
 ---
 
