@@ -13,14 +13,14 @@
 | Durée | 2 jours, soit 14 heures |
 | Mode de déroulement | Mixte : présentiel, distanciel ou combiné |
 | Encadrement | Formateur ou formatrice |
-| Version du cours | v0.3 |
+| Version du cours | v0.3.2 |
 | Mise à jour | 7 décembre 2026 |
 
 ## 2. Public visé
 
 Personnes en formation ou en apprentissage qui préparent le titre professionnel **TP - Concepteur développeur d'applications (RNCP37873)**, niveau 6, délivré par le ministère du Travail et des Solidarités.
 
-Le module est le cours de programmation fondateur du parcours. Il s'adresse à des débutants complets et ne suppose aucune expérience préalable du développement.
+Le module s'adresse à des débutants complets et ne suppose aucune expérience préalable du développement.
 
 ## 3. Prérequis
 
@@ -48,7 +48,7 @@ Le module est le cours de programmation fondateur du parcours. Il s'adresse à d
 
 Le module travaille les compétences suivantes du bloc **RNCP37873BC01, Développer une application sécurisée** :
 
-- **Installer et configurer l'environnement de travail en fonction du projet** : installation de Python et de VS Code, vérification de l'interpréteur, création et activation d'un environnement virtuel par projet, installation de paquets isolés.
+- **Installer et configurer son environnement de travail en fonction du projet** : installation de Python et de VS Code, vérification de l'interpréteur, création et activation d'un environnement virtuel par projet, installation de paquets isolés.
 - **Développer des composants métier** : écriture de fonctions paramétrées, documentées et annotées, regroupées en modules, puis mobilisées dans un traitement de données de bout en bout.
 
 Ces deux compétences sont celles que le module travaille dans ce bloc ; les autres compétences du titre ne sont pas abordées ici.
@@ -150,12 +150,12 @@ La formation peut se dérouler en présentiel, en distanciel ou en mode mixte. �
 
 ## 10. Ressources
 
-Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy/cours-python-imperatif](https://github.com/DiginamicAcademy/cours-python-imperatif), version v0.3. Chaque chapitre est résumé ci-dessous avec les objectifs pédagogiques qu'il sert.
+Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy/cours-python-imperatif](https://github.com/DiginamicAcademy/cours-python-imperatif), version v0.3.2. Chaque chapitre est résumé ci-dessous avec les objectifs pédagogiques qu'il sert.
 
 ### Journée 1
 
 - **00.1, Deux paradigmes : impératif et objet.** Compare la programmation impérative à la programmation orientée objet et explique pourquoi Python traite presque tout comme un objet ; le chapitre présente aussi les standards de code. Portée : O1 et O3, en situant l'approche impérative suivie par le cours et en posant la notion d'objet reprise au chapitre 13.
-- **00.2, Introduction à Python.** Explique ce qu'est un langage interprété, ce qui fait la force de Python et ce que les deux journées permettent de réaliser. Portée : O1 et O8, en donnant le cadre du langage et le but du parcours.
+- **00.2, Introduction à Python.** Explique ce qu'est un langage interprété, cite les atouts de Python et situe ses domaines d'utilisation. Portée : O1, en donnant le cadre du langage et les repères nécessaires avant d'écrire un premier script.
 - **00.3, Installation du poste de travail.** Installe Python, Git, VS Code et un espace de notes exécutables, puis fait tourner un premier script. Portée : O1 et O7, en préparant un environnement de travail capable d'exécuter, de versionner et d'isoler le code.
 - **01, Les variables.** Montre comment créer une variable, la réutiliser, la nommer validement et vérifier les mots réservés ; il décrit son cycle de vie et sa nature d'objet. Portée : O1 et O3, en installant l'affectation et la référence d'objet.
 - **02, Les chaînes de caractères.** Explique comment délimiter une chaîne, l'écrire sur plusieurs lignes et échapper les caractères spéciaux. Portée : O1 et O2, en fournissant le type de base du texte.
@@ -190,12 +190,12 @@ Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy
 - **TP-01, Analyser deux jeux de données.** Fait analyser deux jeux de données réels : des citations littéraires récupérées par un paquet tiers et les passagers du Titanic lus avec le module `csv`. Portée : O8, en mobilisant O6 pour les fonctions, O7 pour l'installation et les modules, O2 pour les collections, O4 pour l'affichage et O5 pour les conditions.
 - **Readme du cours.** Donne le sommaire, le parcours en deux journées, les prérequis et les objectifs. Portée : O1 à O8, en servant de point d'entrée et de vue d'ensemble.
 - **Glossaire et ressources.** Rassemble les sigles, les termes techniques et la documentation officielle, avec un renvoi au chapitre où chaque terme est manipulé. Portée : O7, en fournissant les références pour lire la documentation.
-- **Mode d'emploi des travaux pratiques.** Explique comment travailler depuis le dossier du TP, les livrables attendus et l'environnement virtuel conseillé. Portée : O8 et O7, en cadrant le rendu du TP.
-- **Corpus de citations hors-ligne.** Fournit un corpus de citations et un module de remplacement pour travailler sans réseau. Portée : O7 et O8, en permettant de poursuivre le TP quand l'accès réseau manque.
+- **Travaux pratiques : mode d'emploi.** Explique comment travailler depuis le dossier du TP, les livrables attendus et l'environnement virtuel conseillé. Portée : O8 et O7, en cadrant le rendu du TP.
+- **Repli hors-ligne des citations.** Fournit un corpus de citations et un module de remplacement pour travailler sans réseau. Portée : O7 et O8, en permettant de poursuivre le TP quand l'accès réseau manque.
 - **Diaporama du cours.** Réunit les diapositives des deux journées et les exercices projetés. Portée : appui d'animation pour O1 à O8, en projetant les notions et les exercices des deux journées.
-- **QCM évaluatif.** Propose 15 questions à choix unique sur les chapitres 01 à 24. Portée : évalue O1 à O7, en vérifiant les notions du programme.
-- **Corrigé du TP-01.** Document réservé au formateur ou à la formatrice, il accompagne la correction du TP. Portée : appuie O8, en guidant la correction du TP.
+- **QCM évaluatif Python impératif.** Propose 15 questions à choix unique sur les chapitres 01 à 24. Portée : évalue O1 à O7, en vérifiant les notions du programme.
+- **Corrigé du TP impératif.** Document réservé au formateur ou à la formatrice, il accompagne la correction du TP. Portée : appuie O8, en guidant la correction du TP.
 
 ## 11. Mise à jour
 
-Syllabus mis à jour le 7 décembre 2026. Il correspond à la version v0.3 du cours. Le référentiel RNCP a été consulté le 7 décembre 2026 : fiche RNCP37873, [https://www.francecompetences.fr/recherche/rncp/37873/](https://www.francecompetences.fr/recherche/rncp/37873/).
+Syllabus mis à jour le 7 décembre 2026. Il correspond à la version v0.3.2 du cours. Le référentiel RNCP a été consulté le 7 décembre 2026 : fiche RNCP37873, [https://www.francecompetences.fr/recherche/rncp/37873/](https://www.francecompetences.fr/recherche/rncp/37873/).
