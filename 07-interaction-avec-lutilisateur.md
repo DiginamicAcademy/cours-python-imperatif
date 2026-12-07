@@ -17,7 +17,16 @@ que tape l'utilisateur est du texte.
 ### A. Poser une question, stocker la réponse
 
 La fonction `input()` permet de stocker dans une variable le contenu de la chaîne de
-caractères **saisie par l'utilisateur dans le terminal**.
+caractères **saisie par l'utilisateur dans le terminal**. Sa signature le dit
+d'entrée :
+
+```python
+input(prompt='') -> str
+```
+
+Lue de gauche à droite : elle prend une invite facultative, et la flèche annonce ce
+qu'elle renvoie, `str`. C'est le format de la documentation Python ; il revient à
+chaque fonction du parcours.
 
 ```python
 nombre = input("Veuillez taper un nombre : ")

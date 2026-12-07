@@ -502,12 +502,15 @@ print(type(nombre_entier))
 
 ## La fonction `input()`
 
+```python
+input(prompt='') -> str
+```
+
 - **A.** Poser une question, stocker la réponse dans une variable.
-- **B. Le piège :** une saisie est **toujours** une chaîne de caractères.
-
-- Ce que l'utilisateur tape n'est jamais un nombre : il faut le **convertir** explicitement.
-- C'est le chapitre 06 qui fournit la clé : `int()`, `float()`.
-
+- **B. Le piège :** une saisie est **toujours** une chaîne de caractères.
+- La flèche annonce ce que la fonction renvoie : `str`, une chaîne. C'est le format de la documentation Python, vous le retrouverez partout.
+- Ce que l'utilisateur tape n'est jamais un nombre : il faut le **convertir** explicitement.
+- C'est le chapitre 06 qui fournit la clé : `int()`, `float()`.
 ---
 
 <!-- _class: lead -->
