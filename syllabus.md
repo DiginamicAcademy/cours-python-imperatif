@@ -13,7 +13,7 @@
 | Durée | 2 jours, soit 14 heures |
 | Mode de déroulement | Mixte : présentiel, distanciel ou combiné |
 | Encadrement | Formateur ou formatrice |
-| Version du cours | v0.3.10 |
+| Version du cours | v0.3.12 |
 | Mise à jour | 7 décembre 2026 |
 
 ## 2. Public visé
@@ -71,7 +71,7 @@ Le parcours est organisé sur deux journées de 7 heures, de 9h00 à 12h30 et de
 | 10h55 à 11h05 | 04, Les booléens | 10 min |
 | 11h05 à 11h30 | 05, Les variables, notions plus avancées | 25 min |
 | 11h30 à 11h45 | 06, Les constructeurs de types | 15 min |
-| 11h45 à 11h55 | 07, Interagir avec l'utilisateur | 10 min |
+| 11h45 à 11h55 | 07, Intéragir avec l'utilisateur | 10 min |
 | 11h55 à 12h30 | 08, Les méthodes de chaînes de caractères | 35 min |
 | 12h30 à 13h30 | Pause déjeuner | 1 h |
 | 13h30 à 14h00 | 09, Les opérateurs mathématiques | 30 min |
@@ -116,22 +116,23 @@ Le TP mobilise l'ensemble du programme sur deux jeux de données réels : un cor
 
 ## 6. Méthodes pédagogiques
 
-- **Chapitres courts et progressifs.** Chaque chapitre ouvre sur une phrase d'accroche, puis déroule le cours et ses ateliers ; les objectifs et les points clés sont regroupés dans le document "Objectifs et points clés", consultable en ligne.
-- **Alternance de lecture et de pratique.** Les ateliers sont placés dans le chapitre qui enseigne la notion qu'ils pratiquent ; leur correction se déplie sous l'énoncé, ce qui permet de contrôler immédiatement son travail.
-- **Entraînement formatif.** Les ateliers de chapitre ne sont pas notés : ils servent à pratiquer la notion avant d'avancer.
+- **Chapitres courts et progressifs.** Chaque chapitre ouvre sur une phrase d'accroche, puis déroule le cours et ses exercices ; les objectifs et les points clés sont regroupés dans le document "Objectifs et points clés", consultable en ligne.
+- **Alternance de lecture et de pratique.** Les exercices sont placés dans le chapitre, à l'endroit du cours qui enseigne la notion qu'ils pratiquent ; leur correction se déplie sous l'énoncé, ce qui permet de contrôler immédiatement son travail.
+- **Entraînement formatif.** Les exercices de chapitre ne sont pas notés : ils servent à pratiquer la notion avant d'avancer.
 - **Progression linéaire.** Chaque chapitre s'appuie sur les acquis du précédent ; les deux journées proposées peuvent être suivies en présentiel, en distanciel ou en mode mixte.
 - **Mise en pratique intégratrice.** Le TP final fait passer des exercices isolés à un traitement de données complet, de l'ingestion au résultat affiché.
 - **Encadrement.** Un formateur ou une formatrice anime le parcours. Selon le mode retenu, il ou elle intervient sur place ou à distance.
 
 ## 7. Moyens
 
-- **Support de cours en ligne**, rédigé en Markdown : chapitres, glossaire, Objectifs et points clés, énoncé du TP et corrigés d'ateliers intégrés aux chapitres.
+- **Support de cours en ligne**, rédigé en Markdown : chapitres, glossaire, Objectifs et points clés, énoncé du TP et corrigés d'exercices intégrés aux chapitres.
 - **Version PDF** du support, reconstituée à chaque version du cours.
 - **Poste de travail** équipé de Python 3.11 ou plus récent, d'un terminal et de VS Code (ou de tout autre éditeur de texte).
 - **Jeux de données du TP** : le fichier des passagers du Titanic et le corpus de citations hors-ligne, qui permet de travailler sans réseau.
 - **Accès réseau** pour installer le module de citations et ses certificats (`pip install quote certifi`) ; le repli hors-ligne couvre les situations sans accès.
 - **Outil d'évaluation en ligne / LMS** pour administrer le QCM.
-- **Formateur ou formatrice** pour animer la formation, en présentiel, en distanciel ou en mode mixte.
+- **Mode de déroulement** : la formation peut se dérouler en présentiel, en distanciel ou en mode mixte.
+- **Formateur ou formatrice** pour animer la formation, sur place ou à distance selon le mode retenu.
 
 ## 8. Modalités d'évaluation
 
@@ -140,7 +141,7 @@ Deux instruments sont prévus :
 - **QCM évaluatif** : 15 questions à choix unique, 20 minutes, seuil de réussite fixé à 0,7 (11 réponses justes sur 15). Il porte sur les chapitres 01 à 24.
 - **TP intégrateur noté** : travail individuel d'environ 2 h, hors temps de présence, complété par un approfondissement facultatif d'environ 45 min. Les livrables exigés sont `citations.py` et `titanic.py` ; l'approfondissement produit `auteurs.py` et `classement_the.csv`. Une note unique porte sur l'ensemble du TP.
 
-Les ateliers des chapitres sont formatifs et ne sont pas notés ; leur correction est fournie sous l'énoncé. Le TP comporte une auto-évaluation sous forme de liste de contrôle, à remplir avant le rendu.
+Les exercices des chapitres sont formatifs et ne sont pas notés ; leur correction est fournie sous l'énoncé. Le TP comporte une auto-évaluation sous forme de liste de contrôle, à remplir avant le rendu.
 
 ## 9. Accessibilité
 
@@ -150,7 +151,7 @@ La formation peut se dérouler en présentiel, en distanciel ou en mode mixte. �
 
 ## 10. Ressources
 
-Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy/cours-python-imperatif](https://github.com/DiginamicAcademy/cours-python-imperatif), version v0.3.10. Chaque chapitre est résumé ci-dessous avec les objectifs pédagogiques qu'il sert.
+Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy/cours-python-imperatif](https://github.com/DiginamicAcademy/cours-python-imperatif), version v0.3.12. Chaque chapitre est résumé ci-dessous avec les objectifs pédagogiques qu'il sert.
 
 ### Journée 1
 
@@ -163,26 +164,26 @@ Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy
 - **04, Les booléens.** Présente les deux valeurs booléennes, leur lien avec les entiers et la conversion d'une valeur en vrai ou faux avec `bool()`. Portée : O2 et O5, en préparant les tests qui commandent les conditions.
 - **05, Les variables, notions plus avancées.** Explique `id()`, les affectations multiples et parallèles, et le fait que deux noms peuvent désigner le même objet. Portée : O3, en montrant ce qu'est une référence et comment elle se partage.
 - **06, Les constructeurs de types.** Montre qu'un type est une classe et comment convertir une valeur d'un type à un autre. Portée : O2, en donnant les conversions qui permettent de choisir le type adapté.
-- **07, Interagir avec l'utilisateur.** Apprend à lire une saisie avec `input()` et à convertir le texte reçu vers le type attendu. Portée : O1 et O2, en reliant lecture, conversion et affichage.
+- **07, Intéragir avec l'utilisateur.** Apprend à lire une saisie avec `input()` et à convertir le texte reçu vers le type attendu. Portée : O1 et O2, en reliant lecture, conversion et affichage.
 - **08, Les méthodes de chaînes de caractères.** Parcourt les méthodes de casse, de remplacement, de découpage, de contrôle, de comptage et de recherche, et montre `help()`. Portée : O4 et O1, en outillant la transformation et l'affichage du texte.
 - **09, Les opérateurs mathématiques.** Présente les opérateurs arithmétiques, la bibliothèque `math`, les assignations composées, les comparaisons et l'opérateur `in`. Portée : O1 et O5, en fournissant les calculs et les tests dont les conditions ont besoin.
 - **10, Formatter les chaînes de caractères.** Compare les f-strings, `format()`, les options de formatage, l'opérateur `%` et la concaténation avec `+`. Portée : O4, en montrant comment produire un texte lisible à partir de valeurs.
 - **11, Les structures conditionnelles.** Traite `if`, `elif`, `else`, l'indentation, l'opérateur ternaire, les opérateurs logiques et `match case`. Portée : O5, en apprenant à traduire un énoncé en branches et à éviter les pièges d'ordre.
-- **12, Les modules standards de Python.** Montre ce qu'est un module, comment utiliser la bibliothèque standard, lister ses éléments avec `dir()` et créer son propre module. Portée : O7, en ouvrant la bibliothèque livrée avec Python.
+- **12, Les modules standards de Python.** Montre ce qu'est un module, comment utiliser la bibliothèque standard, manipuler l'arborescence et les fichiers avec `os` puis `pathlib`, lister les éléments d'un module avec `dir()` et créer son propre module. Portée : O7, en ouvrant la bibliothèque livrée avec Python.
 - **13, Les objets muables et immuables.** Distingue les objets modifiables sur place des objets immuables et tire les conséquences pour le code. Portée : O3, en expliquant ce que devient une valeur quand elle est partagée entre plusieurs noms ou passée à une fonction.
 
 ### Journée 2
 
 - **14, Les listes.** Couvre la création, l'ajout et le retrait, l'indexation, les slices, les méthodes de liste et `range()`. Portée : O2, O5 et O8, en fournissant la collection ordonnée des traitements de données.
 - **15, Les tuples.** Définit les tuples, leur conversion avec les listes, leur immuabilité et leur intérêt. Portée : O2 et O3, en montrant une collection non modifiable et les effets de cette contrainte.
-- **16, Les boucles.** Présente `for`, la clause `else` de `for`, `while`, `continue`, `break`, les compréhensions de listes, `any()` et `all()`. Portée : O5 et O8, en donnant les répétitions et les filtres d'un traitement de données.
+- **16, Les boucles.** Présente `for` et `enumerate()`, la clause `else` de `for`, `while`, `continue`, `break`, les compréhensions de listes, `any()` et `all()`. Portée : O5 et O8, en donnant les répétitions et les filtres d'un traitement de données.
 - **17, Les dictionnaires.** Montre la création, l'accès, la modification, le parcours et le tri d'un dictionnaire. Portée : O2 et O8, en introduisant la structure qui range des valeurs derrière des noms.
 - **18, Les sets.** Définit les sets, l'unicité des valeurs et les opérations entre ensembles. Portée : O2 et O8, en fournissant les comparaisons et les dédoublonnages.
 - **19, Les fonctions.** Traite la définition, `return`, les paramètres, la hiérarchie du code, `lambda`, le passage par référence et la récursivité. Portée : O6 et O3, en apprenant à découper un programme et à suivre ce que deviennent les arguments.
 - **20, Les arguments flexibles.** Explique `*args`, `**kwargs`, leur combinaison et leurs usages courants. Portée : O6, en rendant les fonctions adaptables au nombre et à la forme des arguments.
 - **21, Les annotations de type.** Montre comment annoter paramètres et retours, y compris l'union de types avec `|` depuis Python 3.10. Portée : O6, en documentant la signature des fonctions.
 - **22, Les différentes documentations.** Range les commentaires, les docstrings, la documentation de variable et la structure de documentation d'un fichier. Portée : O6 et O7, en rendant le code lisible et en apprenant à lire la documentation.
-- **23, Les modules.** Détaille l'import, `dir()`, `pip` pour installer, lister et désinstaller, quelques modules courants et la création d'un module. Portée : O7 et O6, en montant un projet en fichiers réutilisables et en installant un paquet tiers.
+- **23, Les modules.** Détaille l'import, `dir()`, `pip` pour installer, lister et désinstaller, les modules courants `math`, `random` et `re`, et la création d'un module. Portée : O7 et O6, en montant un projet en fichiers réutilisables et en installant un paquet tiers.
 - **24, Les environnements virtuels.** Explique `venv`, la création et l'activation d'un environnement, et l'isolation des paquets installés. Portée : O7, en terminant l'installation d'un poste de travail propre à chaque projet.
 
 ### Travaux pratiques et documents d'appui
@@ -199,4 +200,4 @@ Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy
 
 ## 11. Mise à jour
 
-Syllabus mis à jour le 7 décembre 2026. Il correspond à la version v0.3.10 du cours. Le référentiel RNCP a été consulté le 7 décembre 2026 : fiche RNCP37873, [https://www.francecompetences.fr/recherche/rncp/37873/](https://www.francecompetences.fr/recherche/rncp/37873/).
+Syllabus mis à jour le 7 décembre 2026. Il correspond à la version v0.3.12 du cours. Le référentiel RNCP a été consulté le 7 décembre 2026 : fiche RNCP37873, [https://www.francecompetences.fr/recherche/rncp/37873/](https://www.francecompetences.fr/recherche/rncp/37873/).
