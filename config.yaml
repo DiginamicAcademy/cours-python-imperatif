@@ -8,7 +8,7 @@
 #   par le support de cours, elle reste dans ce dépôt (chapitre
 #   04-Auteurs-et-contributeurs.md).
 course:
-  name: "Python impératif — les fondamentaux"
+  name: "Python impératif : les fondamentaux"
   RNCP:     ## liste des titres RNCP dans lesquels ce cours entre
     - RNCP37873
   RNCPBloc: ## liste éventuelle des blocs optionnels visés, titre suivi du bloc (exemple EISI-devpops : RNCP40573BC06)
