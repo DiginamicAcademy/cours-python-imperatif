@@ -167,7 +167,7 @@ python3 --version   # macOS et Linux
 | Windows | `python --version` |
 | macOS et Linux | `python3 --version` |
 
-![w:420 Invite de commandes Python](assets/invitePython.png)
+![w:760 Invite de commandes Python](assets/invitePython.png)
 
 ---
 
@@ -175,14 +175,6 @@ python3 --version   # macOS et Linux
 
 - Extension **Python** (publiée par `ms-python`), puis un fichier `.py` et `print('Coucou')`.
 - Le triangle lance le script dans le terminal intégré.
-- **Black Formatter** formate selon la PEP 8 à chaque sauvegarde :
-
-```json
-"[python]": {
-    "editor.defaultFormatter": "ms-python.black-formatter",
-    "editor.formatOnSave": true
-  }
-```
 
 ---
 
@@ -199,7 +191,7 @@ Depuis la page d'accueil de VS Code, l'éditeur propose de créer le dossier, d'
 - Un **point d'arrêt** dans la gouttière, à gauche du numéro de ligne.
 - La flèche verte lance : la colonne de gauche affiche les valeurs des variables, ligne par ligne.
 
-![w:620 Débogage dans VS Code avec un point d'arrêt](assets/debugVSC.png)
+![w:820 Débogage dans VS Code avec un point d'arrêt](assets/debugVSC.png)
 
 C'est l'outil le plus utile de votre apprentissage : au lieu de deviner ce que contient une variable, vous la regardez.
 
@@ -211,7 +203,7 @@ C'est l'outil le plus utile de votre apprentissage : au lieu de deviner ce que 
 - Créer un **coffre**, désactiver le **Restricted mode**, installer **Execute Code** et **Editor Syntax Highlight**.
 - Créer un dossier `Python` et y `git clone` le dépôt du cours : c'est là que vous reprenez votre travail d'une session à l'autre.
 
-![w:520 Désactiver le mode restreint](assets/turnOffRestrictedMode.png)
+![w:760 Désactiver le mode restreint](assets/turnOffRestrictedMode.png)
 
 ---
 
@@ -233,7 +225,21 @@ print(ma_variable + 3) # 7
 - Le nom `ma_variable` désigne la valeur `4`.
 - Elle devient indispensable dès que la valeur arrive d'un calcul, d'un fichier ou du clavier.
 - Cycle de vie : déclaration, affectation, lecture, suppression automatique (**ramasse-miettes**).
-- **Typage dynamique** : vous n'écrivez jamais le type.
+
+---
+
+## Un type, dès la première variable
+
+```python
+age = 42           # int
+age = "quarante-deux"   # str : la même variable, un autre type
+print(type(age))   # <class 'str'>
+```
+
+- Python ne fait pas déclarer le type : il le déduit de la valeur.
+- La même variable peut changer de type en cours de route, et c'est le piège du début.
+- `type(x)` dit ce que contient `x`. Les annotations de type viendront plus loin, quand le code aura plusieurs fonctions.
+
 
 ---
 
