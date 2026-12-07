@@ -13,7 +13,7 @@
 | Durée | 2 jours, soit 14 heures |
 | Mode de déroulement | Mixte : présentiel, distanciel ou combiné |
 | Encadrement | Formateur ou formatrice |
-| Version du cours | v0.3.19 |
+| Version du cours | v0.3.20 |
 | Mise à jour | 7 décembre 2026 |
 
 ## 2. Public visé
@@ -126,7 +126,7 @@ Le TP mobilise l'ensemble du programme sur deux jeux de données réels : un cor
 ## 7. Moyens
 
 - **Support de cours en ligne**, rédigé en Markdown : chapitres, glossaire, Objectifs et points clés, énoncé du TP et corrigés d'exercices intégrés aux chapitres.
-- **Version PDF** du support, reconstituée à chaque version du cours.
+- **Version PDF** du support de cours.
 - **Poste de travail** équipé de Python 3.11 ou plus récent, d'un terminal et de VS Code (ou de tout autre éditeur de texte).
 - **Jeux de données du TP** : le fichier des passagers du Titanic et le corpus de citations hors-ligne, qui permet de travailler sans réseau.
 - **Accès réseau** pour installer le module de citations et ses certificats (`pip install quote certifi`) ; le repli hors-ligne couvre les situations sans accès.
@@ -151,7 +151,7 @@ La formation peut se dérouler en présentiel, en distanciel ou en mode mixte. �
 
 ## 10. Ressources
 
-Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy/cours-python-imperatif](https://github.com/DiginamicAcademy/cours-python-imperatif), version v0.3.19. Chaque chapitre est résumé ci-dessous avec les objectifs pédagogiques qu'il sert.
+Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy/cours-python-imperatif](https://github.com/DiginamicAcademy/cours-python-imperatif), version v0.3.20. Chaque chapitre est résumé ci-dessous avec les objectifs pédagogiques qu'il sert.
 
 ### Journée 1
 
@@ -190,14 +190,14 @@ Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy
 
 - **TP-01, Analyser deux jeux de données.** Fait analyser deux jeux de données réels : des citations littéraires récupérées par un paquet tiers et les passagers du Titanic lus avec le module `csv`. Portée : O8, en mobilisant O6 pour les fonctions, O7 pour l'installation et les modules, O2 pour les collections, O4 pour l'affichage et O5 pour les conditions.
 - **Objectifs et points clés.** Rassemble, chapitre par chapitre, les objectifs d'apprentissage et les points clés, avec un renvoi depuis chaque chapitre. Portée : O1 à O8, en rendant explicite ce que l'apprenant doit savoir faire et retenir à chaque étape.
-- **Readme du cours.** Donne le sommaire des chapitres, les prérequis et les objectifs généraux. Portée : O1 à O8, en servant de point d'entrée et de vue d'ensemble.
+- **Readme du cours.** Donne le sommaire des chapitres, les prérequis et les objectifs du cours. Portée : O1 à O8, en servant de point d'entrée et de vue d'ensemble.
 - **Glossaire et ressources.** Rassemble les sigles, les termes techniques et la documentation officielle, avec un renvoi au chapitre où chaque terme est manipulé. Portée : O7, en fournissant les références pour lire la documentation.
 - **Travaux pratiques : mode d'emploi.** Explique comment travailler depuis le dossier du TP, les livrables attendus et l'environnement virtuel conseillé. Portée : O8 et O7, en cadrant le rendu du TP.
 - **Repli hors-ligne des citations.** Fournit un corpus de citations et un module de remplacement pour travailler sans réseau. Portée : O7 et O8, en permettant de poursuivre le TP quand l'accès réseau manque.
-- **Diaporama du cours.** Réunit les diapositives des deux journées et les exercices projetés. Portée : appui d'animation pour O1 à O8, en projetant les notions et les exercices des deux journées.
+- **Diaporama du cours.** Réunit les diapositives des deux journées, ouvertes par le programme des 24 chapitres, et les exercices projetés. Portée : appui d'animation pour O1 à O8, en projetant les notions et les exercices des deux journées.
 - **QCM évaluatif Python impératif.** Propose 15 questions à choix unique sur les chapitres 01 à 24. Portée : évalue O1 à O7, en vérifiant les notions du programme.
 - **Corrigé du TP impératif.** Document réservé au formateur ou à la formatrice, il accompagne la correction du TP. Portée : appuie O8, en guidant la correction du TP.
 
 ## 11. Mise à jour
 
-Syllabus mis à jour le 7 décembre 2026. Il correspond à la version v0.3.19 du cours. Le référentiel RNCP a été consulté le 7 décembre 2026 : fiche RNCP37873, [https://www.francecompetences.fr/recherche/rncp/37873/](https://www.francecompetences.fr/recherche/rncp/37873/).
+Syllabus mis à jour le 7 décembre 2026. Il correspond à la version v0.3.20 du cours. Le référentiel RNCP a été consulté le 7 décembre 2026 : fiche RNCP37873, [https://www.francecompetences.fr/recherche/rncp/37873/](https://www.francecompetences.fr/recherche/rncp/37873/).
