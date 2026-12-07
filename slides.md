@@ -213,9 +213,6 @@ print(ma_variable + 3) # 7
 
 ```python
 nombre: int = 42
-prix: float = 9.75
-nom: str = "Robin"
-majeur: bool = True
 ```
 
 - Le type s'écrit après le nom, avant le `=`.
@@ -307,8 +304,6 @@ print(simple_quote)
 - `r"…"` : chaîne **brute**, les anti-slashs restent littéraux — précieux pour les chemins Windows.
 - Pour écrire un anti-slash dans une chaîne normale, on écrit `\\`.
 
-**Qui corrige les ateliers du chapitre :** binômes, à partir du support.
-
 ---
 
 <!-- _class: lead -->
@@ -331,8 +326,6 @@ print(nombre_entier_positif)
 - Un flottant s'écrit avec un **point** : `-23.0` est un `float`, `-23` est un `int`.
 - Un `float` est une approximation binaire : on ne le compare pas à l'égalité stricte.
 - Les underscores sont **ignorés** par l'interpréteur : un commentaire écrit dans le nombre.
-
-**Qui corrige les ateliers :** binômes, puis un volontaire au projecteur.
 
 ---
 
@@ -367,8 +360,6 @@ print(True + 3)
 - `[0]` est une liste **non vide**, donc **vraie** : le `0` qu'elle contient n'est pas jugé.
 - Réflexe : avant une conversion, on teste ce qu'on a.
 
-**Qui corrige les ateliers :** formateur, en explicitant le cas `[0]`.
-
 ---
 
 ## Question de clôture
@@ -379,8 +370,6 @@ Que vaut `True + 3` ?
 - B. `4`, grâce au transtypage implicite qui lit `True` comme l'entier 1
 - C. `True3`, le résultat étant une chaîne de caractères
 - D. `3`, le booléen étant ignoré dans une addition
-
-**Qui corrige :** formateur, puis un tour de salle sur le « pourquoi ».
 
 ---
 
@@ -406,19 +395,15 @@ infos, name, address = message.content.split(':')[0], message.content.split('[')
 
 Une seule ligne, trois découpes différentes, trois variables : personne ne pourra la relire six mois plus tard.
 
-**Qui corrige les ateliers :** binômes, puis lecture commune du corrigé au projecteur.
-
 ---
 
 <!-- _class: exercise -->
 
-## EXERCICE — Échanger deux variables (≈ 3 min)
+## EXERCICE 2 — Échanger deux variables (≈ 3 min)
 
 - Posez `message1 = "Hello"` et `message2 = "World"` sur une seule ligne.
 - Échangez leurs valeurs sans variable temporaire.
 - Affichez-les pour vérifier.
-
-**Qui corrige :** un volontaire, une ligne au projecteur.
 
 ---
 
@@ -474,7 +459,7 @@ error = int("Python") # lève une erreur
 
 <!-- _class: exercise -->
 
-## EXERCICE 1 — Types et conversions (≈ 7 min)
+## EXERCICE 3 — Types et conversions (≈ 7 min)
 
 ```python
 boolean = True
@@ -505,8 +490,6 @@ print(str(nombre_entier))
 print(type(nombre_entier))
 ```
 
-**Qui corrige :** formateur, en insistant sur le sens de la lecture de l'hérédité.
-
 ---
 
 <!-- _class: lead -->
@@ -524,8 +507,6 @@ print(type(nombre_entier))
 
 - Ce que l'utilisateur tape n'est jamais un nombre : il faut le **convertir** explicitement.
 - C'est le chapitre 06 qui fournit la clé : `int()`, `float()`.
-
-**Qui corrige les ateliers :** binômes, puis un binôme au projecteur sur la conversion.
 
 ---
 
@@ -637,7 +618,7 @@ help('str.join')
 
 <!-- _class: exercise -->
 
-## EXERCICE 1 — Chaîner les remplacements (≈ 4 min)
+## EXERCICE 4 — Chaîner les remplacements (≈ 4 min)
 
 En chaînant la méthode `replace()`, transformez la phrase suivante en `Au clair du soleil`, puis affichez le résultat.
 
@@ -657,8 +638,6 @@ repl = base.replace("lune", "soleil").replace("de", "du").replace(" la", "")
 
 print(repl)
 ```
-
-**Qui corrige :** formateur, en faisant vérifier le résultat caractère par caractère.
 
 ---
 
@@ -702,7 +681,7 @@ print(repl)
 
 <!-- _class: exercise -->
 
-## EXERCICE 1 — Calculs de base (≈ 4 min)
+## EXERCICE 5 — Calculs de base (≈ 4 min)
 
 ```python
 # 1. Calculez la somme de 15 et 23
@@ -719,8 +698,6 @@ print(repl)
 
 # 7. Calculez 2 à la puissance de 10
 ```
-
-**Qui corrige :** binômes, puis sept volontaires, une ligne chacun au projecteur.
 
 ---
 
@@ -776,7 +753,7 @@ Entre accolades, on peut mettre une **expression**, pas seulement un nom.
 
 <!-- _class: exercise -->
 
-## EXERCICE 1 — Le bulletin de naissance (≈ 10 min)
+## EXERCICE 6 — Le bulletin de naissance (≈ 10 min)
 
 ```python
 # À partir des variables suivantes, et sans les modifier, formater la chaîne suivante pour obtenir le résultat suivant :
@@ -800,8 +777,6 @@ date_naissance = date(1992, 5, 26)
 - Le `B` majuscule de « Bobby » vient d'une **méthode de chaîne**, pas d'une réécriture à la main.
 - Le `0030` vient d'une **option de formatage**, pas d'une concaténation de zéros.
 - La date est produite par un **code de formatage**, pas en tapant mois, jour et année dans l'ordre.
-
-**Qui corrige :** formateur au projecteur, une ligne, puis variante en `format()` avec paramètres nommés.
 
 ---
 
@@ -867,7 +842,7 @@ Depuis Python 3.10. Au-delà de l'égalité de valeur : l'**égalité de motif*
 
 <!-- _class: exercise -->
 
-## EXERCICE 1 — Pair, impair, ou n'importe quoi (≈ 8 min)
+## EXERCICE 7 — Pair, impair, ou n'importe quoi (≈ 8 min)
 
 ```python
 # Demander à l'utilisateur de taper un nombre
@@ -894,8 +869,6 @@ elif int(nombre) % 2 != 0:
 ```
 
 La dernière branche pourrait s'écrire `else:`. Et `isdigit()` répond `False` pour `"−3"` ou `"2,5"`.
-
-**Qui corrige :** formateur, puis débat sur `else` versus `elif`.
 
 ---
 
@@ -943,13 +916,11 @@ print(randint(0, 5))
 
 <!-- _class: exercise -->
 
-## EXERCICE 1 — Cinq nombres dans un fichier (extrait)
+## EXERCICE 8 — Cinq nombres dans un fichier (extrait)
 
 Objectif du chapitre : écrire un script qui produit des valeurs, les met en forme, et s'appuie sur un module de la bibliothèque standard.
 
 Trois exercices au chapitre : **Cinq nombres dans un fichier**, **Un âge avec `datetime`**, **Un trieur de fichiers**.
-
-**Qui corrige :** binômes sur le premier, formateur sur le troisième.
 
 ---
 
@@ -996,8 +967,6 @@ Un collègue écrit `notes.sort()` puis `print(sorted(notes))` et s'étonne du r
 - B. Que les deux trient, mais que `sort()` retourne une nouvelle liste sans toucher à l'ancienne
 - C. Que la liste avait déjà été triée sur place par `sort()` : `sorted()` ne peut que la retrouver triée
 - D. Que `sort()` ne fonctionne que sur des chaînes de caractères
-
-**Qui corrige :** vote à main levée, puis formateur — réponse C.
 
 ---
 
@@ -1133,7 +1102,7 @@ Même convention que les slices : la borne de fin est exclue. Sans `list()`, on
 
 <!-- _class: exercise -->
 
-## EXERCICE 3 — Insérer, trier… et filtrer (~10 min)
+## EXERCICE 9 — Insérer, trier… et filtrer (~10 min)
 
 ```python
 # Ajouter/insérer 2 en dernier élément de la liste
@@ -1163,8 +1132,6 @@ print(list(filtre))
 ```
 
 Le milieu passe par `len(li) // 2` — **division entière** : `len(li) / 2` donnerait un flottant que `insert()` refuse. Et on nomme la variable `filtre`, jamais `filter`.
-
-**Qui corrige :** formateur au projecteur ; les deux autres exercices du chapitre (**Plonger dans une liste**, **Un texte, des phrases, un ordre inverse**) se travaillent en binômes, avec passage du formateur groupe par groupe.
 
 ---
 
@@ -1204,8 +1171,6 @@ print(mon_tuple_mix)     # ('coucou', True, 45, [42, 2, 3])
 ```
 
 Le tuple garantit ses **références**, pas le contenu des objets muables qu'il héberge. Aller-retour en liste, modifier, reconvertir : c'est l'exercice 1 du chapitre.
-
-**Qui corrige :** binômes sur les deux premiers exercices, formateur au projecteur.
 
 ---
 
@@ -1358,7 +1323,7 @@ if any([phone.startswith("06"), phone.startswith("07"), phone.startswith("04")])
 
 <!-- _class: exercise -->
 
-## EXERCICE 1 — L'intrus (~3 min)
+## EXERCICE 10 — L'intrus (~3 min)
 
 ```python
 # A l'aide d'une boucle, parcourir la liste suivante à la recherche de l'intrus
@@ -1382,13 +1347,11 @@ for name in liste:
 
 `nadia` et `jack` ne sont jamais regardés : le `break` quitte la boucle. On pourrait ajouter un `else` aligné sur le `for` pour signaler qu'aucun intrus n'a été trouvé.
 
-**Qui corrige :** un volontaire au projecteur, puis les huit autres exercices du chapitre en binômes.
-
 ---
 
 <!-- _class: exercise -->
 
-## EXERCICE 7 — Tous les palindromes sont-ils là ? (~5 min)
+## EXERCICE 11 — Tous les palindromes sont-ils là ? (~5 min)
 
 ```python
 # A l'aide d'une compréhension de liste et de all() printer une fois True ou False si toutes les chaînes de caractères contenues dans la liste sont des palindromes.
@@ -1397,8 +1360,6 @@ palindromes = ["kayak", "coloc", "malayalam", "pop", "erre"]
 ```
 
 Un palindrome se lit de la même manière de gauche à droite que de droite à gauche. Huit exercices à ce chapitre : la somme sans `sum()`, le factoriel de 10, oui ou non, index et valeurs, compréhension avec `else`, aplatir et trier (facultatif).
-
-**Qui corrige :** formateur au projecteur sur celui-ci, binômes sur les autres.
 
 ---
 
@@ -1517,7 +1478,7 @@ print(dict(sorted_dict))
 
 <!-- _class: exercise -->
 
-## EXERCICE 3 — Somme des abonnés de tous les sites (~6 min)
+## EXERCICE 12 — Somme des abonnés de tous les sites (~6 min)
 
 ```python
 # Retourner la somme du nombre d'abonnés de tous les utilisateurs de tous les sites à l'aide d'une boucle
@@ -1540,8 +1501,6 @@ print("nombre total d'abonné de tous les utilisateurs:", total)
 ```
 
 Boucle externe sur les **sites**, boucle interne sur les **utilisateurs**, accumulateur initialisé **avant** les boucles.
-
-**Qui corrige :** formateur au projecteur ; les trois autres exercices du chapitre (**Ajouter un utilisateur**, **Supprimer une abonnée**, **Moyenne d'âge des utilisateurs**) se font en binômes, dans l'ordre — les deux premiers alimentent celui-ci.
 
 ---
 
@@ -1569,7 +1528,7 @@ Boucle externe sur les **sites**, boucle interne sur les **utilisateurs**, accum
 
 <!-- _class: exercise -->
 
-## EXERCICE 1 — Union, éléments communs, éléments distincts (~7 min)
+## EXERCICE 13 — Union, éléments communs, éléments distincts (~7 min)
 
 ```python
 # A l'aide d'une méthode de set
@@ -1583,8 +1542,6 @@ set_2 = {"python", 2.2, 'x', False, "test", 76, "la réponse D"}
 ```
 
 Une **méthode de set** par question, pas une boucle — et les trois résultats imprimés dans l'ordre des questions.
-
-**Qui corrige :** binômes (deux minutes), puis un binôme au projecteur, une question par personne ; la correction complète est projetée depuis le support.
 
 ---
 
@@ -1652,7 +1609,7 @@ Tous obligatoires, tous par défaut, ou un mélange des deux : trois formes, à
 
 <!-- _class: exercise -->
 
-## EXERCICE 1 — Une fonction racine carrée (~5 min)
+## EXERCICE 14 — Une fonction racine carrée (~5 min)
 
 ```python
 # Créer une fonction square_root prenant un nombre en paramètre, et retournant la racine carrée de ce nombre (vous pouvez utiliser le module math)
@@ -1674,8 +1631,6 @@ print(square_root(4))
 ```
 
 La fonction **retourne** une valeur, elle ne se contente pas de la printer ; le module est importé **avant** la définition.
-
-**Qui corrige :** formateur au projecteur, puis **Une fonction qui ne retourne rien** en direct — c'est la question du `None`.
 
 ---
 
@@ -1744,15 +1699,13 @@ Usages courants : des **wrappers**, des fonctions de **log**, des fonctions **u
 
 <!-- _class: exercise -->
 
-## EXERCICE 1 — Somme et affichage avec `*args` (~5 min)
+## EXERCICE 15 — Somme et affichage avec `*args` (~5 min)
 
 ```python
 # 1. Créez une fonction `addition` qui prend un nombre variable d'arguments et retourne leur somme. Testez la fonction.
 ```
 
 Trois exercices à ce chapitre : somme et affichage avec `*args`, informations et produit avec `**kwargs`, puis tout combiner.
-
-**Qui corrige :** binômes, puis un volontaire par exercice au projecteur.
 
 ---
 
@@ -1814,8 +1767,6 @@ def addition(a: Nombre, b: Nombre) -> Nombre:
 
 Un exemple par famille dans le chapitre — les annotations se lisent au-dessus du code qu'elles décrivent.
 
-**Qui corrige les ateliers :** vote à main levée sur « que garantit réellement `def add(a: int, b: int) -> int` ? », puis formateur.
-
 ---
 
 <!-- _class: lead -->
@@ -1873,8 +1824,6 @@ def diviser(a: int, b: int) -> float:
 La signature dit **qui** on appelle, elle ne dit pas **quand ça casse**. Une section `Raises:` dans la docstring le dit — et se lit par `help()`.
 
 Les quatre rubriques d'un fichier : **en-tête du module**, **docstring de chaque fonction publique**, **commentaires aux endroits non évidents** (le pourquoi), **annotations de type**. Et la règle qui les précède : on documente **après** que ça marche.
-
-**Qui corrige les ateliers :** binômes, lecture croisée des docstrings.
 
 ---
 
@@ -1939,14 +1888,12 @@ pip uninstall nom_du_module
 
 <!-- _class: exercise -->
 
-## EXERCICE 1 — Créer un module de calcul (~20 min)
+## EXERCICE 16 — Créer un module de calcul (~20 min)
 
 1. Créez un module `calcul.py` contenant des fonctions de base pour les opérations mathématiques : addition, soustraction, multiplication, et division. Utilisez des annotations de type et des docstrings pour chaque fonction.
 2. Créez un fichier `main.py` qui importe le module `calcul` et utilise ses fonctions. Assurez-vous d'utiliser des annotations de type pour les variables et les fonctions.
 
 Le chapitre 21 et le chapitre 22 se retrouvent ici : **annotations** et **docstrings** sont exigées. Et `main.py` doit être dans le **même répertoire**, sinon l'import ne trouve rien.
-
-**Qui corrige :** formateur au projecteur sur `calcul.py`, binômes sur `main.py` ; la correction complète est projetée depuis le support.
 
 ---
 
@@ -1998,7 +1945,7 @@ deactivate
 
 <!-- _class: exercise -->
 
-## EXERCICE 1 — Création et activation d'un environnement virtuel (~7 min)
+## EXERCICE 17 — Création et activation d'un environnement virtuel (~7 min)
 
 1. Ouvrez un terminal.
 2. Créez un environnement virtuel nommé `myenv` en utilisant Python 3.11.
@@ -2022,8 +1969,6 @@ py -3.11 -m venv myenv
 
 Le chemin affiché par la vérification doit se trouver **dans le dossier de l'environnement** ; précisez bien la **version** de Python à la création.
 
-**Qui corrige :** contrôle visuel en salle, terminal par terminal — le nom de l'environnement s'affiche dans le prompt.
-
 ---
 
 ## Le travail de fin de cours
@@ -2041,5 +1986,4 @@ Le chemin affiché par la vérification doit se trouver **dans le dossier de l'e
 
 - Ce qui reste à faire pour vous : le TP, et un projet à vous, du début à la fin.
 - Le cours suivant prend la suite : la programmation orientée objet.
-
 
