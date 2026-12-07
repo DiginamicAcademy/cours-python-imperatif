@@ -772,7 +772,20 @@ Entre accolades, on peut mettre une **expression**, pas seulement un nom.
 - **Les options de formatage** : largeurs, zéros de remplissage, codes de date.
 - **`%`** et **`+`** : à reconnaître, pas à adopter.
 
-![Résumé des codes de formatage d'un objet date w:500](assets/formatage_date.png)
+```python
+x, y = 2, 3
+
+# des + partout : convertir chaque nombre, surveiller chaque espace
+print("L'addition de " + str(x) + " et " + str(y) + " est égale à " + str(x + y))
+
+# format() : le gabarit reste lisible
+modele = "L'addition de {} et {} est égale à {}"
+print(modele.format(x, y, x + y))
+```
+
+![Codes de formatage d'un objet date w:240](assets/formatage_date.png)
+
+- Python 3.14 ajoute les **template strings** (`t"..."`), hors programme : trop récentes pour être partout installées.
 
 ---
 
@@ -841,20 +854,13 @@ print(f"Bonjour, je m'appelle {prenom.capitalize()}, "
 
 ## Une condition, c'est un arbre
 
-```
+```text
         age >= 18 ?
         ├── vrai ──► « majeur »
         └── faux ──► « mineur »
 ```
 
-- Une question posée une fois, **deux** branches, une seule exécutée.
-- L'arbre se lit de haut en bas : on ne descend que du côté où la réponse tombe.
-
----
-
-## L'arbre grandit par le bas
-
-```
+```text
         note >= 10 ?
         ├── vrai ──► « admis »
         └── faux ──► note >= 8 ?
@@ -862,8 +868,8 @@ print(f"Bonjour, je m'appelle {prenom.capitalize()}, "
                      └── faux ──► « refusé »
 ```
 
-- Une branche peut poser sa propre question : c'est `elif` dans le code.
-- Trois issues, trois chemins, jamais deux à la fois.
+- Une question posée une fois, **deux** branches, une seule exécutée.
+- Une branche peut poser sa propre question : c'est `elif` dans le code. L'arbre grandit par le bas.
 
 ---
 
@@ -884,6 +890,31 @@ else:
 ```
 
 Le deux-points final n'est pas décoratif.
+
+## `elif`, ou des `if` à la suite ?
+
+```python
+note = 8
+
+# elif : on s'arrête au premier vrai
+if note >= 10:
+    print("admis")
+elif note >= 8:
+    print("rattrapage")   # seule cette ligne sort
+```
+
+```python
+# des if indépendants : chacun pose sa question
+if note >= 8:
+    print("rattrapage")
+if note < 10:
+    print("pas admis")    # les deux sortent
+```
+
+- `elif` n'évalue la suite que si tout ce qui précède est faux.
+- Deux `if` séparés n'ont aucun lien entre eux : les deux peuvent s'exécuter.
+
+---
 
 ---
 
@@ -1063,7 +1094,7 @@ Un collègue écrit `notes.sort()` puis `print(sorted(notes))` et s'étonne du r
 ## Ajouter ou retirer
 
 ```python
-ma_liste = [1, 2, 3]
+ma_liste: list[int] = [1, 2, 3]   # list[type des éléments]
 
 ma_liste.append(4)
 print(ma_liste) #  [1, 2, 3, 4]
@@ -1394,7 +1425,7 @@ Un palindrome se lit de la même manière de gauche à droite que de droite à g
 ## Créer et lire
 
 ```python
-mon_dict = {
+mon_dict: dict[str, str] = {      # dict[type des clés, type des valeurs]
     "nom"   : "Bouchard",
     "prenom": "Gérard"
 }
@@ -1521,7 +1552,7 @@ Boucle externe sur les **sites**, boucle interne sur les **utilisateurs**, accum
 
 ```python
 # Les tuples s'initialisent comme des listes mais en utilisant les parenthèses (optionnelles mais fortement conseillées pour la lisibilité)
-mon_tuple = (1, 2, 3)
+mon_tuple: tuple[int, int, int] = (1, 2, 3)   # tuple[type, type, type]
 mon_tuple_mix = ("coucou", True, 45, [1, 2, 3])
 ```
 
@@ -1561,6 +1592,7 @@ Le tuple garantit ses **références**, pas le contenu des objets muables qu'il 
 ## Deux propriétés, et les opérations entre ensembles
 
 - Définition : `{1, 2, "coucou", "pomme"}` ; `set()` pour un set **vide**.
+- On le type `set[str]` : `tags: set[str] = {"a", "b"}`.
 - **Valeurs identiques interdites** — et pas d'index.
 - Un set ne peut contenir que des éléments **hachables** : pas de liste à l'intérieur.
 
