@@ -2,19 +2,13 @@
 
 # 14 - Les listes
 
-> Une variable ne peut ranger qu'une valeur. Dès qu'un programme doit tenir une
-> commande, une liste de notes ou un panier, il lui faut un contenant : la liste.
-> Vous en avez déjà écrit sans le savoir — `"coucou".split()` en produit une. Ici,
-> on apprend à la remplir, la vider, la découper, sans se faire surprendre par
-> les index.
-
-**Durée :** ≈ 45 min (lecture ≈ 15 min + atelier 27 min + réflexion) · **Prérequis :** [Les objets muables et immuables](13-les-objets-muables-et-immuables.md), [Les méthodes de chaînes de caractères](08-les-methodes-de-chaines-de-caracteres.md)
-
-> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
-
----
-
 ## Objectifs
+
+Une variable ne peut ranger qu'une valeur. Dès qu'un programme doit tenir une
+commande, une liste de notes ou un panier, il lui faut un contenant : la liste.
+Vous en avez déjà écrit sans le savoir — `"coucou".split()` en produit une. Ici,
+on apprend à la remplir, la vider, la découper, sans se faire surprendre par
+les index.
 
 À l'issue de ce chapitre, vous serez capable de :
 
@@ -22,6 +16,8 @@
 - **Ajouter** et **retirer** des éléments avec `append()`, `extend()`, `insert()`, `remove()`, `pop()`.
 - **Découper** une liste avec une slice, bornes omises et pas compris.
 - **Exploiter** une liste avec `len()`, `index()`, `count()`, `sort()`, `filter()` et une `range`.
+
+> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ---
 
@@ -399,72 +395,6 @@ Quatre méthodes du chapitre travaillent ici :
 - Une slice est `début inclus, fin exclue` ; les bornes peuvent être omises, négatives, et un troisième index donne le pas (`[::-1]` retourne).
 - `sort()` trie sur place et retourne `None` ; `sorted()` retourne une nouvelle liste.
 - `range()` et les slices partagent la même convention de borne exclue, et `range()` s'affiche avec `list()`.
-
----
-
-## 🧠 Vérifiez vos acquis
-
-*Formatif, jamais noté. Répondez sans relire le chapitre. Les réponses se déplient juste après le séparateur : ce qui compte est de repérer où vous vacillez, pas de faire 5 sur 5.*
-
-**1.** Que renvoie `ma_liste[1:3]` sur la liste `[10, 20, 30, 40, 50]` ?
-
-- A. `[10, 20, 30]`, les index 1 à 3 étant pris des deux côtés inclusivement
-- B. `[20, 30]`, la borne de début étant incluse et celle de fin exclue
-- C. `[30, 40]`, les index étant décalés d'une case après le premier élément
-- D. `[20, 30, 40]`, Python incluant toujours un élément de marge au-delà de la borne
-
-**2.** Quelle différence entre `append([5, 6])` et `extend([5, 6])` sur une liste de trois éléments ?
-
-- A. Aucune, les deux ajoutent deux éléments et la liste passe à cinq
-- B. `append` ajoute une sous-liste (la liste passe à quatre éléments), `extend` ajoute 5 puis 6 (cinq éléments)
-- C. `append` fonctionne en fin de liste, `extend` uniquement en début de liste
-- D. `append` refuse les listes en argument et lève une erreur, `extend` les accepte
-
-**3.** Après `notes = [3, 1, 2]` puis `notes = notes.sort()`, que vaut `notes` ?
-
-- A. `[1, 2, 3]`, la liste étant triée puis réaffectée
-- B. `[3, 1, 2]`, la méthode n'ayant aucun effet sur une liste de nombres
-- C. `None`, car `sort()` trie sur place et ne retourne rien
-- D. Une erreur, le tri d'une liste ne pouvant pas être réaffecté à la même variable
-
-**4.** Pourquoi écrire `li.insert(len(li) // 2, 100)` plutôt que `li.insert(len(li) / 2, 100)` ?
-
-- A. Parce que `//` renvoie un entier, seule valeur qu'un index accepte
-- B. Parce que `/` est plus lent que `//` sur un grand nombre d'éléments
-- C. Parce que `//` arrondit systématiquement au-dessus, ce qui convient mieux
-- D. Parce que `/` ne fonctionne pas sur le résultat de la fonction `len()`
-
-**5.** *Question ouverte (2-3 lignes).* À partir de `notes = [12, 8, 15, 6, 20]`, écrivez une ligne qui retourne les notes supérieures ou égales à 10 sous forme de liste, puis expliquez pourquoi `list()` est nécessaire.
-
----
-
-<details>
-<summary>Vérifier ses réponses</summary>
-
-### Réponses
-
-**1. B.** `[20, 30]`.
-**Pourquoi :** index 1 → 20, index 2 → 30, index 3 exclu. La même règle s'applique aux chaînes et à `range()` : c'est la convention de découpe de Python, pas une exception de ce type.
-
-**2. B.** C'est la question la plus fréquente sur ces deux méthodes.
-**Pourquoi :** `extend()` itère sur l'argument et ajoute chaque élément un par un ; `append()` traite l'argument comme **un seul objet**. Une sous-liste dans une liste est licite (`liste_mix` en donnait un exemple), donc rien n'erre — la liste est simplement différente de ce qu'on voulait.
-
-**3. C.** `sort()` retourne `None`.
-**Pourquoi :** elle trie la liste en place, puis ne rend rien. L'affectation écrase donc la liste triée par la valeur `None`. Écrire `notes.sort()` seul, ou `notes = sorted(notes)` si l'on veut vraiment une affectation.
-
-**4. A.** Un index doit être un entier.
-**Pourquoi :** `/` produit toujours un `float` en Python 3 — `4.0` ici — et `insert()` refuse. `//` est la division entière du chapitre des opérateurs. Et non, `//` n'arrondit pas au-dessus : il tronque vers le bas.
-
-**5.** Attendu :
-
-```python
-print(list(filter(lambda x: x >= 10, notes)))
-```
-
-`filter()` ne retourne pas une liste mais un **objet `filter`**, un itérable paresseux : tant qu'on ne le parcourt pas, il n'a rien produit. `list()` le parcourt et materialise le résultat, seul moyen de l'afficher correctement ou de lui demander sa longueur.
-**Pourquoi :** c'est le comportement annoncé dans le chapitre — « retourne un objet filter, doit être reconverti en liste ». Sans `list()`, l'affichage montre un objet `filter` sans rapport avec les notes.
-
-</details>
 
 ---
 

@@ -2,17 +2,11 @@
 
 # 07 - Intéragir avec l'utilisateur
 
-> Jusqu'ici vos programmes ne savaient que réciter. Avec `input()`, ils posent une
-> question. Et avec cette question arrive le premier piège du parcours : tout ce
-> que tape l'utilisateur est du texte.
-
-**Durée :** ≈ 10 min (lecture ≈ 5 min + atelier ≈ 5 min) · **Prérequis :** [Les constructeurs de types](06-les-constructeurs-de-types.md)
-
-> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
-
----
-
 ## Objectifs
+
+Jusqu'ici vos programmes ne savaient que réciter. Avec `input()`, ils posent une
+question. Et avec cette question arrive le premier piège du parcours : tout ce
+que tape l'utilisateur est du texte.
 
 À l'issue de ce chapitre, vous serez capable de :
 
@@ -20,6 +14,8 @@
 - **Afficher** une invite explicite avant la saisie.
 - **Convertir** une saisie vers le type réellement nécessaire.
 - **Expliquer** pourquoi une saisie numérique doit être convertie avant calcul.
+
+> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ---
 
@@ -145,66 +141,6 @@ Pour s'en convaincre, remplacez un instant `print(int(nombre) + 3.14)` par
 - La forme courante est emboîtée : `int(input("... : "))`.
 - Sans conversion, une saisie non numérique fait échouer le programme : c'est le
   comportement attendu à ce stade, et le chapitre 11 permettra de s'en prémunir.
-
----
-
-## 🧠 Vérifiez vos acquis
-
-*Formatif, jamais noté. Répondez sans relire le chapitre. Les réponses se déplient juste après le séparateur : ce qui compte est de repérer où vous vacillez, pas de faire 5 sur 5.*
-
-**1.** L'utilisateur tape `7` puis Entrée. Que contient la variable ayant reçu `input()` ?
-
-- A. L'entier 7, l'interpréteur devinant la nature de ce qui a été tapé
-- B. La chaîne `"7"`, car `input()` retourne toujours du texte
-- C. Le caractère 7, puisque le terminal ne transmet qu'un seul symbole
-- D. Une valeur indéterminée, tant que le programme n'a pas affiché la variable
-
-**2.** À quoi sert la chaîne passée en argument de `input("Votre âge : ")` ?
-
-- A. À servir d'invite affichée sur la ligne où l'utilisateur tape sa réponse
-- B. À définir la valeur par défaut utilisée si l'utilisateur ne tape rien
-- C. À contrôler que la saisie commence bien par ce texte
-- D. À nommer la variable dans laquelle la réponse sera rangée
-
-**3.** Que faut-il écrire pour obtenir un entier utilisable dans un calcul ?
-
-- A. `age = input("Âge : ")`, l'interpréteur convertissant la saisie numérique
-- B. `age = int(input("Âge : "))`, la conversion étant explicite après la lecture
-- C. `age = number(input("Âge : "))`, la fonction dédiée aux nombres faisant le travail
-- D. `age = input(int, "Âge : ")`, le type étant passé comme premier argument
-
-**4.** Que se passerait-il avec `"25" + 3.14` ?
-
-- A. Le texte serait converti automatiquement et le résultat s'afficherait normalement
-- B. Une erreur de types serait levée, chaîne et flottant n'étant pas additionnables
-- C. Le texte serait collé au nombre, donnant la chaîne de caractères attendue
-- D. La valeur 3.14 serait perdue, seul le texte étant conservé par l'opération
-
-**5.** *Question ouverte (2-3 lignes).* Écrivez, sans l'exécuter, la ligne qui demande le prix d'un article et range un **flottant** dans la variable `prix`. Quelle saisie ferait échouer cette ligne ?
-
----
-
-<details>
-<summary>Vérifier ses réponses</summary>
-
-### Réponses
-
-**1. B.** `input()` retourne toujours une chaîne : la variable contient `"7"`, pas `7`.
-**Pourquoi :** c'est l'avertissement central du chapitre, et la source de la plupart des erreurs de débutants sur les saisies numériques.
-
-**2. A.** L'argument s'affiche comme invite, sur la ligne même de saisie ; il ne fournit aucune valeur par défaut et ne vérifie rien.
-**Pourquoi :** le chapitre note qu'une saisie sans invite laisse l'utilisateur sans repère, d'où la règle « écrivez toujours une invite ».
-
-**3. B.** On lit avec `input()`, puis on convertit avec `int()` — les deux emboîtés en une ligne.
-**Pourquoi :** le chapitre présente exactement cette forme comme la forme courante ; aucune fonction `number()` n'existe, et `input()` ne prend pas de type en argument.
-
-**4. B.** L'addition d'une chaîne et d'un flottant lève une erreur : Python ne convertit pas ces deux types entre eux automatiquement.
-**Pourquoi :** c'est le correctif même de l'exercice 2 — sans le `int(...)`, l'interpréuteur tente `"25" + 3.14` et refuse.
-
-**5.** Attendu : `prix = float(input("Prix de l'article : "))` ; la ligne échoue si l'utilisateur tape autre chose qu'un nombre au format reconnu par `float()` — par exemple du texte, une virgule à la place du point, ou rien du tout.
-**Pourquoi :** le type voulu décide de la fonction de conversion, et tant que les conditions ne sont pas en place, une saisie invalide interrompt le programme au lieu d'être rattrapée.
-
-</details>
 
 ---
 

@@ -2,19 +2,13 @@
 
 # 21 - Les annotations de type
 
-> Python ne demande jamais « quel type est cette variable ? » avant de l'exécuter.
-> Les annotations de type consistent à le lui dire quand même, pour que l'éditeur
-> et vos collègues le sachent avant le premier appel. Ce chapitre n'ajoute aucune
-> notion nouvelle à manipuler : seulement une manière d'écrire ce que l'on sait
-> déjà.
-
-**Durée :** ≈ 20 min (lecture ≈ 15 min + réflexion) · **Prérequis :** [Les fonctions](19-les-fonctions.md) et [Les variables](01-les-variables.md)
-
-> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
-
----
-
 ## Objectifs
+
+Python ne demande jamais « quel type est cette variable ? » avant de l'exécuter.
+Les annotations de type consistent à le lui dire quand même, pour que l'éditeur
+et vos collègues le sachent avant le premier appel. Ce chapitre n'ajoute aucune
+notion nouvelle à manipuler : seulement une manière d'écrire ce que l'on sait
+déjà.
 
 À l'issue de ce chapitre, vous serez capable de :
 
@@ -22,6 +16,8 @@
 - **Annoter** une variable, un paramètre et une valeur de retour.
 - **Annoncer** plusieurs types possibles pour une même valeur.
 - **Annoter** des collections et des objets de classe.
+
+> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ---
 
@@ -167,66 +163,6 @@ La classe n'est pas encore étudiée dans ce cours : l'exemple sert seulement �
 - Depuis Python 3.10, `int | str` annonce « l'un ou l'autre », sans passer par `Union` ; on peut donner un nom à ce couple (`Nombre = int | float`).
 - Une collection annotée indique aussi son contenu : `List[int]`, `Tuple[float, float]`, `Dict[str, str]` — ou leurs équivalents en minuscules `list[int]`, `tuple[...]`, `dict[...]`.
 - `Optional[str]` annonce « une chaîne, ou `None` » ; `-> None` annonce une fonction qui ne retourne rien d'exploitable.
-
----
-
-## 🧠 Vérifiez vos acquis
-
-*Formatif, jamais noté. Répondez sans relire le chapitre. Les réponses se déplient juste après le séparateur : ce qui compte est de repérer où vous vacillez, pas de faire 5 sur 5.*
-
-**1.** Qu'est-ce qu'une annotation de type apporte à un programme Python ?
-
-- A. Une vérification systématique des types à chaque exécution, qui remplace les tests unitaires
-- B. Une forme de typage statique facultatif, lisible par les outils et les IDE, sans effet sur l'exécution
-- C. Une accélération de l'exécution, l'interpréteur n'ayant plus besoin de deviner les types
-- D. Une obligation syntaxique, toute variable devant désormais déclarer son type
-
-**2.** Comment annoncer, depuis Python 3.10, qu'une variable peut contenir un entier ou une chaîne ?
-
-- A. `ma_liste: int or str`
-- B. `ma_liste: [int, str]`
-- C. `ma_liste: int | str`
-- D. `ma_liste: Optional[int, str]`
-
-**3.** Que signifie `-> None` dans la signature `def afficher_message(age: int, nom: Optional[str] = None) -> None:` ?
-
-- A. Que la fonction ne retourne aucune valeur exploitable, `None` étant la valeur du rien
-- B. Que la fonction peut lever une erreur, qu'il faudra intercepter
-- C. Que le paramètre `nom` est obligatoire et ne peut pas valoir `None`
-- D. Que la fonction retourne une chaîne vide quand aucun nom n'est passé
-
-**4.** Quelle annotation annonce un dictionnaire dont les clés et les valeurs sont des chaînes de caractères ?
-
-- A. `informations: Dict = str`
-- B. `informations: Dict[str, str]`
-- C. `informations: Dict[str] -> str`
-- D. `informations: str | str`
-
-**5.** *Question ouverte (2-3 lignes).* Le chapitre affirme à la fois que l'annotation « n'affecte pas l'exécution » et qu'elle « empêche un bon nombre de bugs ». Comment ces deux phrases sont-elles conciliables ?
-
----
-
-<details>
-<summary>Vérifier ses réponses</summary>
-
-### Réponses
-
-**1. B.** L'annotation introduit un typage statique facultatif : elle sert aux outils et aux lectureurs du code, pas à l'interpréteur.
-**Pourquoi :** le chapitre est explicite, « elle n'affecte pas l'exécution du code » ; c'est justement ce qui la distingue d'un typage imposé.
-
-**2. C.** Depuis la 3.10, l'opérateur `|` (pipe) annonce plusieurs types possibles : `list[int | str]`.
-**Pourquoi :** c'est la version moderne de `list[Union[int, str]]`, qui était l'écriture précédente ; on peut en plus lui donner un nom avec un alias de type.
-
-**3. A.** `-> None` annonce que la fonction ne retourne rien d'exploitable ; `Optional[str]` dit de son côté que `nom` peut être une chaîne ou `None`.
-**Pourquoi :** le chapitre a vu qu'une fonction sans `return` retourne `None`, la valeur du rien — l'annotation ne fait que l'écrire noir sur blanc.
-
-**4. B.** `Dict[str, str]` précise le type des clés puis celui des valeurs, comme `List[int]` précise le type des éléments d'une liste.
-**Pourquoi :** une collection annotée indique son contenu entre crochets ; `Dict` seul n'annonce rien de ce que le dictionnaire transporte.
-
-**5.** Attendu : l'annotation n'est pas vérifiée à l'exécution, mais elle est lue par les outils et l'éditeur, qui signalent l'incohérence **avant** l'exécution.
-**Pourquoi :** le chapitre cite SonarLint et les IDE, capables de détecter les erreurs potentielles et de proposer l'auto-complétion ; le bug est donc repéré pendant l'écriture, pas par le programme lui-même.
-
-</details>
 
 ---
 

@@ -2,18 +2,12 @@
 
 # 20 - Les arguments flexibles
 
-> Vous savez écrire `add(2, 3)`. Mais que fait-on quand on ne sait pas combien
-> de valeurs l'appelant va transmettre, ou quand on veut accepter des options
-> nommées sans multiplier les paramètres ? Deux écritures règlent ça, et vous les
-> croiserez dans presque toute la documentation de Python.
-
-**Durée :** ≈ 25 min (lecture ≈ 10 min + atelier 15 min) · **Prérequis :** [Les fonctions](19-les-fonctions.md) et [Les dictionnaires](17-les-dictionnaires.md)
-
-> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
-
----
-
 ## Objectifs
+
+Vous savez écrire `add(2, 3)`. Mais que fait-on quand on ne sait pas combien
+de valeurs l'appelant va transmettre, ou quand on veut accepter des options
+nommées sans multiplier les paramètres ? Deux écritures règlent ça, et vous les
+croiserez dans presque toute la documentation de Python.
 
 À l'issue de ce chapitre, vous serez capable de :
 
@@ -21,6 +15,8 @@
 - **Collecter** un nombre variable d'arguments par mot-clé avec `**kwargs`.
 - **Combiner** les deux dans une même signature, dans le bon ordre.
 - **Reconnaître** les situations où cette souplesse est utile.
+
+> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ---
 
@@ -259,66 +255,6 @@ Le second appel, `affiche_details("Test", a=10, b=20)`, montre que `*args` peut 
 - Les deux peuvent rester vides : rien n'oblige l'appelant à fournir quelque chose.
 - `**kwargs` se parcourt avec `.items()`, comme n'importe quel dictionnaire.
 - Cette souplesse sert aux wrappers, aux fonctions de log et aux fonctions utilitaires — pas à masquer une signature mal pensée.
-
----
-
-## 🧠 Vérifiez vos acquis
-
-*Formatif, jamais noté. Répondez sans relire le chapitre. Les réponses se déplient juste après le séparateur : ce qui compte est de repérer où vous vacillez, pas de faire 5 sur 5.*
-
-**1.** Dans `def ma_fonction(*args):`, que devient `args` à l'intérieur de la fonction ?
-
-- A. Un dictionnaire dont les clés sont les positions occupées par chaque argument reçu
-- B. Un tuple regroupant les arguments positionnels reçus, éventuellement vide
-- C. Une liste muable dans laquelle la fonction peut ajouter de nouveaux arguments
-- D. Une chaîne de caractères contenant tous les arguments séparés par des espaces
-
-**2.** `ma_fonction(nom="Alice", age=30)` est appelée avec `def ma_fonction(**kwargs):`. Comment lire le nom et la valeur de chaque argument reçu ?
-
-- A. En parcourant `kwargs` avec `.items()`, comme n'importe quel dictionnaire
-- B. En parcourant `kwargs` en indexant par position, comme une liste
-- C. En appelant `args`, qui récupère de toute façon les arguments nommés
-- D. En convertissant `kwargs` en tuple, puis en prenant les éléments deux par deux
-
-**3.** Quelle signature est correcte pour accepter un argument obligatoire, puis le reste des arguments positionnels, puis des options nommées ?
-
-- A. `def f(**kwargs, *args, arg1):`
-- B. `def f(*args, arg1, **kwargs):`
-- C. `def f(arg1, *args, **kwargs):`
-- D. `def f(*args, **kwargs, arg1):`
-
-**4.** D'après le chapitre, dans quel cas cette souplesse est-elle réellement utile ?
-
-- A. Partout, une signature à deux paramètres devant être évitée par principe
-- B. Dans un wrapper, qui ajoute des fonctionnalités sans connaître à l'avance les arguments de la fonction d'origine
-- C. Uniquement dans les fonctions du module `math` de la bibliothèque standard
-- D. Pour remplacer les paramètres par défaut, devenus inutiles dès lors que `**kwargs` existe
-
-**5.** *Question ouverte (2-3 lignes).* Une fonction `multiplication_kwargs(**kwargs)` doit ignorer les valeurs qui ne sont pas des nombres. Quel mécanisme permet ce tri, et pourquoi le total partiel démarre-t-il à 1 ?
-
----
-
-<details>
-<summary>Vérifier ses réponses</summary>
-
-### Réponses
-
-**1. B.** `*args` rassemble les arguments positionnels dans un tuple, qui peut être vide si l'appelant n'en passe pas.
-**Pourquoi :** le chapitre écrit « rassemblés dans un tuple », et la boucle `for argument in args:` de l'exemple ne fait que parcourir ce tuple.
-
-**2. A.** `**kwargs` est un dictionnaire, il se parcourt donc avec `.items()`.
-**Pourquoi :** c'est exactement l'écriture de l'exemple `ma_fonction(nom="Alice", age=30, ville="Paris")`, qui affiche chaque nom avec sa valeur.
-
-**3. C.** L'ordre est arguments normaux, puis `*args`, puis `**kwargs` — c'est la signature donnée en exemple dans le chapitre.
-**Pourquoi :** les trois autres placeraient un paramètre obligatoire après un ramasse-tout, ce qui rendrait l'appel indécodable.
-
-**4. B.** Le chapitre cite d'abord les wrappers : ajouter des fonctionnalités sans connaître à l'avance le nombre d'arguments de la fonction d'origine.
-**Pourquoi :** les deux autres usages cités sont les fonctions de log et les fonctions utilitaires ; il ne s'agit pas d'une règle générale appliquée à toute fonction.
-
-**5.** Attendu : on teste le type de chaque valeur avec `isinstance(valeur, (int, float))` avant de la multiplier ; l'accumulateur démarre à 1 parce que 1 est l'élément neutre de la multiplication.
-**Pourquoi :** partir de 0 donnerait 0 quel que soit le produit ; la correction de l'exercice 2 commence donc à 1, et le test de type écarte `"toto"` sans lever d'erreur.
-
-</details>
 
 ---
 

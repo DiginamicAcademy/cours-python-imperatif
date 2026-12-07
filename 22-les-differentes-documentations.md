@@ -2,18 +2,12 @@
 
 # 22 - Les différentes documentations
 
-> Un code qui marche ne suffit pas : il faut qu'il se lise, par votre futur vous
-> comme par le collègue qui le reprendra. Il existe plusieurs niveaux de
-> documentation en Python, du commentaire posé sur une ligne jusqu'au document
-> généré tout seul à partir du fichier source. Ce chapitre les range.
-
-**Durée :** ≈ 20 min (lecture ≈ 15 min + réflexion) · **Prérequis :** [Les fonctions](19-les-fonctions.md) et [Les annotations de type](21-les-annotations-de-type.md)
-
-> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
-
----
-
 ## Objectifs
+
+Un code qui marche ne suffit pas : il faut qu'il se lise, par votre futur vous
+comme par le collègue qui le reprendra. Il existe plusieurs niveaux de
+documentation en Python, du commentaire posé sur une ligne jusqu'au document
+généré tout seul à partir du fichier source. Ce chapitre les range.
 
 À l'issue de ce chapitre, vous serez capable de :
 
@@ -21,6 +15,8 @@
 - **Écrire** une docstring de fonction exploitable par une génération automatique de documentation.
 - **Placer** la documentation d'un module, d'une classe et d'une variable au bon endroit.
 - **Reconnaître** une structure de fichier documentée dans un projet professionnel.
+
+> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ---
 
@@ -240,66 +236,6 @@ Ce gabarit est un modèle de début de fichier, pas un programme : la ligne `de
 - Une variable peu évidente se documente d'un commentaire en fin de ligne, à côté de son annotation de type.
 - Les annotations de type documentent sans être de la documentation explicite : elles indiquent le type attendu, pas l'intention.
 - Un gabarit de fichier (nom du projet, auteur, date, zones d'imports et de variables) se remplit à la création du fichier.
-
----
-
-## 🧠 Vérifiez vos acquis
-
-*Formatif, jamais noté. Répondez sans relire le chapitre. Les réponses se déplient juste après le séparateur : ce qui compte est de repérer où vous vacillez, pas de faire 5 sur 5.*
-
-**1.** Quelle est la différence entre un commentaire et une docstring ?
-
-- A. Le commentaire s'adresse aux développeurs qui lisent le source et n'est pas repris par la génération automatique, la docstring si
-- B. La docstring est exécutée par l'interpréteur, le commentaire est ignoré par lui
-- C. Le commentaire documente une variable, la docstring documente uniquement les classes
-- D. La docstring remplace le nom de la fonction, le commentaire remplace le nom du module
-
-**2.** Où se place la documentation d'un module ?
-
-- A. Dans un fichier `README` déposé à côté du code, et nulle part dans le fichier source
-- B. Au début du fichier de code, sous forme de chaîne de caractères
-- C. Sous la signature de chacune des fonctions du module
-- D. À la fin du fichier, pour ne pas gêner la lecture des instructions
-
-**3.** Que trouve-t-on typiquement dans la docstring de `division()` donnée en exemple ?
-
-- A. Le type des variables globales employées par le module entier
-- B. Uniquement la description en une phrase, sans détail sur les paramètres
-- C. Les `Args`, le `Returns` et les `Raises` de la fonction
-- D. La liste des fichiers du projet et le nom de son auteur
-
-**4.** Dans `def calcul...` du gabarit de fichier, que désignent les trois points ?
-
-- A. Une instruction Python qui ne retourne rien, comme `pass`
-- B. Une fonction que le module `pandas` importe automatiquement
-- C. Un champ à compléter par l'auteur, la ligne n'étant pas du code exécutable
-- D. Une erreur de syntaxe que l'éditeur corrige à l'enregistrement
-
-**5.** *Question ouverte (2-3 lignes).* Vous reprenez le fichier d'un collègue : une fonction de trente lignes est suivie d'un commentaire `# vérifie les âges`, et une variable `n = 0` apparaît sans explication. Quels niveaux de documentation du chapitre font défaut, et lequel vous aurait renseigné le premier ?
-
----
-
-<details>
-<summary>Vérifier ses réponses</summary>
-
-### Réponses
-
-**1. A.** Le commentaire est destiné aux lecteurs du code source et reste hors de la documentation générée ; la docstring, chaîne incluse dans le code source, sert à la générer.
-**Pourquoi :** c'est la distinction posée par le chapitre, et c'est ce qui rend les docstrings réutilisables par les outils de documentation conviviales destinées aux utilisateurs d'une bibliothèque.
-
-**2. B.** La documentation de module se place au début du fichier de code.
-**Pourquoi :** elle décrit alors le contenu, le but et l'utilisation du module, comme l'illustre l'exemple « Ce module contient des fonctions pour effectuer des opérations mathématiques de base ».
-
-**3. C.** La docstring de `division()` détaille les paramètres (`Args`), la valeur renvoyée (`Returns`) et l'erreur levée (`Raises`).
-**Pourquoi :** `Raises: ZeroDivisionError` est précisément ce qui manque à une docstring qui ne ferait que décrire la fonction en une phrase.
-
-**4. C.** Le gabarit de fichier est un modèle, pas un programme : `def calcul...` marque l'emplacement réservé à la déclaration des fonctions.
-**Pourquoi :** le chapitre introduit ce bloc comme un « exemple de fichier », avec des `${variable}` à changer ; rien dans ce bloc n'est censé s'exécuter tel quel.
-
-**5.** Attendu : la docstring de fonction (qui eût décrit le rôle, les paramètres et les cas refusés) et, pour la variable, un commentaire de fin de ligne expliquant son but ; le premier renseigné est la docstring, lue par les outils et affichée par l'éditeur.
-**Pourquoi :** le chapitre réserve les commentaires aux détails de lecture du source et les docstrings à la description du but et de l'utilisation — donc à ce que l'on consulte en premier quand on appelle une fonction sans ouvrir son code.
-
-</details>
 
 ---
 

@@ -2,19 +2,13 @@
 
 # 16 - Les boucles
 
-> « Printer chaque élément d'une liste » ne s'écrit pas en huit `print()`. Une
-> boucle, c'est un ordre qu'on donne une fois et que Python répète — et tout
-> l'enjeu est de savoir **quand il s'arrête**. Vous verrez ici les deux formes de
-> boucles, les deux mots-clés qui les commandent, et une écriture compacte qu'il
-> faut savoir lire plus que produire.
-
-**Durée :** ≈ 55 min (lecture ≈ 18 min + atelier 29 min + réflexion 8 min) · + 8 min facultatif · **Prérequis :** [Les listes](14-les-listes.md), [Les structures conditionnelles](11-les-structures-conditionnelles.md)
-
-> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
-
----
-
 ## Objectifs
+
+« Printer chaque élément d'une liste » ne s'écrit pas en huit `print()`. Une
+boucle, c'est un ordre qu'on donne une fois et que Python répète — et tout
+l'enjeu est de savoir **quand il s'arrête**. Vous verrez ici les deux formes de
+boucles, les deux mots-clés qui les commandent, et une écriture compacte qu'il
+faut savoir lire plus que produire.
 
 À l'issue de ce chapitre, vous serez capable de :
 
@@ -22,6 +16,8 @@
 - **Répéter** une action avec `while` et **garantir** la condition de sortie.
 - **Interrompre** une itération avec `continue` ou une boucle avec `break`, et comprendre le `else` d'une boucle.
 - **Reconnaître** une compréhension de liste et utiliser `any()` / `all()` dans une condition.
+
+> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ---
 
@@ -571,66 +567,6 @@ Le reste est du déjà-vu : deux boucles **imbriquées** (une par niveau de pro
 - `continue` saute la fin du tour en cours, `break` quitte la boucle ; le `else` d'une boucle s'exécute si aucun `break` n'a eu lieu.
 - Une compréhension de liste fabrique une **nouvelle** liste ; compacte n'est pas synonyme de lisible.
 - `any()` = au moins un vrai, `all()` = tous vrais ; les deux se marient très bien aux compréhensions.
-
----
-
-## 🧠 Vérifiez vos acquis
-
-*Formatif, jamais noté. Répondez sans relire le chapitre. Les réponses se déplient juste après le séparateur : ce qui compte est de repérer où vous vacillez, pas de faire 5 sur 5.*
-
-**1.** Combien de fois le bloc de `for x in range(3): print(x)` s'exécute-t-il ?
-
-- A. Deux fois, la borne de fin étant exclue
-- B. Trois fois, avec `x` valant 0, puis 1, puis 2
-- C. Quatre fois, Python exécutant aussi un tour avec `x` égal à 3
-- D. Trois fois, avec `x` valant 1, puis 2, puis 3
-
-**2.** Un `while` dont on oublie d'incrémenter la variable de contrôle :
-
-- A. S'arrête au premier tour, la condition devenant fausse
-- B. Lève une erreur dès la deuxième itération
-- C. Tourne sans fin, la condition restant vraie
-- D. Est refusé par Python à l'exécution, qui exige un incrément
-
-**3.** Quelle est la différence entre `continue` et `break` ?
-
-- A. `continue` passe au tour suivant, `break` quitte définitivement la boucle
-- B. `continue` sort de la boucle, `break` revient au début de la boucle
-- C. Les deux se recouvrent, `break` étant seulement plus explicite
-- D. `continue` fonctionne dans un `while`, `break` seulement dans un `for`
-
-**4.** Dans une boucle `for… else`, quand le `else` s'exécute-t-il ?
-
-- A. À chaque tour où la condition interne du `if` est fausse
-- B. Seulement si la boucle s'est terminée sans rencontrer de `break`
-- C. Toujours, une fois la dernière itération passée, `break` ou pas
-- D. Jamais, le `else` d'une boucle n'est que de la syntaxe tolérée
-
-**5.** *Question ouverte (2-3 lignes).* Vous devez afficher chaque mot d'une liste en indiquant sa position, et vous voulez repérer après la boucle si aucun mot ne commençait par « A ». Quelles structures utilisez-vous, et pourquoi pas un simple compteur ?
-
----
-
-<details>
-<summary>Vérifier ses réponses</summary>
-
-### Réponses
-
-**1. B.** Trois tours : 0, 1, 2.
-**Pourquoi :** `range(3)` commence à 0 et s'arrête avant 3 — même convention que les slices. C'est la réponse A qui piège : « borne exclue » ne veut pas dire « un tour de moins que la valeur », cela veut dire que la valeur n'est pas atteinte.
-
-**2. C.** Condition toujours vraie, boucle infinie.
-**Pourquoi :** rien ne vient changer l'état testé. Le programme ne plante pas, il s'accroche : c'est pourquoi on garantit toujours une sortie — et pourquoi `for` est préférable quand on peut l'utiliser.
-
-**3. A.** C'est la définition des deux mots-clés.
-**Pourquoi :** `continue` laisse la boucle vivre (le bloc après lui est sauté pour ce tour), `break` la tue. Les deux s'utilisent dans `for` comme dans `while`.
-
-**4. B.** Le `else` d'une boucle répond « je suis allé au bout ».
-**Pourquoi :** un `break` est un chemin de sortie particulier, et le `else` signale justement qu'il n'a pas été pris. C'est le mode naturel d'une recherche : trouvé → `break` et pas de `else` ; pas trouvé → le `else` s'affiche.
-
-**5.** Attendu : une boucle `for index, mot in enumerate(mots)` avec une f-string pour l'affichage ; pour le repérage, un `any([mot.startswith("A") for mot in mots])` — ou une variable booléenne passée à `True` dans la boucle, avec un `else` aligné sur le `for` si l'on veut un message « aucun ».
-**Pourquoi :** `enumerate()` évite d'écrire à la main un compteur qu'il fournit déjà (et qu'on oublie parfois d'incrémenter) ; `any()` répond en une ligne à une question d'existence, sans accumuler de `or`. Le compteur manuel n'apporte ici qu'une occasion d'erreur de plus.
-
-</details>
 
 ---
 

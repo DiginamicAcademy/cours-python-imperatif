@@ -2,16 +2,10 @@
 
 # 01 - Les variables
 
-> Une variable, c'est une étiquette collée sur une valeur. Toute la programmation
-> tient presque dans cette image : on range, on retrouve, on remplace.
-
-**Durée :** ≈ 20 min (lecture ≈ 10 min + atelier ≈ 10 min) · **Prérequis :** Python installé et un premier script exécuté ([chapitre 00.3](00-03-installation-du-poste-de-travail.md))
-
-> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
-
----
-
 ## Objectifs
+
+Une variable, c'est une étiquette collée sur une valeur. Toute la programmation
+tient presque dans cette image : on range, on retrouve, on remplace.
 
 À l'issue de ce chapitre, vous serez capable de :
 
@@ -20,6 +14,8 @@
 - **Appliquer** les règles de nommage imposées par le langage et la convention `snake_case`.
 - **Vérifier** qu'un nom n'est pas réservé par le langage avec le module `keyword`.
 - **Reconnaître** qu'une variable Python est un objet, et le voir dans le code.
+
+> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ---
 
@@ -246,66 +242,6 @@ affecté à `var_2` n'a aucune incidence sur la validité du nom.
   alphanumériques et `_`, et jamais un mot réservé (`keyword.kwlist` pour vérifier).
 - Convention Python : **`snake_case`**.
 - **Toute variable est un objet** : on peut lui appliquer des méthodes.
-
----
-
-## 🧠 Vérifiez vos acquis
-
-*Formatif, jamais noté. Répondez sans relire le chapitre. Les réponses se déplient juste après le séparateur : ce qui compte est de repérer où vous vacillez, pas de faire 5 sur 5.*
-
-**1.** Que se passe-t-il quand on écrit `a = 2` ?
-
-- A. Le nom `a` est créé, reçu le type déduit de la valeur, puis pointé vers la zone mémoire qui la stocke
-- B. Une case mémoire de la taille d'un entier est réservée à l'avance, puis remplie avec la valeur demandée
-- C. Le nom `a` est déclaré comme une constante, ce qui interdira de lui affecter une autre valeur
-- D. Le nom `a` est enregistré dans un fichier de configuration que l'interpréteur relit à chaque exécution
-
-**2.** Pourquoi n'a-t-on jamais à écrire le type d'une variable en Python ?
-
-- A. Parce que l'interpréteur le déduit de la valeur assignée, ce qu'on appelle le typage dynamique
-- B. Parce que toutes les variables Python partagent un unique type, quel que soit le contenu stocké
-- C. Parce qu'un fichier de configuration global déclare les types utilisés par le programme entier
-- D. Parce que le compilateur corrige rétroactivement le type de la variable après la première lecture
-
-**3.** Lequel de ces noms de variables est valide ?
-
-- A. `mon nom`, puisque deux mots séparés par un espace sont plus lisibles
-- B. `2variable`, puisque le nom commence par un chiffre bien visible
-- C. `_var`, puisque le underscore est autorisé et qu'un nom peut commencer par lui
-- D. `break`, puisque c'est un mot court, clair et déjà connu du développeur
-
-**4.** À quoi sert le module `keyword` ?
-
-- A. À lister les mots réservés par Python, donc les noms interdits pour une variable
-- B. À rechercher un mot de recherche dans la documentation officielle depuis le terminal
-- C. À vérifier que le nom d'une variable respecte la convention `snake_case`
-- D. À créer automatiquement un jeu de noms de variables valides pour un script
-
-**5.** *Question ouverte (2-3 lignes).* En quoi l'exemple `print(hello.__len__())` montre-t-il qu'une variable Python est un objet ? Reformulez avec vos mots ce que l'on appelle.
-
----
-
-<details>
-<summary>Vérifier ses réponses</summary>
-
-### Réponses
-
-**1. A.** L'interpréteur crée le nom, lui donne un type déduit de la valeur, puis fait pointer le nom vers la zone mémoire qui stocke cette valeur.
-**Pourquoi :** ce sont les étapes 1 et 2 du cycle de vie du chapitre ; la gestion de la mémoire est justement ce que Python fait « dans l'ombre » à notre place.
-
-**2. A.** Le typage dynamique : le type est déduit de la valeur écrite à droite du `=`, il n'est jamais déclaré.
-**Pourquoi :** le chapitre l'inscrit dans la première étape du cycle de vie, et en assume la contrepartie — du confort au prix de la performance.
-
-**3. C.** `_var` est valide : le `_` fait partie des caractères autorisés et un nom peut commencer par lui.
-**Pourquoi :** les trois autres violent une règle du chapitre — un espace, un chiffre en première position, et un mot réservé pour `break`.
-
-**4. A.** `keyword.kwlist` renvoie la liste complète des mots réservés, donc la liste des noms qu'il ne faut pas donner à une variable.
-**Pourquoi :** c'est l'usage indiqué par le chapitre, et cette liste évolue avec les versions de Python, d'où l'intérêt de la consulter plutôt que de la retenir.
-
-**5.** Attendu : on n'appelle pas une fonction isolée, on appelle une méthode (`__len__()`, la longueur) **portée par la valeur** elle-même ; or c'est la définition même d'un objet que de posséder ses propres fonctions.
-**Pourquoi :** le chapitre rattache ce point au chapitre 00.1 : une chaîne, comme tout objet, possède des caractéristiques et des actions, et `ma_chaine.upper()` fonctionnera de la même manière.
-
-</details>
 
 ---
 

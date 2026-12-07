@@ -2,18 +2,12 @@
 
 # 00.1 - Deux paradigmes : impératif et objet
 
-> Ce cours enseigne la programmation impérative en Python. Et pourtant, il est
-> question d'« objet » dès la première page. Pourquoi ? Parce qu'en Python, tout
-> — ou presque — est objet. Pas de panique : on pose ici seulement les mots,
-> les concepts reviendront pas à pas.
-
-**Durée :** ≈ 15 min (lecture ≈ 10 min + réflexion) · **Prérequis :** aucun, aucune ligne de code écrite auparavant
-
-> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
-
----
-
 ## Objectifs
+
+Ce cours enseigne la programmation impérative en Python. Et pourtant, il est
+question d'« objet » dès la première page. Pourquoi ? Parce qu'en Python, tout
+— ou presque — est objet. Pas de panique : on pose ici seulement les mots,
+les concepts reviendront pas à pas.
 
 À l'issue de ce chapitre, vous serez capable de :
 
@@ -21,6 +15,8 @@
 - **Opposer** programmation impérative et programmation déclarative.
 - **Expliquer** ce qu'est un objet et ce qu'il apporte par rapport à une simple suite d'instructions.
 - **Justifier** pourquoi un cours de Python « impératif » parle quand même d'objets.
+
+> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ---
 
@@ -132,66 +128,6 @@ outils de l'écosystème la vérifient pour vous.
   (actions) dans un même bloc cohérent.
 - En Python, **tout est objet** : on manipule des objets dès la première variable.
 - Il existe une manière attendue d'écrire du Python : la **PEP 8**.
-
----
-
-## 🧠 Vérifiez vos acquis
-
-*Formatif, jamais noté. Répondez sans relire le chapitre. Les réponses se déplient juste après le séparateur : ce qui compte est de repérer où vous vacillez, pas de faire 5 sur 5.*
-
-**1.** Comment définit-on la programmation impérative ?
-
-- A. Une manière de programmer où l'on décrit explicitement les étapes, dans l'ordre, qui modifient l'état du programme
-- B. Une manière de programmer où l'on décrit le résultat voulu et où l'interpréteur choisit lui-même les étapes à exécuter
-- C. Une manière de programmer qui consiste à écrire des objets isolés les uns des autres, sans suite d'instructions
-- D. Une manière de programmer réservée aux langages compilés, qui interdit de modifier l'état d'un programme
-
-**2.** On appelle une pizzeria et l'on commande une 4 fromages, sans dire comment la fabriquer. À quel paradigme cette situation correspond-elle ?
-
-- A. À l'impératif, puisque l'on passe une commande qui va déclencher des étapes
-- B. À la programmation déclarative : on spécifie le résultat attendu et quelqu'un d'autre détermine comment l'obtenir
-- C. À la programmation orientée objet, puisque la pizza est un objet possédant des caractéristiques
-- D. À aucun des deux, la métaphore de la pizza n'illustrant que la programmation impérative
-
-**3.** Qu'est-ce qu'un objet en programmation ?
-
-- A. Un bloc de code cohérent qui regroupe ses propres variables et ses propres fonctions
-- B. Une variable particulière qui accepte à la fois des nombres et du texte
-- C. Un fichier source que l'on importe depuis la bibliothèque standard de Python
-- D. Une instruction qui modifie l'état du programme à un instant donné
-
-**4.** Pourquoi un cours de Python « impératif » parle-t-il d'objets dès le premier chapitre ?
-
-- A. Parce que la syntaxe impérative de Python est identique à celle des langages objet
-- B. Parce qu'il faut savoir fabriquer une classe avant d'écrire la première ligne de code
-- C. Parce que presque tout y est déjà un objet : ce que l'on manipule dès la première variable
-- D. Parce que les programmes impératifs deviennent plus courts que les programmes objet
-
-**5.** *Question ouverte (2-3 lignes).* Décrivez une tâche de votre quotidien une fois en mode « étapes » et une fois en mode « résultat attendu ». Qu'est-ce qui change dans ce que vous avez à dire ?
-
----
-
-<details>
-<summary>Vérifier ses réponses</summary>
-
-### Réponses
-
-**1. A.** L'impératif décrit explicitement les étapes que l'ordinateur suit, dans l'ordre, et chacune modifie l'état du programme.
-**Pourquoi :** c'est la définition donnée par le chapitre, et la recette de cuisine n'est qu'une image de cette séquence d'instructions.
-
-**2. B.** Commander sans décrire la fabrication, c'est déclarer un résultat : c'est la programmation déclarative.
-**Pourquoi :** le chapitre oppose précisément les deux : en impératif on écrit les étapes de la pizza, en déclaratif on appelle la pizzeria.
-
-**3. A.** Un objet est un bloc de code cohérent possédant ses propres variables (ses caractéristiques) et ses propres fonctions (ses actions).
-**Pourquoi :** c'est la transposition directe de l'objet de la vie réelle : le crayon a une couleur et sert à écrire.
-
-**4. C.** Python est construit autour de la notion d'objet : une chaîne, un nombre, une liste sont des objets, donc on en manipule immédiatement.
-**Pourquoi :** le chapitre insiste : il n'est pas nécessaire de savoir construire un objet pour commencer, mais il faut accepter que chaque variable en est un.
-
-**5.** Attendu : la version « étapes » énumère une succession d'actions ordonnées (prendre les clés, marcher jusqu'à l'arrêt, attendre, monter…), la version « résultat » énonce l'état final voulu (« être arrivé au travail à 8 h 45 ») sans dire comment.
-**Pourquoi :** c'est exactement la distinction impératif/déclaratif : dans le premier cas on décrit le *comment*, dans le second le *quoi*, et l'exécution est laissée à d'autres (ou à la machine).
-
-</details>
 
 ---
 

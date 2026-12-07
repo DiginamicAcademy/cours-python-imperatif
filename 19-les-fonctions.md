@@ -2,18 +2,12 @@
 
 # 19 - Les fonctions
 
-> Jusqu'ici vous donniez vos instructions à l'ordinateur, ligne par ligne. Une
-> fonction, c'est un morceau de code que vous nommez une fois pour l'appeler
-> autant de fois que vous voulez — et que vous pouvez oublier une fois écrit.
-> Tout le reste du cours, et tout programme un peu honnête, repose dessus.
-
-**Durée :** ≈ 45 min (lecture ≈ 20 min + atelier 15 min + réflexion) · **Prérequis :** [Les variables](01-les-variables.md), [Les listes](14-les-listes.md) et [Les boucles](16-les-boucles.md)
-
-> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
-
----
-
 ## Objectifs
+
+Jusqu'ici vous donniez vos instructions à l'ordinateur, ligne par ligne. Une
+fonction, c'est un morceau de code que vous nommez une fois pour l'appeler
+autant de fois que vous voulez — et que vous pouvez oublier une fois écrit.
+Tout le reste du cours, et tout programme un peu honnête, repose dessus.
 
 À l'issue de ce chapitre, vous serez capable de :
 
@@ -22,6 +16,8 @@
 - **Déclarer** des paramètres obligatoires et des paramètres par défaut, dans le bon ordre.
 - **Expliquer** ce que l'espace local d'une fonction voit de l'espace global, et l'inverse.
 - **Écrire** une fonction récursive à partir d'un exemple.
+
+> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ---
 
@@ -478,66 +474,6 @@ Le marquage `m[y][x] = -1` est la clé : la case visitée cesse d'être un chem
 - Les paramètres par défaut se déclarent **après** les paramètres obligatoires.
 - L'espace local voit l'espace global, l'inverse est faux — mais un objet muable de l'espace global reste modifiable depuis la fonction.
 - Une fonction récursive s'appelle elle-même et a besoin d'un cas d'arrêt, sinon elle tourne jusqu'à l'épuisement.
-
----
-
-## 🧠 Vérifiez vos acquis
-
-*Formatif, jamais noté. Répondez sans relire le chapitre. Les réponses se déplient juste après le séparateur : ce qui compte est de repérer où vous vacillez, pas de faire 5 sur 5.*
-
-**1.** Que retourne une fonction dont la définition ne contient aucun `return` ?
-
-- A. Rien du tout : l'appel n'a aucune valeur et ne peut pas être affecté à une variable
-- B. `None`, la valeur du rien en Python, car une fonction retourne toujours quelque chose
-- C. Une erreur, l'absence de `return` rendant la définition incomplète
-- D. Le dernier objet calculé par la fonction, même sans instruction pour le renvoyer
-
-**2.** Dans la fonction `increment()` du chapitre, un `print` est placé juste après le `return`. Que se passe-t-il à l'appel de la fonction ?
-
-- A. `1` est retourné puis `coucou` est affiché, les deux instructions étant exécutées dans l'ordre
-- B. `coucou` est affiché avant que la valeur soit retournée, l'affichage passant toujours avant la sortie
-- C. `coucou` n'est jamais affiché, car le `return` sort de la fonction et rien ne s'exécute après lui
-- D. Une erreur, Python refusant une instruction placée après un `return` dans une fonction
-
-**3.** Dans quel ordre déclarer les paramètres d'une fonction ?
-
-- A. Les paramètres obligatoires d'abord, les paramètres par défaut ensuite
-- B. Les paramètres par défaut d'abord, pour qu'ils soient écrasés par les valeurs reçues
-- C. Dans n'importe quel ordre, Python faisant correspondre chaque valeur à son nom
-- D. Les paramètres les plus utilisés d'abord, l'interpréteur s'arrêtant au premier manquant
-
-**4.** Une fonction locale modifie une liste définie dans l'espace global et définit une variable `variable_local`. Que retrouve-t-on dans l'espace global après l'appel ?
-
-- A. La liste inchangée et `variable_local`, puisque l'espace local est visible de l'extérieur
-- B. La liste modifiée, car un objet muable est passé par référence, et `variable_local` absente
-- C. La liste modifiée et `variable_local`, les deux ayant été rendues accessibles par l'appel
-- D. La liste inchangée et `variable_local` absente, l'espace local étant étanche dans les deux sens
-
-**5.** *Question ouverte (2-3 lignes).* Qu'est-ce qu'une fonction récursive, et qu'est-ce qu'elle doit absolument contenir pour ne pas tourner indéfiniment ? Appuyez votre réponse sur un exemple du chapitre.
-
----
-
-<details>
-<summary>Vérifier ses réponses</summary>
-
-### Réponses
-
-**1. B.** Une fonction retourne toujours quelque chose ; sans `return`, la valeur retournée est `None`.
-**Pourquoi :** le chapitre l'illustre avec `do_nothing()` dont le corps est un simple `pass`, et dont l'appel printer `None`.
-
-**2. C.** Le `return` fait sortir de la fonction : la ligne placée après n'est jamais exécutée.
-**Pourquoi :** c'est le sens exact de l'exemple `increment()`, dont le `print` annonce lui-même « Je ne serai jamais éxécuté ».
-
-**3. A.** Les paramètres par défaut, qui sont optionnels, se déclarent après tous les paramètres requis.
-**Pourquoi :** c'est la mise en garde du chapitre ; dans le cas contraire l'appel ne serait plus décodable par Python.
-
-**4. B.** La liste, muable, est passée par référence : elle est bien altérée. `variable_local`, définie dans l'espace local, reste inaccessible depuis l'espace global.
-**Pourquoi :** `alterer_une_liste()` modifie `ma_liste` durablement alors que `print(x)` retrouve sa valeur d'origine ; `globals()` et `locals()` le confirment, l'espace global voyant tout sauf ce que la fonction a défini pour elle.
-
-**5.** Attendu : une fonction récursive s'appelle elle-même dans sa propre définition, et elle doit prévoir un cas d'arrêt qui coupe la chaîne d'appels.
-**Pourquoi :** `factorielle()` s'arrête quand `nb == 1` ; `find_maze_exit()` s'arrête quand elle tombe sur la sortie et marque chaque case visitée à `-1` pour ne jamais repartir en arrière et boucler.
-
-</details>
 
 ---
 

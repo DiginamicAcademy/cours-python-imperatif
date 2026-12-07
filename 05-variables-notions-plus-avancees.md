@@ -2,18 +2,12 @@
 
 # 05 - Les variables, notions plus avancées
 
-> Deux variables qui portent la même valeur ne sont pas deux boîtes identiques :
-> ce sont parfois deux étiquettes collées sur le même objet. Ce chapitre installe
-> cette image — c'est elle qui explique la moitié des comportements surprenants des
-> débutants.
-
-**Durée :** ≈ 25 min (lecture ≈ 12 min + atelier ≈ 13 min) · **Prérequis :** [Les variables](01-les-variables.md) à [Les booléens](04-les-booleens.md) ; les tuples et dictionnaires sont expliqués au moment d'être utilisés ici
-
-> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
-
----
-
 ## Objectifs
+
+Deux variables qui portent la même valeur ne sont pas deux boîtes identiques :
+ce sont parfois deux étiquettes collées sur le même objet. Ce chapitre installe
+cette image — c'est elle qui explique la moitié des comportements surprenants des
+débutants.
 
 À l'issue de ce chapitre, vous serez capable de :
 
@@ -22,6 +16,8 @@
 - **Écrire** une affectation multiple et une affectation parallèle.
 - **Échanger** les valeurs de deux variables sans variable temporaire.
 - **Repérer** les écritures compactes illisibles et les éviter.
+
+> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ---
 
@@ -250,66 +246,6 @@ langage, il faudrait une troisième variable.
 - L'échange `a, b = b, a` ne demande aucune variable temporaire.
 - Une affectation parallèle à rallonge est une **dette de lisibilité** : on la
   découpe.
-
----
-
-## 🧠 Vérifiez vos acquis
-
-*Formatif, jamais noté. Répondez sans relire le chapitre. Les réponses se déplient juste après le séparateur : ce qui compte est de repérer où vous vacillez, pas de faire 5 sur 5.*
-
-**1.** Que renvoie `id(objet)` ?
-
-- A. L'adresse mémoire exacte de l'objet, telle que la lirait le système d'exploitation
-- B. Un identifiant unique pour l'objet, utilisé par la gestion de la mémoire de Python
-- C. Le numéro de la ligne du script où la variable a été déclarée pour la première fois
-- D. Le nom interne de la classe de l'objet, sous forme de chaîne de caractères
-
-**2.** Après `a = 123` puis `b = a`, que peut-on dire des identifiants ?
-
-- A. Ils sont identiques, puisque les deux noms désignent le même objet
-- B. Ils diffèrent, puisque chaque variable reçoit sa propre copie de la valeur
-- C. Ils sont identiques tant que l'on ne lit pas la variable `b`
-- D. Ils diffèrent, puisque `b` pointe vers le nom `a` et non vers sa valeur
-
-**3.** Après `a = 42` puis `b = a` puis `a = 1`, que devient `b` ?
-
-- A. `b` vaut 1, le changement s'étant propagé à toutes les étiquettes de l'objet
-- B. `b` vaut toujours 42, la réaffectation ayant déplacé seulement le nom `a`
-- C. `b` devient indéfinie, l'objet qu'elle désignait ayant été supprimé
-- D. `b` lève une erreur à la lecture, sa référence étant devenue pendante
-
-**4.** Quelle ligne échange les valeurs de `a` et `b` ?
-
-- A. `a = b; b = a`, puisque les affectations se lisent de gauche à droite
-- B. `a, b = b, a`, le côté droit étant construit avec les anciennes valeurs
-- C. `a == b`, la comparaison provoquant l'échange des deux objets
-- D. `a = b = a`, l'affectation multiple rétablissant la symétrie des deux noms
-
-**5.** *Question ouverte (2-3 lignes).* Expliquez avec l'image des étiquettes pourquoi `a = b = c = 0` puis `a = 5` laisse `b` et `c` à zéro.
-
----
-
-<details>
-<summary>Vérifier ses réponses</summary>
-
-### Réponses
-
-**1. B.** `id()` renvoie un identifiant unique utilisé par le gestionnaire de mémoire ; l'adresse mémoire réelle n'est pas exposée par la bibliothèque standard.
-**Pourquoi :** le chapitre explique ce choix — masquer la gestion mémoire rend le langage plus sûr et plus portable — et invite à lire l'identifiant comme l'espace où vit la valeur.
-
-**2. A.** `b = a` n'a pas copié la valeur : les deux noms sont collés sur le même objet, donc leurs identifiants coïncident.
-**Pourquoi :** c'est la première moitié du script d'illustration, et le haut du schéma du chapitre.
-
-**3. B.** `b` vaut toujours 42 : `a = 1` a détaché l'étiquette `a` vers un autre objet, sans toucher à `b`.
-**Pourquoi :** c'est la seconde moitié du script, qui affiche deux identifiants divergents. Un nom réaffecté ne modifie pas l'objet visé par les autres noms.
-
-**4. B.** `a, b = b, a` : Python évalue tout le côté droit avec les valeurs actuelles, puis affecte le côté gauche.
-**Pourquoi :** le chapitre en fait l'exemple type de l'affectation parallèle, et l'exercice 3 le rejoue sur des chaînes. La réponse A, elle, écrase `a` avant de pouvoir l'attribuer à `b`.
-
-**5.** Attendu : après `a = b = c = 0`, les trois noms sont collés sur le même objet `0` ; `a = 5` détache uniquement l'étiquette `a` vers l'objet `5`, laissant `b` et `c` sur `0`.
-**Pourquoi :** une affectation déplace un nom, elle ne perce pas l'objet pour y changer la valeur — c'est exactement le mécanisme montré avec `a = 42` puis `b = a`.
-
-</details>
 
 ---
 

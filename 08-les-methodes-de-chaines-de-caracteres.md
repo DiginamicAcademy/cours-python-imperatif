@@ -2,17 +2,11 @@
 
 # 08 - Les méthodes de chaînes de caractères
 
-> Une chaîne sait faire beaucoup plus que se laisser afficher : elle se met en casse,
-> se découpe, se cherche, se compte. C'est votre premier contact avec les méthodes
-> portées par un objet — et l'atelier qui suit va vous le faire prendre aux doigts.
-
-**Durée :** ≈ 35 min (lecture ≈ 18 min + atelier ≈ 17 min) · **Prérequis :** [Les chaînes de caractères](02-les-chaines-de-caracteres.md), [Les variables, notions plus avancées](05-variables-notions-plus-avancees.md)
-
-> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
-
----
-
 ## Objectifs
+
+Une chaîne sait faire beaucoup plus que se laisser afficher : elle se met en casse,
+se découpe, se cherche, se compte. C'est votre premier contact avec les méthodes
+portées par un objet — et l'atelier qui suit va vous le faire prendre aux doigts.
 
 À l'issue de ce chapitre, vous serez capable de :
 
@@ -22,6 +16,8 @@
 - **Contrôler** le contenu d'une chaîne avec `islower()`, `isupper()`, `isdigit()`, `startswith()`, `endswith()`.
 - **Chercher** et **compter** des occurrences avec `find()`, `rfind()`, `index()`, `count()`.
 - **Consulter** l'aide en ligne d'une méthode avec `help()`.
+
+> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ---
 
@@ -421,66 +417,6 @@ les boucles des chapitres suivants.
   (lève une erreur).
 - Presque toutes **respectent la casse** : c'est la source n° 1 des « ça marche pas ».
 - `help('str.nom_de_methode')` répond plus vite et mieux qu'un moteur de recherche.
-
----
-
-## 🧠 Vérifiez vos acquis
-
-*Formatif, jamais noté. Répondez sans relire le chapitre. Les réponses se déplient juste après le séparateur : ce qui compte est de repérer où vous vacillez, pas de faire 5 sur 5.*
-
-**1.** Après `nom = "dupont"` puis `nom.upper()` (sans affectation), que contient `nom` ?
-
-- A. `DUPONT`, la méthode ayant modifié la chaîne en place
-- B. `dupont`, la méthode a renvoyé une nouvelle chaîne que personne n'a rangée
-- C. Une valeur indéterminée, la méthode ne renvoyant rien d'exploitable
-- D. `Dupont`, la méthode ne capitalisant que la première lettre du mot
-
-**2.** Quelle méthode transforme une chaîne en liste de champs ?
-
-- A. `split()`, qui découpe la chaîne sur le séparateur passé en paramètre
-- B. `join()`, qui assemble les morceaux reconnus à l'intérieur de la chaîne
-- C. `strip()`, qui retire les séparateurs situés aux deux extrémités
-- D. `find()`, qui localise chaque séparateur pour le compte de l'appelant
-
-**3.** Pourquoi `"|".join([1, 2, 3])` lève-t-il une erreur ?
-
-- A. Parce que la liste ne contient aucun séparateur, ce qui bloque la jointure
-- B. Parce que la méthode n'accepte que des éléments de type chaîne de caractères
-- C. Parce que le séparateur doit être passé en argument et non avant la méthode
-- D. Parce qu'une liste de nombres ne se joint qu'après une boucle explicite
-
-**4.** Que renvoie `"Le Python".find("python")` ?
-
-- A. `0`, la recherche ignorant la casse par défaut
-- B. `-1`, la recherche respectant la casse et l'occurrence étant absente
-- C. Une erreur, la sous-chaîne n'ayant pas été trouvée
-- D. `3`, l'index de la majuscule la plus proche de la recherche
-
-**5.** *Question ouverte (2-3 lignes).* Vous devez savoir si un nom de fichier se termine bien par `.png` pour décider d'afficher ou non un message d'erreur. Quelle méthode utilisez-vous, et que renvoie-t-elle ? (Le « décider d'afficher » vient au chapitre 11.)
-
----
-
-<details>
-<summary>Vérifier ses réponses</summary>
-
-### Réponses
-
-**1. B.** `nom` vaut toujours `"dupont"` : `upper()` a renvoyé une nouvelle chaîne restée sans nom.
-**Pourquoi :** toutes les méthodes de chaîne du chapitre fonctionnent ainsi, et cela rejoint la règle du chapitre 05 — une affectation déplace un nom, elle ne modifie pas l'objet visé.
-
-**2. A.** `split()` découpe la chaîne et rend une liste ; `join()` fait exactement l'inverse.
-**Pourquoi :** le chapitre présente les deux comme un couple aller-retour, et signale que `split()` est la porte d'entrée du traitement de fichiers.
-
-**3. B.** `join()` n'accepte que des éléments de type chaîne ; une liste d'entiers la fait échouer.
-**Pourquoi :** c'est l'avertissement du chapitre, illustré par `"|".join([1, 2, 3, 4, 5])`. La conversion de tous les éléments d'une liste se voit au chapitre 14.
-
-**4. B.** `-1` : la recherche est littérale et respecte la casse, or `"python"` en minuscules n'apparaît pas dans `"Le Python"`.
-**Pourquoi :** c'est l'exemple du chapitre ; `find()` rend une valeur témoin en cas d'absence, contrairement à `index()` qui lève une erreur.
-
-**5.** Attendu : la méthode `endswith(".png")`, qui renvoie `True` ou `False` ; c'est ce booléen que la condition du chapitre 11 testera pour décider du message.
-**Pourquoi :** le chapitre donne cet usage concret, et toute méthode de contrôle renvoie un booléen — ce qui relie directement ce chapitre au suivant.
-
-</details>
 
 ---
 

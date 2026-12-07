@@ -2,17 +2,11 @@
 
 # 24 - Les environnements virtuels
 
-> `pip install` écrit quelque part. Ce chapitre dit où, et comment faire que ce
-> soit ailleurs pour chaque projet. C'est la dernière pierre du cours, et la
-> première de tout ce qui suivra.
-
-**Durée :** ≈ 30 min (lecture ≈ 8 min + atelier 20 min) · **Prérequis :** [Les modules](23-les-modules.md)
-
-> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
-
----
-
 ## Objectifs
+
+`pip install` écrit quelque part. Ce chapitre dit où, et comment faire que ce
+soit ailleurs pour chaque projet. C'est la dernière pierre du cours, et la
+première de tout ce qui suivra.
 
 À l'issue de ce chapitre, vous serez capable de :
 
@@ -21,6 +15,8 @@
 - **Activer** et **désactiver** un environnement selon le système d'exploitation.
 - **Vérifier** que l'on travaille bien avec l'interpréteur de cet environnement.
 - **Installer** des packages dans l'environnement, et constater qu'ils n'existent pas en dehors.
+
+> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ---
 
@@ -186,66 +182,6 @@ C'est la seconde liste qui porte tout l'enjeu de ce chapitre : `requests` et `f
 - On l'active avec `env/Scripts/activate` sous Windows, `source env/bin/activate` sous Linux et macOS ; `deactivate` le quitte.
 - `sys.executable`, ou `which python`, disent quel interpréteur répond — donc si vous êtes bien dans l'environnement.
 - Sous Windows, un terminal qui refuse le script d'activation se débloque avec `Set-ExecutionPolicy Unrestricted -Scope CurrentUser -Force`.
-
----
-
-## 🧠 Vérifiez vos acquis
-
-*Formatif, jamais noté. Répondez sans relire le chapitre. Les réponses se déplient juste après le séparateur : ce qui compte est de repérer où vous vacillez, pas de faire 5 sur 5.*
-
-**1.** Qu'est-ce qu'un environnement virtuel ?
-
-- A. Une version de Python indépendante de celle du système, avec ses propres bibliothèques selon le projet
-- B. Un dossier de sauvegarde qui permet de retrouver les fichiers d'un projet supprimé
-- C. Une copie de l'installation Python du système, conservée identique à l'original
-- D. Un module intégré qui affiche la liste des bibliothèques installées
-
-**2.** Comment créer un environnement virtuel fondé sur Python 3.11 dans un dossier nommé `env` ?
-
-- A. `py -m venv <version:optionnel>`
-- B. `env/Scripts/activate 3.11`
-- C. `py -3.11 -m venv env`
-- D. `import sys; sys.executable`
-
-**3.** Sur quel chemin vous attendez-vous en tapant `sys.executable` une fois l'environnement activé ?
-
-- A. Sur le dossier de l'installation Python du système, l'environnement n'étant qu'un alias
-- B. Sur le dossier `Scripts` de votre environnement virtuel
-- C. Sur le dossier courant du projet, là où vous avez tapé la commande
-- D. Sur le répertoire des modules intégrés, commun à tous les projets
-
-**4.** Comment quitter un environnement virtuel ?
-
-- A. En tapant `deactivate`
-- B. En tapant `pip uninstall env`
-- C. En fermant l'interpréteur avec `import sys`
-- D. En relançant `env/Scripts/activate` sans argument
-
-**5.** *Question ouverte (2-3 lignes).* Votre terminal Windows refuse d'exécuter le script d'activation. Que faites-vous, et comment contrôlez-vous ensuite que l'environnement est bien actif ?
-
----
-
-<details>
-<summary>Vérifier ses réponses</summary>
-
-### Réponses
-
-**1. A.** C'est la définition du chapitre : une version de Python indépendante de celle du système d'exploitation, avec des librairies différentes du Python natif selon les besoins du projet.
-**Pourquoi :** la capture d'écran du chapitre montre l'écart : un interpréteur chargé de bibliothèques de données d'un côté, un environnement neuf réduit à `pip`, `setuptools` et `wheel` de l'autre.
-
-**2. C.** `py -3.11 -m venv env` : le mot-clé `venv` avec le module `venv`, la version devant, le nom de l'environnement après.
-**Pourquoi :** c'est le modèle commenté du chapitre, `py <version:optionnel> -m venv <nom_environnement>` ; la version peut être omise, et le nom peut être un chemin complet comme `C:\venv\mon_env`.
-
-**3. B.** `sys.executable` renvoie le chemin de l'interpréteur courant, qui doit se situer dans le dossier `Scripts` de l'environnement virtuel.
-**Pourquoi :** c'est le contrôle proposé par le chapitre, `which python` jouant le même rôle depuis le terminal.
-
-**4. A.** `deactivate` quitte l'environnement et rend le Python natif au terminal.
-**Pourquoi :** c'est la dernière commande de la section, après l'activation qui se fait avec `env/Scripts/activate` sous Windows ou `source env/bin/activate` sous Linux et macOS.
-
-**5.** Attendu : on autorise l'exécution des scripts pour l'utilisateur courant avec `Set-ExecutionPolicy Unrestricted -Scope CurrentUser -Force`, puis on réactive et on vérifie avec `which python` ou `sys.executable` que l'interpréteur indiqué est bien dans le dossier `Scripts` de l'environnement.
-**Pourquoi :** le chapitre donne cette commande pour le cas précis où le terminal refuse le script d'activation, et le contrôle par le chemin de l'interpréteur est la preuve que l'on travaille bien dans l'environnement.
-
-</details>
 
 ---
 

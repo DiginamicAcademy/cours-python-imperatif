@@ -2,18 +2,12 @@
 
 # 23 - Les modules
 
-> Vous savez écrire des fonctions. Un module, c'est le moment où vous acceptez
-> qu'elles vivent dans un autre fichier que celui que vous avez sous les yeux —
-> et où vous découvrez que quelqu'un a déjà écrit la moitié de ce que vous alliez
-> écrire.
-
-**Durée :** ≈ 45 min (lecture ≈ 25 min + atelier 20 min) · **Prérequis :** [Les fonctions](19-les-fonctions.md) et [Les différentes documentations](22-les-differentes-documentations.md)
-
-> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
-
----
-
 ## Objectifs
+
+Vous savez écrire des fonctions. Un module, c'est le moment où vous acceptez
+qu'elles vivent dans un autre fichier que celui que vous avez sous les yeux —
+et où vous découvrez que quelqu'un a déjà écrit la moitié de ce que vous alliez
+écrire.
 
 À l'issue de ce chapitre, vous serez capable de :
 
@@ -23,6 +17,8 @@
 - **Installer**, **lister** et **désinstaller** un package avec `pip`.
 - **Employer** trois modules intégrés : `math`, `random` et `re`.
 - **Écrire** un module de calcul documenté et annoté, puis l'importer dans un autre fichier.
+
+> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ---
 
@@ -302,66 +298,6 @@ L'exercice referme le cours sur un objet complet : des fonctions (chapitre 19),
 - `dir(math)` liste les éléments d'un module : c'est le réflexe à avoir quand on découvre un module inconnu.
 - `pip install`, `pip list` et `pip uninstall` sont les trois commandes de gestion des packages, qui proviennent du PyPI (Python Package Index).
 - `math`, `random` et `re` sont trois modules intégrés : calcul, aléatoire, expressions régulières.
-
----
-
-## 🧠 Vérifiez vos acquis
-
-*Formatif, jamais noté. Répondez sans relire le chapitre. Les réponses se déplient juste après le séparateur : ce qui compte est de repérer où vous vacillez, pas de faire 5 sur 5.*
-
-**1.** Un fichier `.py` que vous avez écrit vous-même pour découper votre projet en morceaux est quel type de module ?
-
-- A. Un module intégré, puisque Python le trouve sans installation
-- B. Un module personnalisé, que vous créez pour organiser votre code en fichiers séparés
-- C. Un package, seul nom possible dès qu'on écrit soi-même le fichier
-- D. Une bibliothèque, le fichier étant par définition réutilisable par d'autres programmes
-
-**2.** On écrit `import math as m`. Comment calculer la racine carrée de 25 ?
-
-- A. `math.sqrt(25)`, le préfixe réel du module ne changeant pas avec l'alias
-- B. `m.sqrt(25)`, l'alias `as` remplaçant le préfixe du module
-- C. `sqrt(25)`, l'alias amenant la fonction directement dans l'espace de noms
-- D. `m(25)`, l'alias se substituant à la fonction cherchée
-
-**3.** Avec `from math import sqrt`, comment appelle-t-on la racine carrée ?
-
-- A. `sqrt(25)`, l'élément importé individuellement s'appelant sans préfixe
-- B. `math.sqrt(25)`, `from` conservant le préfixe du module d'origine
-- C. `dir(25)`, l'élément importé n'étant accessible que par son nom complet
-- D. `import.sqrt(25)`, l'instruction servant alors de préfixe permanent
-
-**4.** Vous voulez savoir quels modules sont déjà présents sur la machine. Quelle commande est la bonne ?
-
-- A. `dir(math)`, qui liste tout ce que la machine contient
-- B. `pip list`, qui dresse la liste des modules installés
-- C. `pip install nom_du_package`, qui affiche le catalogue du PyPI
-- D. `import math`, qui renvoie la liste des modules intégrés
-
-**5.** *Question ouverte (2-3 lignes).* Un collègue vous demande où aller chercher un module ajouté par la communauté Python, et comment vérifier qu'il est bien installé sur son poste avant de l'importer. Que lui répondez-vous, en vous appuyant sur le chapitre ?
-
----
-
-<details>
-<summary>Vérifier ses réponses</summary>
-
-### Réponses
-
-**1. B.** Deux types seulement sont recensés : intégrés (built-in), disponibles par défaut, et personnalisés (user-defined), que vous créez pour diviser votre code en fichiers séparés.
-**Pourquoi :** c'est la définition donnée au début du chapitre, et `math` est l'exemple cité de module intégré.
-
-**2. B.** `as` renomme le module à l'import : le préfixe devient `m`, donc `m.sqrt(25)`.
-**Pourquoi :** le chapitre écrit qu'on peut importer un module « sous un alias (un autre nom) », et `import math as m` est l'exemple donné.
-
-**3. A.** Quand on n'importe que `sqrt`, cet élément est directement nommé, sans préfixe de module.
-**Pourquoi :** `from math import sqrt` est précisément l'écriture pour « certains éléments seulement » d'un module.
-
-**4. B.** `pip list` donne la liste des modules installés.
-**Pourquoi :** le chapitre la présente après la commande d'installation ; `dir()`, lui, liste les éléments **d'un module donné**, pas les modules de la machine.
-
-**5.** Attendu : le catalogue des modules créés par la communauté Python est le site Pypi (PyPI, Python Package Index), que l'on peut parcourir aussi via pypistats pour voir les plus utilisés ; on vérifie la présence locale avec `pip list`, et on installe avec `pip install nom_du_package`.
-**Pourquoi :** la note d'ouverture du chapitre décrit Pypi comme le catalogue exhaustif des modules communautaires, et la section sur `pip` donne les trois commandes d'installation, de listing et de désinstallation.
-
-</details>
 
 ---
 

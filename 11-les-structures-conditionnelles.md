@@ -2,19 +2,13 @@
 
 # 11 - Les structures conditionnelles
 
-> Jusqu'ici, vos scripts lisaient leurs instructions de haut en bas, sans jamais
-> bifurquer. Une condition, c'est la première bifurcation : on teste quelque
-> chose, et on n'exécute du code **que** si le test passe. Tout le reste du
-> chapitre est une affaire de détails — l'ordre des branches, l'indentation, et
-> la place des gardes.
-
-**Durée :** ≈ 40 min (lecture ≈ 18 min + atelier 15 min + réflexion 7 min) · + 12 min facultatif · **Prérequis :** [Les opérateurs mathématiques](09-les-operateurs-mathematiques.md), [Les booléens](04-les-booleens.md)
-
-> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
-
----
-
 ## Objectifs
+
+Jusqu'ici, vos scripts lisaient leurs instructions de haut en bas, sans jamais
+bifurquer. Une condition, c'est la première bifurcation : on teste quelque
+chose, et on n'exécute du code **que** si le test passe. Tout le reste du
+chapitre est une affaire de détails — l'ordre des branches, l'indentation, et
+la place des gardes.
 
 À l'issue de ce chapitre, vous serez capable de :
 
@@ -22,6 +16,8 @@
 - **Respecter** le rôle de l'indentation, qui délimite les blocs en Python.
 - **Composer** des tests complexes avec `and`, `or`, `^` et `not`.
 - **Utiliser** le `match case`, y compris avec des motifs et des conditions gardes.
+
+> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ---
 
@@ -380,77 +376,6 @@ Vérification avec les sept couleurs proposées, dans l'ordre : `(12, 72, 89)` 
 - `and`, `or`, `^`, `not` composent les tests ; `or` reste vrai quand les deux le sont, `^` exige qu'un seul le soit.
 - Le `match case` compare des **motifs** (une forme, une longueur), et ses gardes `if` doivent précéder le cas général.
 - `break` n'est pas nécessaire entre deux `case` : on ne « tombe » jamais du cas précédent dans le suivant.
-
----
-
-## 🧠 Vérifiez vos acquis
-
-*Formatif, jamais noté. Répondez sans relire le chapitre. Les réponses se déplient juste après le séparateur : ce qui compte est de repérer où vous vacillez, pas de faire 5 sur 5.*
-
-**1.** Dans une suite `if / elif / elif / else`, combien de conditions sont évaluées au maximum ?
-
-- A. Une seule, la première, les autres étant seulement exécutées si elle réussit
-- B. Toutes, puis la dernière vraie est retenue par Python
-- C. Autant qu'il en faut jusqu'à la première qui renvoie `True`, le `else` ne servant que si aucune n'est vraie
-- D. Exactement deux, la première et la dernière, le milieu de la chaîne étant ignoré
-
-**2.** Un mot contient à la fois `a` et `e`. Que renvoie `('a' in mot) ^ ('e' in mot)` ?
-
-- A. `True`, car les deux lettres sont bien présentes dans le mot
-- B. `False`, car le OU exclusif exige qu'une seule des deux conditions soit vraie
-- C. `True`, car `^` teste la présence et non l'exclusivité des deux lettres
-- D. `False`, car une même chaîne ne peut pas être testée deux fois dans une même expression
-
-**3.** Que se passe-t-il si l'on place `case [x, y]:` **avant** `case [x, y] if x == y == 0:` ?
-
-- A. Rien de visible : Python teste malgré tout la garde en priorité
-- B. Une erreur de syntaxe, car une garde doit toujours précéder le motif correspondant
-- C. Le cas gardé n'est jamais atteint : le premier motif qui matche gagne et avale les coordonnées `(0, 0)`
-- D. Le programme sort du `match` dès le premier cas, comme avec un `break` explicite
-
-**4.** Pourquoi l'opérateur ternaire est-il déconseillé systématiquement ?
-
-- A. Parce qu'il est plus lent que deux lignes de `if` sur n'importe quelle machine
-- B. Parce qu'il n'est disponible qu'à partir de Python 3.10 et casse les anciens postes
-- C. Parce qu'il ne peut contenir qu'un `print()` et interdit tout calcul dans la valeur
-- D. Parce qu'une seule ligne condense trois décisions : très lisible une fois, beaucoup moins quand la logique s'épaissit
-
-**5.** *Question ouverte (2-3 lignes).* Vous testez une note scolaire : « mention très bien » à partir de 16, « mention bien » à partir de 14, « mention assez bien » à partir de 12, rien en dessous. Écrivez la suite de branches, et dites pourquoi l'ordre décroissant des seuils est indispensable.
-
----
-
-<details>
-<summary>Vérifier ses réponses</summary>
-
-### Réponses
-
-**1. C.** L'évaluation s'arrête à la première condition vraie.
-**Pourquoi :** c'est ce qui rend l'ordre important, et ce qui rend aussi inutile d'écrire `elif note >= 12` après avoir testé `>= 14` : si on est arrivé là, c'est que la note est déjà en dessous de 14. Le `else` final reçoit tout ce qui n'a matché aucune condition.
-
-**2. B.** `^` est le OU **exclusif** : vrai si une seule des deux conditions est vraie.
-**Pourquoi :** ici les deux sont vraies, donc le résultat est `False` — voyez la dernière ligne de la matrice. C'est la différence entre « au moins un des deux » (`or`) et « exactement un des deux » (`^`).
-
-**3. C.** Le premier motif qui matche gagne.
-**Pourquoi :** un `match case` fonctionne comme une suite de `elif`. Le motif sans garde attrape toutes les paires, y compris `(0, 0)`, et la garde ne sera jamais consultée. Aucune erreur n'est levée : c'est un bug silencieux.
-
-**4. D.** Sa limite est la lisibilité, pas la performance ni la compatibilité.
-**Pourquoi :** « à utiliser avec mesure et discernement », dit le chapitre. Dès qu'il y a un calcul, un appel et une alternative dans la même ligne, la relecture coûte plus cher que les trois lignes de `if` équivalentes.
-
-**5.** Attendu :
-
-```python
-if note >= 16:
-    print("mention très bien")
-elif note >= 14:
-    print("mention bien")
-elif note >= 12:
-    print("mention assez bien")
-```
-
-L'ordre décroissant est indispensable : en commençant par `>= 12`, une note de 18 entrerait dans la première branche et n'atteindrait jamais « très bien ».
-**Pourquoi :** les branches sont évaluées dans l'ordre et la première vraie bloque les autres. Un test d'intervalle doit donc être écrit du plus restrictif au moins restrictif — ou, à l'inverse, en bornant explicitement chaque intervalle (`12 <= note < 14`).
-
-</details>
 
 ---
 

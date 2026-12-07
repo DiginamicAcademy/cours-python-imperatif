@@ -2,18 +2,12 @@
 
 # 00.3 - Installation du poste de travail
 
-> On équipe la machine une bonne fois pour toutes : Python pour exécuter du code,
-> Git pour récupérer et versionner le travail, VS Code pour l'écrire, et un
-> notebook pour consigner ses notes exécutables. Prévoyez un moment calme : une
-> installation bâclée se paie pendant tout le parcours.
-
-**Durée :** ≈ 30 min (atelier ≈ 25 min + lecture) · **Prérequis :** une machine avec les droits d'installation de logiciels (Windows conseillé pour les captures de ce chapitre ; macOS et Linux fonctionnent à l'identique hors captures d'écran)
-
-> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
-
----
-
 ## Objectifs
+
+On équipe la machine une bonne fois pour toutes : Python pour exécuter du code,
+Git pour récupérer et versionner le travail, VS Code pour l'écrire, et un
+notebook pour consigner ses notes exécutables. Prévoyez un moment calme : une
+installation bâclée se paie pendant tout le parcours.
 
 À l'issue de ce chapitre, vous serez capable de :
 
@@ -22,6 +16,8 @@
 - **Configurer** VS Code avec l'extension Python et un formateur automatique.
 - **Exécuter** un premier script, puis le lancer en mode débogage avec un point d'arrêt.
 - **Préparer** un espace de notes exécutables et un dossier de travail versionné.
+
+> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ---
 
@@ -164,66 +160,6 @@ essaiables.
 - Un **point d'arrêt** et le mode debug remplacent des heures de `print()` pour comprendre un programme.
 - Un environnement virtuel par projet isolera plus tard vos dépendances ; l'installation globale suffit pour ce cours.
 - Notes exécutables et dépôt cloné : votre travail doit survivre à la séance et se retrouver.
-
----
-
-## 🧠 Vérifiez vos acquis
-
-*Formatif, jamais noté. Répondez sans relire le chapitre. Les réponses se déplient juste après le séparateur : ce qui compte est de repérer où vous vacillez, pas de faire 5 sur 5.*
-
-**1.** À quoi sert la case « Add Python 3.x to PATH » lors de l'installation ?
-
-- A. Elle inscrit Python dans les variables d'environnement, ce qui rend la commande accessible depuis n'importe quel terminal
-- B. Elle télécharge automatiquement les bibliothèques NumPy et Django pour ne plus y revenir
-- C. Elle crée un environnement virtuel par projet, activé à chaque ouverture du terminal
-- D. Elle remplace l'invite de commandes Windows par l'interpréteur Python de VS Code
-
-**2.** Quelle commande vérifie la version de Python sur macOS ou Linux ?
-
-- A. `python --version`, valable sur tous les systèmes d'exploitation sans exception
-- B. `python3 --version`, car `python` y désigne parfois encore Python 2, ou n'existe pas
-- C. `py --version`, qui est la commande universelle de l'interpréteur
-- D. `pip --version`, qui affiche au passage la version de l'interpréteur
-
-**3.** Que doit-on faire avant qu'un point d'arrêt permette d'exécuter un programme pas à pas ?
-
-- A. Installer une seconde extension dédiée au débogage, distincte de l'extension Python
-- B. Ajouter un point d'arrêt dans la gouttière, à gauche du numéro de ligne, puis lancer avec la flèche verte
-- C. Enregistrer le fichier sous un nom sans accent ni espace, condition du mode pas à pas
-- D. Remplacer tous les `print()` du script par des commentaires décrivant les valeurs attendues
-
-**4.** Pourquoi attendre l'ouverture d'un nouveau terminal après l'installation de Git ?
-
-- A. Parce que le terminal ne découvre les variables d'environnement mises à jour qu'à sa propre ouverture
-- B. Parce que Git Bash refuse de démarrer plus de deux fois sur la même session
-- C. Parce que l'installation de Git écrase la configuration du terminal déjà ouvert
-- D. Parce que le démon Git doit redémarrer une fois avant d'accepter des commandes
-
-**5.** *Question ouverte (2-3 lignes).* Vous rouvrez votre machine deux jours plus tard et la commande `python` ne répond plus. En vous appuyant sur ce chapitre, quelles deux causes vérifiez-vous en premier, et comment ?
-
----
-
-<details>
-<summary>Vérifier ses réponses</summary>
-
-### Réponses
-
-**1. A.** La case inscrit Python dans les variables d'environnement : sans elle, `python` reste introuvable dans le terminal alors que Python est bien installé.
-**Pourquoi :** c'est précisément ce que signale le chapitre, « sans quoi la commande `python` sera introuvable dans le terminal ».
-
-**2. B.** Sur macOS et Linux, on teste avec `python3 --version` parce que `python` peut désigner Python 2 ou ne pas exister.
-**Pourquoi :** le tableau du chapitre sépare Windows (`python --version`) de macOS et Linux (`python3 --version`), et la note qui le suit explique ce décalage d'historique.
-
-**3. B.** Sans point d'arrêt créé dans la gouttière, le débogueur ne s'arrête nulle part : on place le point d'arrêt, puis on lance avec la flèche verte.
-**Pourquoi :** le chapitre décrit exactement cet enchaînement, et ajoute que la colonne de gauche affiche alors les valeurs des variables.
-
-**4. A.** Les variables d'environnement sont chargées à l'ouverture du terminal : une session déjà ouverte ne les voit pas, il faut la rouvrir.
-**Pourquoi :** c'est l'astuce donnée dans l'atelier du chapitre pour le cas où `git --version` ne répond pas juste après l'installation.
-
-**5.** Attendu : on vérifie d'abord que la case « Add Python to PATH » a bien été cochée (ou que le `PATH` contient le dossier d'installation de Python), et on vérifie ensuite la bonne commande pour le système (`py` ou `python` sous Windows, `python3` sur macOS/Linux), en relançant un terminal neuf dans les deux cas.
-**Pourquoi :** les deux causes les plus fréquentes d'une commande absente sont une inscription au `PATH` manquante et une commande mal orthographiée pour le système ; un terminal ouvert avant l'installation produirait le même symptôme, d'où la relance de session.
-
-</details>
 
 ---
 

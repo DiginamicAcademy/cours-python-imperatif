@@ -2,18 +2,12 @@
 
 # 09 - Les opérateurs mathématiques
 
-> Vous savez ranger une valeur dans une variable et la retoucher avec une méthode
-> de chaîne. Il manque le calcul : additionner, comparer, et se demander si
-> quelque chose « est dedans ». Voici les sept opérateurs arithmétiques de Python
-> et quelques-uns de leurs cousins.
-
-**Durée :** ≈ 30 min (lecture ≈ 9 min + atelier 17 min + réflexion 4 min) · **Prérequis :** [Les variables](01-les-variables.md), [Les nombres](03-les-nombres.md)
-
-> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
-
----
-
 ## Objectifs
+
+Vous savez ranger une valeur dans une variable et la retoucher avec une méthode
+de chaîne. Il manque le calcul : additionner, comparer, et se demander si
+quelque chose « est dedans ». Voici les sept opérateurs arithmétiques de Python
+et quelques-uns de leurs cousins.
 
 À l'issue de ce chapitre, vous serez capable de :
 
@@ -21,6 +15,8 @@
 - **Appeler** une fonction d'une bibliothèque standard comme `math`.
 - **Mettre à jour** une variable avec les assignations composées (`+=`, `*=`…).
 - **Comparer** deux valeurs et **tester** l'appartenance d'un élément à une collection.
+
+> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ---
 
@@ -369,66 +365,6 @@ print(10 not in [2, 4, 6, 8])  # True
 - Les assignations composées (`+=`, `-=`, `*=`, `/=`, `%=`) mettent une variable à jour à partir d'elle-même ; `x++` n'existe pas en Python.
 - Comparer s'écrit `==`, assigner s'écrit `=`, et `is` ne compare pas la valeur mais l'objet.
 - `in` / `not in` testent l'appartenance d'un élément à une chaîne ou à une collection.
-
----
-
-## 🧠 Vérifiez vos acquis
-
-*Formatif, jamais noté. Répondez sans relire le chapitre. Les réponses se déplient juste après le séparateur : ce qui compte est de repérer où vous vacillez, pas de faire 5 sur 5.*
-
-**1.** Quelle expression demande « ce qu'il reste » de la division de 29 par 5 ?
-
-- A. `29 / 5`
-- B. `29 // 5`
-- C. `29 % 5`
-- D. `29 ** 5`
-
-**2.** Après `x = 3` puis `x *= 3`, qu'a-t-on réellement écrit ?
-
-- A. `x = 3`, une seule fois, sans que la valeur de `x` change ensuite
-- B. `x = x * 3`, c'est-à-dire une mise à jour de `x` à partir de lui-même
-- C. `x == x * 3`, donc une comparaison dont le résultat est un booléen
-- D. `x + 3`, car l'astérisque se lit comme une addition dans ce contexte
-
-**3.** Pourquoi l'instruction `x++` provoque-t-elle une erreur en Python ?
-
-- A. Parce que Python n'autorise pas l'incrémentation avec cette syntaxe : il faut écrire `x += 1`
-- B. Parce que le symbole `+` est réservé à l'addition de deux chaînes de caractères
-- C. Parce que la variable doit d'abord être déclarée avec un mot-clé dédié avant tout calcul
-- D. Parce que Python refuse toute modification de la valeur d'une variable après son affectation
-
-**4.** Que teste l'opérateur `is` ?
-
-- A. Que deux valeurs numériques sont égales, arrondies à l'entier le plus proche
-- B. Qu'une valeur est bien absente d'une collection d'objets
-- C. Que deux variables désignent le même objet, à la même adresse en mémoire
-- D. Que deux chaînes de caractères ont le même contenu, en ignorant la casse
-
-**5.** *Question ouverte (2-3 lignes).* Avec `x = 29` et `y = 5`, dites à quoi servent respectivement `x / y`, `x // y` et `x % y`, et donnez un usage concret du troisième.
-
----
-
-<details>
-<summary>Vérifier ses réponses</summary>
-
-### Réponses
-
-**1. C.** `%` est le modulo : il renvoie le reste de la division.
-**Pourquoi :** `/` est la division classique, `//` la division entière (le quotient sans décimales), `**` la puissance. Les trois travaillent sur la même division mais répondent à trois questions différentes.
-
-**2. B.** `x *= 3` est la forme courte de `x = x * 3`.
-**Pourquoi :** un opérateur mathématique collé à `=` met la variable à jour à partir d'elle-même. `==` aurait été une comparaison, et aurait laissé `x` intact.
-
-**3. A.** Python ne connaît pas `++`.
-**Pourquoi :** le langage ne prévoit pas cette syntaxe d'incrémentation, héritée d'autres langages. `x += 1` fait exactement le travail attendu, et `x = x + 1` est la forme équivalente que tout le monde comprend.
-
-**4. C.** `is` compare l'identité des objets, donc leur adresse en mémoire.
-**Pourquoi :** `==` compare le contenu, `is` compare l'objet. La confusion entre les deux est une source classique de bugs, d'autant qu'elle donne parfois le bon résultat par hasard.
-
-**5.** Attendu : `x / y` est la division (résultat à virgule), `x // y` la division entière (combien de fois 5 entre dans 29), `x % y` le reste. Usage concret du modulo : tester la parité (`x % 2 == 0` pour un nombre pair), numéroter des places par rangées de 5, faire tourner un cycle de couleurs.
-**Pourquoi :** ces trois écritures se lisent sur une seule division euclidienne, et le modulo est celui qui sert le plus souvent dès qu'on doit regrouper, alterner ou tester une divisibilité.
-
-</details>
 
 ---
 

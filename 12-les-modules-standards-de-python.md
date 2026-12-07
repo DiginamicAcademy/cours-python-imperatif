@@ -2,19 +2,13 @@
 
 # 12 - Les modules standards de Python
 
-> Vous avez déjà appelé `math.sqrt()` et `input()` sans jamais écrire ces
-> fonctions. Elles vivent dans des **modules** : des fichiers Python que l'on
-> importe au lieu de les réécrire. Ce chapitre ouvre la bibliothèque livrée avec
-> Python — celle qu'on télécharge jamais, mais qu'on oublie souvent d'aller
-> regarder.
-
-**Durée :** ≈ 30 min (lecture ≈ 15 min + atelier 11 min + réflexion 4 min) · + 8 min facultatif · **Prérequis :** [Les opérateurs mathématiques](09-les-operateurs-mathematiques.md) (pour `import math`), [Les structures conditionnelles](11-les-structures-conditionnelles.md)
-
-> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
-
----
-
 ## Objectifs
+
+Vous avez déjà appelé `math.sqrt()` et `input()` sans jamais écrire ces
+fonctions. Elles vivent dans des **modules** : des fichiers Python que l'on
+importe au lieu de les réécrire. Ce chapitre ouvre la bibliothèque livrée avec
+Python — celle qu'on télécharge jamais, mais qu'on oublie souvent d'aller
+regarder.
 
 À l'issue de ce chapitre, vous serez capable de :
 
@@ -22,6 +16,8 @@
 - **Importer** un module de plusieurs façons et **choisir** la bonne.
 - **Manipuler** l'arborescence et les fichiers avec `os` puis `pathlib`.
 - **Explorer** un module inconnu avec `dir()`, et **créer** son propre module.
+
+> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ---
 
@@ -320,66 +316,6 @@ Les fichiers de préparation portent l'extension `.xyz` pour l'un d'eux : il do
 - `pathlib.Path` remplace avantageusement `os.path` : un chemin est un objet, pas une chaîne, et `/` construit les chemins sur tous les systèmes.
 - `dir()` liste ce qu'un module contient, `help()` documente une fonction précise.
 - Un simple `.py` devient un module importable — à condition de ne pas lui donner le nom d'un module standard.
-
----
-
-## 🧠 Vérifiez vos acquis
-
-*Formatif, jamais noté. Répondez sans relire le chapitre. Les réponses se déplient juste après le séparateur : ce qui compte est de repérer où vous vacillez, pas de faire 5 sur 5.*
-
-**1.** Quelle écriture importer est considérée comme la meilleure pratique dans ce cours ?
-
-- A. `from random import *`, car elle évite d'écrire le nom du module à chaque ligne
-- B. `from random import randint`, car une fonction importée seule est plus légère à charger
-- C. `import random`, puis `random.randint()`, car l'appel dit d'où vient la fonction
-- D. `import random as r`, car un nom court se retient mieux dans un long fichier
-
-**2.** Que risque-t-on à nommer son propre fichier `random.py` ?
-
-- A. Rien tant qu'on n'importe pas ce module dans le même projet
-- B. Que son fichier soit importé à la place du module standard, et que `randint` disparaisse
-- C. Que Python refuse le fichier au moment de l'exécution, avec une erreur de syntaxe
-- D. Que les deux modules coexistent et que Python tire au sort celui qui répond à l'appel
-
-**3.** Pourquoi préférer `Path.home() / "Documents" / "doc.txt"` à `"C:\\Users\\you\\Documents\\doc.txt"` ?
-
-- A. Parce que le premier s'adapte au système et à l'utilisateur qui exécute le script
-- B. Parce que le second est illisible par Python, qui n'accepte que des chemins relatifs
-- C. Parce que le premier crée automatiquement tous les dossiers qui manquent sur le trajet
-- D. Parce que le second ne fonctionne que si le fichier a déjà été ouvert une fois
-
-**4.** À quoi sert la fonction `dir()` ?
-
-- A. À créer un dossier portant le nom passé en argument
-- B. À lister les noms disponibles dans un module ou un objet
-- C. À afficher le code source complet d'une fonction importée
-- D. À renommer un module importé sous un nom plus court
-
-**5.** *Question ouverte (2-3 lignes).* Vous devez écrire un programme qui crée un dossier de rapport, y dépose un fichier, puis lit ce fichier. Citez deux raisons pour lesquelles `pathlib` est plus confortable qu'une chaîne de caractères que l'on assemble avec `+`.
-
----
-
-<details>
-<summary>Vérifier ses réponses</summary>
-
-### Réponses
-
-**1. C.** L'explicite bat l'implicite : `random.randint()` dit d'où vient la fonction.
-**Pourquoi :** c'est le Zen of Python. En plus, une fonction importée directement dans l'espace de noms peut être écrasée par une variable du même nom, et `import *` rend le fichier illisible : on ne sait plus quel module fournit quoi.
-
-**2. B.** Votre fichier gagne la compétition.
-**Pourquoi :** Python cherche les modules dans le dossier courant avant les modules standard. `import random` chargerait alors votre fichier, et l'erreur se manifesterait bien loin de sa cause — d'où la règle de nommage.
-
-**3. A.** Le chemin se construit selon le système et l'utilisateur.
-**Pourquoi :** `Path.home()` renvoie le dossier personnel de **celui qui lance le script**, et l'opérateur `/` place le bon séparateur. Un chemin en dur ne fonctionne que sur la machine où il a été écrit — piège classique d'un exercice rendu sur un autre poste. En revanche, non : `pathlib` ne crée pas les dossiers manquants, c'est `mkdir()` qui le fait.
-
-**4. B.** `dir()` dresse la liste des noms accessibles.
-**Pourquoi :** c'est le premier réflexe face à un module inconnu, suivi de `help()` sur le nom qui semble correspondre au besoin. Les noms entourés d'underscores sont internes et ne s'appellent pas.
-
-**5.** Attendu, deux raisons parmi : les segments se joignent avec `/` au lieu d'assembler des séparateurs à la main (et le bon séparateur est choisi selon le système) ; l'objet expose déjà ce dont on a besoin (`name`, `suffix`, `parent`) sans découper une chaîne ; les opérations sur le fichier sont des méthodes de l'objet (`touch()`, `write_text()`, `read_text()`, `unlink()`) ; un objet ne se casse pas silencieusement en deux comme une chaîne mal coupée.
-**Pourquoi :** `os.path` manipule des chaînes et empile les fonctions (`os.path.join`, `os.path.exists`, `os.path.basename`) ; `pathlib` rassemble tout cela sur un seul objet, ce qui est plus lisible et plus court.
-
-</details>
 
 ---
 

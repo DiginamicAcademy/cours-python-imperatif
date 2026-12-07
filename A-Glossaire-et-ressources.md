@@ -110,7 +110,6 @@ c'est là qu'il est manipulé, pas ici.
 ## Dans ce cours
 
 - La plupart des chapitres proposent un ou plusieurs exercices, avec leur correction à déplier juste après : ils servent à s'exercer, pas à être notés.
-- Chaque chapitre se referme par « Vérifiez vos acquis » : cinq questions dont les réponses expliquent le pourquoi.
 - Le travail pratique de fin de parcours mobilise tout le cours sur un seul livrable ; son énoncé et ses données sont fournis dans le dossier `tp/` du dépôt.
 - Les deux références qui resservent vraiment : la [documentation officielle](https://docs.python.org/3.11/), citée plus haut, et les chapitres eux-mêmes — ils renvoient à la documentation plutôt que de recopier une liste de méthodes.
 

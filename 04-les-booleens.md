@@ -2,17 +2,11 @@
 
 # 04 - Les booléens
 
-> Une valeur qui ne peut être que vraie ou fausse semble trop simple pour être
-> utile. En réalité, tout le programme en dépend : ce sont les booléens qui
-> décident, et ils se cachent dans des endroits surprenants.
-
-**Durée :** ≈ 10 min (lecture ≈ 7 min + réflexion) · **Prérequis :** [Les variables](01-les-variables.md), [Les nombres](03-les-nombres.md)
-
-> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
-
----
-
 ## Objectifs
+
+Une valeur qui ne peut être que vraie ou fausse semble trop simple pour être
+utile. En réalité, tout le programme en dépend : ce sont les booléens qui
+décident, et ils se cachent dans des endroits surprenants.
 
 À l'issue de ce chapitre, vous serez capable de :
 
@@ -20,6 +14,8 @@
 - **Expliquer** pourquoi `bool` est une sous-classe de `int` et ce que ça implique.
 - **Utiliser** la fonction `bool()` pour déterminer la « véracité » d'une valeur.
 - **Retenir** quelles valeurs sont considérées fausses dans chaque type.
+
+> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ---
 
@@ -110,66 +106,6 @@ façon.
 - `bool(valeur)` répond vrai ou faux : **le vide et le zéro sont faux**, tout le
   reste est vrai.
 - `bool([0])` est `True` : c'est le **contenant** qui est jugé, pas le contenu.
-
----
-
-## 🧠 Vérifiez vos acquis
-
-*Formatif, jamais noté. Répondez sans relire le chapitre. Les réponses se déplient juste après le séparateur : ce qui compte est de repérer où vous vacillez, pas de faire 5 sur 5.*
-
-**1.** Quelles sont les valeurs booléennes de Python ?
-
-- A. `True` et `False`, avec une majuscule initiale, toutes deux réservées au langage
-- B. `true` et `false`, en minuscules, comme dans la plupart des langages dérivés du C
-- C. `vrai` et `faux`, puisque l'interpréteur accepte les mots français
-- D. `1` et `0` uniquement, le type booléen n'existant pas en Python
-
-**2.** Ce que `issubclass(bool, int)` renvoie nous apprend que :
-
-- A. Tout entier est aussi un booléen, et peut donc servir de drapeau vrai ou faux
-- B. Le type booléen hérite du type entier, `True` valant 1 et `False` valant 0
-- C. Les booléens et les entiers sont deux types sans aucun rapport entre eux
-- D. Le type booléen est plus vaste que le type entier, puisqu'il accepte ses valeurs
-
-**3.** Que vaut `True + 3` ?
-
-- A. Une erreur, puisque l'on n'additionne pas un booléen avec un entier
-- B. `4`, grâce au transtypage implicite qui lit `True` comme l'entier 1
-- C. `True3`, le résultat étant alors une chaîne de caractères
-- D. `3`, le booléen étant ignoré dans une addition avec un entier
-
-**4.** Parmi ces valeurs, laquelle est considérée **vraie** par `bool()` ?
-
-- A. `""`, puisqu'une chaîne existe même sans contenu
-- B. `[0]`, puisque la liste n'est pas vide
-- C. `0`, puisque zéro est un nombre à part entière
-- D. `{}`, puisque le dictionnaire est bien un conteneur
-
-**5.** *Question ouverte (2-3 lignes).* Vous lisez une réponse au clavier (chapitre 07) et vous voulez savoir si l'utilisateur a réellement tapé quelque chose. Sans condition encore vue, quelle fonction vous renseigne, et que renvoie-t-elle sur une entrée vide ?
-
----
-
-<details>
-<summary>Vérifier ses réponses</summary>
-
-### Réponses
-
-**1. A.** Seuls `True` et `False`, majuscule comprise, sont des booléens ; ce sont d'ailleurs des mots réservés.
-**Pourquoi :** le chapitre signale explicitement l'écriture, car les minuscules — réflexe venu d'autres langages — soulèvent une erreur.
-
-**2. B.** `bool` hérite de `int` : c'est le sens de `issubclass(bool, int)`, qui renvoie `True`.
-**Pourquoi :** la conséquence directe est que `True` équivaut à `1` et `False` à `0`. L'inverse serait faux : tous les entiers ne sont pas des booléens.
-
-**3. B.** `True` devient `1` et l'addition donne `4`.
-**Pourquoi :** le chapitre donne cet exemple exact pour illustrer le transtypage implicite, et annonce qu'on réutilisera cette propriété en comptant des valeurs vraies.
-
-**4. B.** `[0]` est une liste non vide, donc vraie ; le `0` qu'elle contient n'est pas jugé.
-**Pourquoi :** la table du chapitre oppose précisément `bool([])` faux et `bool([0])` vrai, et c'est l'exception piège à retenir.
-
-**5.** Attendu : la fonction `bool()`, qui renvoie `False` sur une chaîne vide — donc sur une entrée où l'utilisateur n'a rien tapé — et `True` dès qu'un caractère est présent.
-**Pourquoi :** c'est la règle du chapitre (le vide et le zéro sont faux) appliquée au cas concret d'une saisie clavier, que nous formaliserons avec les conditions au chapitre 11.
-
-</details>
 
 ---
 

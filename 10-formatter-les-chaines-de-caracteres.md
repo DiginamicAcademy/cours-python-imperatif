@@ -2,19 +2,13 @@
 
 # 10 - Formatter les chaînes de caractères
 
-> Afficher `"Résultat : 42"` ne se fait pas de la même main qu'afficher
-> `"Résultat : " + str(42)`. Le premier écrit un **modèle** où la valeur vient se
-> glisser ; le second empile des morceaux et compte sur vous pour les bonnes
-> conversions. Ce chapitre présente les cinq façons de faire, de la plus utilisée
-> à la plus artisanale.
-
-**Durée :** ≈ 30 min (lecture ≈ 14 min + atelier 10 min + réflexion 6 min) · **Prérequis :** [Les méthodes de chaînes de caractères](08-les-methodes-de-chaines-de-caracteres.md), [Les opérateurs mathématiques](09-les-operateurs-mathematiques.md)
-
-> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
-
----
-
 ## Objectifs
+
+Afficher `"Résultat : 42"` ne se fait pas de la même main qu'afficher
+`"Résultat : " + str(42)`. Le premier écrit un **modèle** où la valeur vient se
+glisser ; le second empile des morceaux et compte sur vous pour les bonnes
+conversions. Ce chapitre présente les cinq façons de faire, de la plus utilisée
+à la plus artisanale.
 
 À l'issue de ce chapitre, vous serez capable de :
 
@@ -22,6 +16,8 @@
 - **Réutiliser** une chaîne préparée grâce à la méthode `format()`.
 - **Formater** une valeur : combler avec des zéros, écrire une date, tronquer.
 - **Reconnaître** les écritures plus anciennes (`%` et `+`) et dire quand elles restent utiles.
+
+> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ---
 
@@ -251,66 +247,6 @@ Trois mécanismes du chapitre sont mobilisés d'un coup :
 - Un formatage s'écrit après un deux-points : `:04d` pour combler, `:%d/%m/%Y` pour une date, `:.35` pour tronquer.
 - `%` et `+` restent à reconnaître : la première est héritée du C, la seconde oblige à convertir chaque valeur avec `str()`.
 - Une chaîne est immuable : `capitalize()` et les options de formatage produisent une **nouvelle** chaîne.
-
----
-
-## 🧠 Vérifiez vos acquis
-
-*Formatif, jamais noté. Répondez sans relire le chapitre. Les réponses se déplient juste après le séparateur : ce qui compte est de repérer où vous vacillez, pas de faire 5 sur 5.*
-
-**1.** Quelle écriture permet de remplir un modèle de chaîne alors que les variables n'existent pas encore ?
-
-- A. Une f-string, car elle évalue l'expression entre accolades au moment où on le lui demande
-- B. `"Bonjour {prenom}".format(prenom=value)`, car le modèle est écrit séparément des valeurs
-- C. La concaténation avec `+`, car elle n'a besoin d'aucune variable pour fonctionner
-- D. L'opérateur `%`, car il attend que la variable soit définie après la chaîne
-
-**2.** Que doit-on écrire pour que la valeur `123` s'affiche avec quatre chiffres, complétée de zéros ?
-
-- A. `{x:04d}`
-- B. `{x:4}`
-- C. `{x:.4}`
-- D. `{x:%4d}`
-
-**3.** Dans `f"a={a} et b={b} et total={a + b}"`, que se passe-t-il ?
-
-- A. Une erreur : seules des variables seules ont le droit d'apparaître entre accolades
-- B. L'expression est évaluée puis insérée, comme n'importe quelle valeur
-- C. Le texte `{a + b}` est affiché tel quel, car Python n'évalue jamais rien dans une chaîne
-- D. Python convertit toute la chaîne en nombre avant d'afficher le résultat de l'addition
-
-**4.** Pourquoi `"Résultat : " + 42` pose-t-il problème, alors que `f"Résultat : {42}"` ne le pose pas ?
-
-- A. Parce que `+` additionne des valeurs de même nature et refuse un texte avec un nombre, là où la f-string convertit la valeur
-- B. Parce que la f-string est plus récente que l'opérateur `+` et corrige ce défaut de Python
-- C. Parce que le nombre doit d'abord être rangé dans une variable pour apparaître dans une chaîne
-- D. Parce que `+` ne sert qu'à additionner deux nombres et ne fonctionne jamais sur du texte
-
-**5.** *Question ouverte (2-3 lignes).* Vous devez écrire le code de facture sur 5 chiffres (`00042`) et tronquer la désignation à 40 caractères. Écrivez la ligne qui fait les deux, et dites ce qui aurait été nécessaire avec la méthode `%`.
-
----
-
-<details>
-<summary>Vérifier ses réponses</summary>
-
-### Réponses
-
-**1. B.** `format()` sépare le modèle du moment où on le remplit.
-**Pourquoi :** une f-string a besoin des variables **au moment où elle s'écrit** ; `%` et `+` sont dans le même cas. C'est tout l'intérêt de `"…{prenom}…".format(...)` : le modèle peut être stocké, chargé depuis un fichier, puis rempli plus tard.
-
-**2. A.** `0` = compléter avec des zéros, `4` = au moins 4 chiffres, `d` = entier décimal.
-**Pourquoi :** `:.4` tronque une chaîne à 4 caractères, `{x:4}` aligne sans combler de zéros, et `%4d` appartient à l'ancienne syntaxe `%`. Le code de formatage suit toujours le deux-points.
-
-**3. B.** Entre accolades, on met une expression.
-**Pourquoi :** Python évalue `a + b` puis insère le résultat. C'est ce qui évite d'écrire une variable intermédiaire pour un calcul d'affichage aussi simple.
-
-**4. A.** `+` est strict sur les types.
-**Pourquoi :** il faut écrire `"Résultat : " + str(42)` pour que ça passe — et oublier un `str()` est l'erreur classique de cette écriture. La f-string appelle la conversion de représentation à votre place.
-
-**5.** Attendu, par exemple : `print(f"{reference:05d} - {designation:.40}")`. Avec `%`, il aurait fallu `%05d` pour le nombre, et `%s` suivi d'une troncature faite à la main (ou d'un slice `designation[:40]`), car `%` ne gère pas la coupure d'une chaîne par simple longueur de cette façon.
-**Pourquoi :** les deux besoins relèvent du même mécanisme — le code de formatage placé après le deux-points — et l'ancienne syntaxe ne couvre pas la troncature aussi directement.
-
-</details>
 
 ---
 

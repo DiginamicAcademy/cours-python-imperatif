@@ -2,23 +2,19 @@
 
 # 18 - Les sets
 
-> Un set répond à une question très concrète : « qu'est-ce que j'ai, enlevant les
-> doublons ? ». Ni ordre, ni répétition : juste une collection de valeurs
-> différentes, et des opérations pour les comparer entre elles.
-
-**Durée :** ≈ 15 min (lecture ≈ 7 min + atelier 7 min + réflexion) · **Prérequis :** [Les listes](14-les-listes.md)
-
-> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
-
----
-
 ## Objectifs
+
+Un set répond à une question très concrète : « qu'est-ce que j'ai, enlevant les
+doublons ? ». Ni ordre, ni répétition : juste une collection de valeurs
+différentes, et des opérations pour les comparer entre elles.
 
 À l'issue de ce chapitre, vous serez capable de :
 
 - **Décrire** un set et les deux propriétés qui le distinguent d'une liste.
 - **Convertir** une collection en set pour éliminer ses doublons.
 - **Comparer** deux sets avec `difference()`, `intersection()` et `union()`.
+
+> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ---
 
@@ -152,66 +148,6 @@ Deux particularités de ce jeu de données méritent un arrêt : `True` et `1` 
 - Les collections (listes, dictionnaires, autres sets) ne peuvent pas être membres d'un set : seules les données primitives y entrent.
 - `difference()`, `intersection()` et `union()` comparent des sets entre eux et retournent un nouveau set.
 - L'ordre d'affichage d'un set n'étant pas garanti, on ne s'appuie jamais dessus pour relire un résultat.
-
----
-
-## 🧠 Vérifiez vos acquis
-
-*Formatif, jamais noté. Répondez sans relire le chapitre. Les réponses se déplient juste après le séparateur : ce qui compte est de repérer où vous vacillez, pas de faire 5 sur 5.*
-
-**1.** On exécute `print({1, 2, 3, 1})`. Que s'affiche-t-il ?
-
-- A. `{1, 2, 3, 1}`, l'ordre d'écriture étant toujours préservé dans une collection Python
-- B. `{1, 2, 3}`, les valeurs identiques étant interdites dans un set
-- C. `{1}`, la première valeur servant de référence et les suivantes étant ignorées
-- D. Une erreur, la répétition d'une valeur étant refusée à l'écriture d'un set
-
-**2.** Pourquoi convertit-on une liste en set avec `set(my_list)` ?
-
-- A. Pour obtenir la même collection débarrassée de ses doublons
-- B. Pour classer les éléments de la liste par ordre croissant avant de les afficher
-- C. Pour rendre la liste modifiable, le set autorisant l'ajout d'éléments
-- D. Pour pouvoir y ranger des listes et des dictionnaires en plus des valeurs simples
-
-**3.** `set_1 = {'a', 'b', 'c', 'd', 'e', 'f'}`, `set_2 = {'d', 'e'}`, `set_3 = {'c', 'd'}`. Que retourne `set_1.difference(set_2, set_3)` ?
-
-- A. `{'d'}`, l'unique valeur que partagent les trois sets
-- B. `{'a', 'b', 'f'}`, c'est-à-dire les éléments de `set_1` restants une fois retirés ceux des deux autres
-- C. `{'c', 'd', 'e'}`, la réunion des éléments que `set_2` et `set_3` ont en commun
-- D. `{'a', 'b', 'c', 'd', 'e', 'f'}`, la différence laissant passer la totalité du premier set
-
-**4.** Avec `set_1 = {"banane", "kaki", "pomme", "poire"}` et `set_2 = {"pomme", "orange", "rhubarbe"}`, combien de valeurs contient `set_1.union(set_2)` ?
-
-- A. 4, la méthode retournant le set qui contient le plus d'éléments
-- B. 6, chaque valeur n'étant présente qu'une seule fois dans la réunion
-- C. 7, les deux sets étant mis bout à bout avec leurs doublons
-- D. 1, seule la valeur commune aux deux sets étant conservée
-
-**5.** *Question ouverte (2-3 lignes).* Vous relevez les prénoms saisis dans un formulaire d'inscription et voulez savoir combien de personnes différentes se sont inscrites. Pourquoi le set est-il le bon outil, et quelle limite devez-vous garder en tête sur l'affichage du résultat ?
-
----
-
-<details>
-<summary>Vérifier ses réponses</summary>
-
-### Réponses
-
-**1. B.** Le doublon est éliminé à la création : le set n'en garde qu'une occurrence.
-**Pourquoi :** « les valeurs identiques y sont interdites » est la grande force du set, et c'est ce qui permet de purger une collection d'un seul coup.
-
-**2. A.** La conversion en set retire les doublons, puis on peut reconvertir le résultat si besoin.
-**Pourquoi :** le chapitre l'illustre avec `my_list = [1, 2, 3, 1]` qui devient `{1, 2, 3}`. Attention : un set reste non ordonné et n'accepte pas les collections en son sein.
-
-**3. B.** `difference()` retire du set devant le point tous les éléments passés en paramètres, ici ceux de `set_2` et de `set_3`.
-**Pourquoi :** `'c'`, `'d'` et `'e'` disparaissent, il reste `{'a', 'b', 'f'}` ; la méthode peut encaisser plusieurs sets dans les parenthèses.
-
-**4. B.** La réunion réunit les deux collections **sans doublons** : 4 + 4 éléments, moins `pomme` compté une seule fois.
-**Pourquoi :** c'est la définition de `union()`, illustrée par les fruits où `pomme` apparaît dans les deux sets.
-
-**5.** Attendu : on place les prénoms dans un set, qui efface les doublons, puis on compte avec `len()` ; la limite est que le set n'est pas ordonné, donc l'affichage ne retrouve pas l'ordre de saisie et peut varier.
-**Pourquoi :** le set n'est pas ordonné et refuse les valeurs identiques — exactement ce qu'il faut pour dénombrer des inscrits distincts, mais pas pour rejouer l'ordre d'arrivée.
-
-</details>
 
 ---
 

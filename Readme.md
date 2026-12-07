@@ -116,7 +116,7 @@ La première journée pose les données et la logique : types, chaînes, nombre
 ## Organisation du support
 
 - **Les chapitres sont à la racine du dépôt, dans l'ordre de lecture.** Chacun s'appuie sur la base laissée par le précédent : les suivre dans l'ordre est ce qui fait que rien ne manque.
-- **Chaque chapitre suit la même trame** : objectifs, le cours lui-même avec ses ateliers, « Points clés », puis « Vérifiez vos acquis ». Les exercices portent un titre « Exercice N — … » et leur correction se déplie juste en dessous (« Voir la correction ») : ils sont là pour s'entraîner, pas pour être notés.
+- **Chaque chapitre suit la même trame** : objectifs, le cours lui-même avec ses ateliers, puis « Points clés ». Les exercices portent un titre « Exercice N — … » et leur correction se déplie juste en dessous (« Voir la correction ») : ils sont là pour s'entraîner, pas pour être notés.
 - **Le dossier `tp/`** garde le TP de fin de cours : [l'énoncé](tp/TP-01-analyse-donnees.md), les données dans `tp/data/` (`titanic_survival.csv`), et le [corpus de citations hors-ligne](tp/citations-hors-ligne/README.md) qui remplace le service en ligne quand le réseau manque. Son [mode d'emploi](tp/README.md) dit quoi rendre et depuis quel dossier travailler.
 - **Le glossaire** [A - Glossaire et ressources](A-Glossaire-et-ressources.md) rassemble sigles, termes et documentation officielle. Chaque terme y est renvoyé au chapitre où on le manipule.
 - **Le support PDF est reconstitué automatiquement** à chaque version du dépôt, à partir de ce Readme et des chapitres, dans le même ordre que le sommaire : c'est la release qui porte le document à imprimer.

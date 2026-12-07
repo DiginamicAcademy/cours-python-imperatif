@@ -2,18 +2,12 @@
 
 # 15 - Les tuples
 
-> Une liste qui refuse qu'on la modifie, cela paraît inutile. C'est au contraire
-> la structure la plus sûre du langage : impossible d'ajouter, d'oublier, de
-> trier de travers. Et Python la récompense — un tuple va plus vite qu'une liste à
-> contenu identique.
-
-**Durée :** ≈ 20 min (lecture ≈ 8 min + atelier 8 min + réflexion 4 min) · + 6 min facultatif · **Prérequis :** [Les listes](14-les-listes.md), [Les objets muables et immuables](13-les-objets-muables-et-immuables.md)
-
-> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
-
----
-
 ## Objectifs
+
+Une liste qui refuse qu'on la modifie, cela paraît inutile. C'est au contraire
+la structure la plus sûre du langage : impossible d'ajouter, d'oublier, de
+trier de travers. Et Python la récompense — un tuple va plus vite qu'une liste à
+contenu identique.
 
 À l'issue de ce chapitre, vous serez capable de :
 
@@ -21,6 +15,8 @@
 - **Convertir** une liste en tuple et un tuple en liste.
 - **Distinguer** le tuple, immuable, des objets muables qu'il contient.
 - **Choisir** entre liste et tuple selon la taille de la collection et les opérations prévues.
+
+> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ---
 
@@ -215,66 +211,6 @@ Ce que l'on vérifie alors, et qui est stable, c'est l'affirmation du chapitre 
 - L'immuabilité porte sur les **références** du tuple : une liste qu'il contient reste modifiable.
 - Moins de méthodes, mais de meilleures performances : le tuple est le choix par défaut quand la taille est connue.
 - `TypeError: 'tuple' object does not support item assignment` = on a essayé d'écrire dans un tuple.
-
----
-
-## 🧠 Vérifiez vos acquis
-
-*Formatif, jamais noté. Répondez sans relire le chapitre. Les réponses se déplient juste après le séparateur : ce qui compte est de repérer où vous vacillez, pas de faire 5 sur 5.*
-
-**1.** Quelle ligne lève une erreur ?
-
-- A. `point = (3, 4)` puis `print(point[1])`
-- B. `point = (3, 4)` puis `point = (5, 6)`
-- C. `point = (3, 4)` puis `point[1] = 9`
-- D. `point = (3, 4)` puis `autre = tuple(list(point))`
-
-**2.** Un tuple contient une liste. Que se passe-t-il si l'on modifie cette liste ?
-
-- A. Rien : l'immuabilité du tuple protège tout ce qu'il contient
-- B. Le tuple se convertit automatiquement en liste pour permettre l'opération
-- C. La modification réussit : le tuple reste immuable, c'est la liste hébergée qui change
-- D. Python remplace l'ancienne liste par la nouvelle, ce qui casse l'immuabilité du tuple
-
-**3.** Pourquoi écrire `mon_tuple = (1, 2, 3)` plutôt que `mon_tuple = 1, 2, 3` ?
-
-- A. Parce que sans parenthèses, Python crée trois variables distinctes et non un tuple
-- B. Parce que les parenthèses sont optionnelles mais rendent l'intention lisible à la relecture
-- C. Parce que les parenthèses sont obligatoires et la seconde écriture est une erreur
-- D. Parce que les parenthèses améliorent les performances à la création du tuple
-
-**4.** Vous stockez les quatre composantes d'une couleur RGBa et ne les modifierez jamais. Pourquoi le tuple plutôt que la liste ?
-
-- A. Parce qu'il est plus rapide, plus léger, et qu'une écriture par erreur devient impossible
-- B. Parce qu'une liste ne peut pas contenir quatre éléments de type entier
-- C. Parce qu'un tuple autorise des méthodes de tri que la liste n'a pas
-- D. Parce qu'un tuple peut être affiché alors qu'une liste doit être convertie
-
-**5.** *Question ouverte (2-3 lignes).* Vous recevez un tuple de notes et devez en retrancher la plus basse, donc modifier le contenu. Décrivez les trois étapes, sans jamais écrire dans le tuple.
-
----
-
-<details>
-<summary>Vérifier ses réponses</summary>
-
-### Réponses
-
-**1. C.** Écrire dans un tuple est interdit.
-**Pourquoi :** `point[1] = 9` demande le remplacement d'une référence, ce qu'un tuple refuse. En revanche, lire (`point[1]`) est libre, et **réaffecter la variable** à un autre tuple (réponse B) ne modifie rien : c'est une nouvelle liaison, pas une modification de l'objet.
-
-**2. C.** La liste modifiable reste modifiable.
-**Pourquoi :** c'est l'exemple `mon_tuple_mix[3][0] = 42` du chapitre. Le tuple garantit ses références, pas le contenu des objets muables qu'il pointe. À retenir, car cette nuance explique des comportements qui semblent d'abord illogiques.
-
-**3. B.** Les parenthèses sont optionnelles, mais fortement conseillées.
-**Pourquoi :** la seconde écriture produit bien un tuple — mais à la relecture, rien ne le dit. Dans une affectation multiple, l'absence de parenthèses devient même source de confusion de sens.
-
-**4. A.** Taille connue, aucune modification prévue : le tuple gagne sur les trois plans.
-**Pourquoi :** performances et mémoire sont l'argument du chapitre ; la sûreté vient avec. Un `couleur[3] = 0` oublié se signalera de lui-même par une erreur, au lieu de passer inaperçu dans une liste.
-
-**5.** Attendu : `notes_liste = list(notes)` pour convertir en liste ; on repère la plus basse — par exemple avec `notes_liste.sort()`, qui la place en index 0 (chapitre des listes) — puis `notes_liste.remove(notes_liste[0])` ; enfin `resultat = tuple(notes_liste)` si la valeur finale doit être un tuple.
-**Pourquoi :** c'est le détour enseigné à l'exercice 1 : on ne lutte pas contre l'immuabilité, on la contourne par une conversion aller-retour. Une variante équivalente — reconstruire un tuple par compréhension en excluant le minimum — est également juste, puisqu'elle ne touche pas le tuple d'origine.
-
-</details>
 
 ---
 

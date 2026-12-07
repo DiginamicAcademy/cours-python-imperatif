@@ -2,24 +2,20 @@
 
 # 00.2 - Introduction à Python
 
-> Avant d'écrire la première ligne, savoir ce qu'on manipule : un langage
-> interprété, lu par un humain avant de l'être par la machine. Ce chapitre ne
-> contient aucun exercice : lisez-le, et installez votre poste de travail dans le
-> chapitre suivant.
-
-**Durée :** ≈ 10 min (lecture) · **Prérequis :** aucun
-
-> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
-
----
-
 ## Objectifs
+
+Avant d'écrire la première ligne, savoir ce qu'on manipule : un langage
+interprété, lu par un humain avant de l'être par la machine. Ce chapitre ne
+contient aucun exercice : lisez-le, et installez votre poste de travail dans le
+chapitre suivant.
 
 À l'issue de ce chapitre, vous serez capable de :
 
 - **Expliquer** ce que signifie « langage interprété » et ce qui le distingue d'un langage compilé.
 - **Citer** les atouts de Python qui en font un langage adapté aux débutants.
 - **Situer** les domaines d'utilisation de Python et les bibliothèques associées.
+
+> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ---
 
@@ -90,66 +86,6 @@ jeu de données réel. Il est noté, son corrigé n'est donc pas publié avec le
 - Il est **polyvalent** et **multiplateforme**, avec un écosystème de bibliothèques très riche.
 - Son essai récent vient surtout de la donnée et de l'IA, mais son usage courant reste le script et l'automatisation.
 - Le programme de ces deux jours : les briques impératives universelles, puis les réflexes de professionnalisation.
-
----
-
-## 🧠 Vérifiez vos acquis
-
-*Formatif, jamais noté. Répondez sans relire le chapitre. Les réponses se déplient juste après le séparateur : ce qui compte est de repérer où vous vacillez, pas de faire 5 sur 5.*
-
-**1.** Que signifie « Python est un langage interprété » ?
-
-- A. Que le code source est traduit une seule fois en code machine avant d'être exécuté
-- B. Que le code source est exécuté ligne par ligne par un interpréteur, sans phase de traduction préalable
-- C. Que le code doit être relu par un humain avant d'être confié à la machine
-- D. Que le code est exécuté uniquement dans le navigateur internet de l'utilisateur
-
-**2.** Pourquoi la syntaxe de Python est-elle jugée favorable aux débutants ?
-
-- A. Parce qu'elle est claire et lisible, ce qui limite le temps passé à déchiffrer ce qui est écrit
-- B. Parce qu'elle interdit d'écrire du code erroné, donc décourage la débroussaille
-- C. Parce qu'elle impose un seul fichier pour tout le programme du débutant
-- D. Parce qu'elle est identique à celle du langage C, que la plupart connaissent déjà
-
-**3.** Quelle bibliothèque est associée au développement web dans le chapitre ?
-
-- A. NumPy
-- B. TensorFlow
-- C. Django
-- D. Python Enhancement Proposal
-
-**4.** Quel est le compromis assumé de l'interprétation ?
-
-- A. Une exécution généralement moins rapide, contre un confort d'écriture et de débuggage supérieur
-- B. Une exécution plus rapide, contre une communauté beaucoup plus réduite
-- C. Un programme réservé à Windows, contre une syntaxe plus courte
-- D. Une obligation de compiler avant chaque exécution, contre un code mieux vérifié
-
-**5.** *Question ouverte (2-3 lignes).* Citez un domaine d'utilisation de Python et expliquez, avec vos mots, ce que l'expression « langage multiplateforme » change pour une équipe qui travaille sur des postes variés.
-
----
-
-<details>
-<summary>Vérifier ses réponses</summary>
-
-### Réponses
-
-**1. B.** Interprété veut dire exécution ligne par ligne par un interpréteur, sans phase de traduction en code machine avant le lancement.
-**Pourquoi :** c'est précisément ce qui oppose Python d'un langage compilé, et ce qui permet de lancer un fichier `.py` tel quel.
-
-**2. A.** C'est la lisibilité de la syntaxe, proche de l'anglais, qui rend Python accessible à qui apprend à programmer.
-**Pourquoi :** le chapitre range la syntaxe lisible en premier des atouts de Python ; elle ne rend pas le code correct pour autant, elle rend le code lisible.
-
-**3. C.** Django est la bibliothèque de développement web citée ; NumPy relève du calcul, TensorFlow de l'apprentissage automatique.
-**Pourquoi :** le chapitre associe explicitement une bibliothèque à un domaine, et **PEP** (**Python Enhancement Proposal**) désigne les documents de référence du langage, pas une bibliothèque.
-
-**4. A.** Un programme interprété s'exécute généralement moins vite qu'un programme compilé : c'est le prix d'un confort d'écriture et d'erreur parlante.
-**Pourquoi :** le chapitre conclut que pour l'immense majorité des scripts, la différence est imperceptible face au temps gagné à écrire le code.
-
-**5.** Attendu : un domaine parmi le développement web, l'analyse de données, l'automatisation de tâches ou l'IA ; et pour le multiplateforme, l'idée qu'un même code s'exécute sur Windows, macOS et Linux, donc sans réécriture ni système imposé selon les postes.
-**Pourquoi :** la polyvalence et la portabilité sont deux des atouts listés par le chapitre, et ce sont celles qui comptent le plus dans une entreprise équipée de postes hétérogènes.
-
-</details>
 
 ---
 

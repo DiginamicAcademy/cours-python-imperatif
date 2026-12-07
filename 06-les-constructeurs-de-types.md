@@ -2,16 +2,10 @@
 
 # 06 - Les constructeurs de types
 
-> Écrire `12`, c'est déjà fabriquer un objet de type `int`. Voir les types comme
-> des fabriques d'objets, c'est se donner le moyen de les converter sans deviner.
-
-**Durée :** ≈ 15 min (lecture ≈ 8 min + atelier ≈ 7 min) · **Prérequis :** [Les variables](01-les-variables.md), [Les booléens](04-les-booleens.md)
-
-> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
-
----
-
 ## Objectifs
+
+Écrire `12`, c'est déjà fabriquer un objet de type `int`. Voir les types comme
+des fabriques d'objets, c'est se donner le moyen de les converter sans deviner.
 
 À l'issue de ce chapitre, vous serez capable de :
 
@@ -20,6 +14,8 @@
 - **Converter** une valeur d'un type à un autre avec `str()`, `int()`, `float()`, `bool()`.
 - **Prévoir** qu'une conversion peut échouer, et lire le message d'erreur.
 - **Consulter** le type d'une valeur avec `type()`.
+
+> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ---
 
@@ -160,66 +156,6 @@ plus directe.
 - Une conversion impossible lève une **erreur explicite** — `int("Python")` — qu'il
   faut lire, pas redouter.
 - `type(valeur)` est le réflexe de contrôle : dans le doute, affichez le type.
-
----
-
-## 🧠 Vérifiez vos acquis
-
-*Formatif, jamais noté. Répondez sans relire le chapitre. Les réponses se déplient juste après le séparateur : ce qui compte est de repérer où vous vacillez, pas de faire 5 sur 5.*
-
-**1.** Que se passe-t-il quand on écrit `number = 12` ?
-
-- A. Un nouvel objet de la classe `int` est instancié, que le nom `number` désigne
-- B. La valeur 12 est écrite dans un fichier de configuration lu par l'interpréteur
-- C. Le nom `number` est réservé, mais reste vide tant qu'on ne l'affiche pas
-- D. Une conversion implicite transforme 12 en chaîne de caractères prête à l'emploi
-
-**2.** Pourquoi écrit-on `12` plutôt que `int(12)` ?
-
-- A. Parce que la seconde écriture instancie deux objets au lieu d'un seul
-- B. Parce que la première est plus lisible et que l'interpréteur déduit le type de la valeur
-- C. Parce que la seconde n'est valable qu'à l'intérieur d'une définition de classe
-- D. Parce que la première occupe moins de mémoire à l'exécution que la seconde
-
-**3.** Que produit `int("Python")` ?
-
-- A. La valeur 0, par défaut, la chaîne étant impossible à interpréter
-- B. Une erreur, explicitant la valeur concernée, qu'il faut lire en entier
-- C. Le caractère P, première lettre de la chaîne passée en argument
-- D. Une chaîne vide, le type int acceptant n'importe quelle entrée textuelle
-
-**4.** À quoi sert la fonction `type()` ?
-
-- A. À renvoyer la classe de la valeur passée en argument, pour vérifier ce qu'on manipule
-- B. À converter une valeur vers le type indiqué par son argument
-- C. À déclarer le type d'une variable avant sa première affectation
-- D. À interdire l'affectation d'une valeur d'un autre type à la variable testée
-
-**5.** *Question ouverte (2-3 lignes).* Vous lisez la chaîne `"25"` et vous voulez additionner 3 au nombre qu'elle représente. Décrivez les deux opérations nécessaires, dans l'ordre, et le type de chaque résultat.
-
----
-
-<details>
-<summary>Vérifier ses réponses</summary>
-
-### Réponses
-
-**1. A.** L'écriture de la valeur instancie un objet de la classe `int`, et le nom `number` vient s'y attacher.
-**Pourquoi :** le chapitre présente chaque type comme une classe, et l'écriture littérale comme une instanciation dont l'interpréteur se charge.
-
-**2. B.** Les deux sont équivalentes ; la forme littérale est retenue pour la lisibilité, le type étant deviné à la lecture de la valeur.
-**Pourquoi :** c'est la conclusion explicite du chapitre, qui garde la seconde écriture pour les cas où le type n'est pas devinable : les conversions.
-
-**3. B.** Une conversion impossible lève une erreur nommant la valeur en cause ; le langage ne remplace pas silencieusement par zéro.
-**Pourquoi :** le chapitre cite le message `ValueError: invalid literal for int() with base 10` et insiste : le lire en entier est le bon réflexe.
-
-**4. A.** `type()` renvoie la classe de la valeur, donc ce qu'elle est réellement — pas ce qu'on croyait.
-**Pourquoi :** le chapitre en fait l'instrument de contrôle permanent à utiliser dans le doute, réflexe que la suite du parcours ne démentira pas.
-
-**5.** Attendu : on convertit `"25"` en `int` avec `int("25")` (type `int`), puis on additionne 3, ce qui donne `28`, de type `int` également.
-**Pourquoi :** sans conversion explicite, `"25" + 3` serait une erreur de types — la saisie textuelle reste une chaîne jusqu'à ce qu'on la convertisse, comme l'annonce le chapitre en lien avec le chapitre 07.
-
-</details>
 
 ---
 

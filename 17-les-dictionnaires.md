@@ -2,18 +2,12 @@
 
 # 17 - Les dictionnaires
 
-> Une liste range des valeurs dans un ordre : on demande « le troisième élément ».
-> Un dictionnaire range des valeurs derrière des noms : on demande « le nom ».
-> C'est la structure que l'on retrouve derrière une réponse de web service, un
-> enregistrement chargé en mémoire ou un fichier de configuration.
-
-**Durée :** ≈ 35 min (lecture ≈ 12 min + atelier 20 min + réflexion) · **Prérequis :** [Les listes](14-les-listes.md) et [Les boucles](16-les-boucles.md)
-
-> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
-
----
-
 ## Objectifs
+
+Une liste range des valeurs dans un ordre : on demande « le troisième élément ».
+Un dictionnaire range des valeurs derrière des noms : on demande « le nom ».
+C'est la structure que l'on retrouve derrière une réponse de web service, un
+enregistrement chargé en mémoire ou un fichier de configuration.
 
 À l'issue de ce chapitre, vous serez capable de :
 
@@ -22,6 +16,8 @@
 - **Modifier**, **ajouter** et **supprimer** une clé.
 - **Parcourir** un dictionnaire en clés, en valeurs ou en paires `(clé, valeur)`.
 - **Trier** les éléments d'un dictionnaire d'après leurs valeurs.
+
+> 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
 ---
 
@@ -423,66 +419,6 @@ print("moyenne d'âge des utilisateurs:", total / compteur)
 - Affecter `mon_dict[clé] = valeur` **modifie** une clé existante ou en **crée** une nouvelle ; `del mon_dict[clé]` la supprime.
 - Une boucle `for` parcourt les **clés** par défaut ; `keys()`, `values()` et `items()` donnent les trois autres lectures, et `items()` permet de séparer clé et valeur en deux variables.
 - On trie un dictionnaire en triant la liste de tuples rendue par `items()`, puis en reconvertissant le résultat avec `dict()`.
-
----
-
-## 🧠 Vérifiez vos acquis
-
-*Formatif, jamais noté. Répondez sans relire le chapitre. Les réponses se déplient juste après le séparateur : ce qui compte est de repérer où vous vacillez, pas de faire 5 sur 5.*
-
-**1.** Quelle proposition décrit le mieux un dictionnaire Python ?
-
-- A. Une collection ordonnée d'éléments accessibles par leur position, où les valeurs peuvent se répéter
-- B. Une structure régie par l'association clé - valeur, ordonnée et muable, dont les clés doivent être uniques
-- C. Une collection non ordonnée qui refuse les doublons et s'initialise avec des accolades
-- D. Une fonction qui retourne simultanément les clés et les valeurs d'un objet
-
-**2.** `mon_dict` contient les clés `0`, `1` et `2`. Que renvoie `mon_dict.get(3, "La clé demandée n'existe pas !")` ?
-
-- A. `None`, puisque la clé 3 n'existe pas et que second paramètre ne change rien au comportement de la méthode
-- B. Une erreur, car contrairement à `dict[clé]` la méthode exige que la clé soit présente
-- C. `"toto"`, car la méthode renvoie la dernière valeur du dictionnaire quand la clé demandée manque
-- D. `"La clé demandée n'existe pas !"`, la chaîne passée en second paramètre servant de valeur de secours
-
-**3.** On veut ajouter la clé `"prod"` à un dictionnaire qui ne la contient pas encore. Quelle écriture y parvient ?
-
-- A. `mon_dict["prod"] = [7, 8, 9]`, la clé étant créée à la volée par l'affectation
-- B. `mon_dict.get("prod", [7, 8, 9])`, la méthode acceptant une valeur par défaut à enregistrer
-- C. `del mon_dict["prod"]`, qui libère l'emplacement puis y écrit la nouvelle valeur
-- D. `mon_dict.keys() = [7, 8, 9]`, la liste des clés étant le seul endroit où déclarer une clé
-
-**4.** Que parcourt par défaut une boucle `for cle in mon_dict:` ?
-
-- A. Les valeurs du dictionnaire, dans l'ordre de leur insertion
-- B. Les paires `(clé, valeur)` du dictionnaire, une seule variable ne pouvant rien contenir d'autre
-- C. Les clés du dictionnaire ; on obtient la valeur correspondante avec `mon_dict[cle]`
-- D. Les tuples rendus par `dict.items()`, que la boucle dépile toute seule
-
-**5.** *Question ouverte (2-3 lignes).* Vous bouclez sur une liste de dictionnaires venant d'un web service et certains enregistrements n'ont pas la clé `"ville"`. Quelle méthode de lecture choisissez-vous et pourquoi ?
-
----
-
-<details>
-<summary>Vérifier ses réponses</summary>
-
-### Réponses
-
-**1. B.** Le chapitre définit le dictionnaire par l'association clé - valeur, et précise qu'il est ordonné, muable, à clés uniques.
-**Pourquoi :** c'est ce qui le distingue d'une liste (accès par position, doublons autorisés) et d'un set (non ordonné, doublons interdits) ; la comparaison avec le tableau associatif PHP et la Map JavaScript va dans le même sens.
-
-**2. D.** La chaîne passée en second paramètre est renvoyée quand la clé est introuvable.
-**Pourquoi :** sans ce second paramètre, `get()` renverrait `None` ; c'est `dict[clé]` qui soulève une erreur. La méthode est justement conseillée pour boucler sur des données incomplètes sans planter.
-
-**3. A.** L'affectation via `[clé]` modifie une clé existante ou en crée une nouvelle à la volée.
-**Pourquoi :** le chapitre met explicitement en garde : `dict.get()` ne permet ni de modifier une valeur ni d'ajouter une clé.
-
-**4. C.** `for cle in mon_dict:` boucle par défaut sur les clés.
-**Pourquoi :** c'est pour cela que l'on écrive `mon_dict[cle]` pour afficher le contenu ; `keys()`, `values()` et `items()` sont les trois autres manières de parcourir l'objet.
-
-**5.** Attendu : on choisit `dict.get("ville")` (éventuellement avec une valeur de secours en second paramètre), parce qu'il renvoie `None` ou la valeur de secours au lieu de soulever une erreur quand la clé manque.
-**Pourquoi :** avec `mon_dict["ville"]`, l'enregistrement le plus mal fichu de la liste interromprait toute la boucle ; `get()` rend le parcours robuste à des données irrégulières.
-
-</details>
 
 ---
 
