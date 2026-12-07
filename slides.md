@@ -1934,6 +1934,9 @@ pip freeze > requirements.txt
 pip uninstall nom_du_module
 ```
 
+
+Sous Linux, c'est parfois `pip3` : certaines distributions réservent encore `pip` à Python 2.
+
 ---
 
 <!-- _class: exercise -->
@@ -1970,13 +1973,16 @@ python -m venv .\myenv
 ```
 
 ```shell
+# Windows
 .\myenv\Scripts\activate
+
+# Linux et macOS
+source myenv/bin/activate
 ```
 
 - Par convention, on nomme cet environnement **`myenv`**.
 - Une fois activé, le terminal affiche son nom entre parenthèses.
 - Il se crée **dans le dossier du projet**.
-
 ---
 
 ## Vérifier, travailler, désactiver

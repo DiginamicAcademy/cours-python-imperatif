@@ -104,6 +104,8 @@ pip list
 pip uninstall nom_du_package 
 ```
 
+> Sous Linux, la commande s'appelle parfois `pip3` : certaines distributions réservent encore `pip` à Python 2. Si `pip` n'est pas reconnu, essayez `pip3`.
+
 <a id="23-vi-présentation-de-quelques-modules-courants"></a>
 
 ## VI. Présentation de quelques modules courants
