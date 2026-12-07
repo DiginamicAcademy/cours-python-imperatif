@@ -12,13 +12,15 @@ portées par un objet — et l'atelier qui suit va vous le faire prendre aux doi
 
 Au programme :
 
-- I. Les méthodes liées à la casse
-- II. Remplacer et nettoyer
-- III. Séparer et joindre
-- IV. Contrôler une chaîne
-- V. Compter
-- VI. Chercher
-- VII. La fonction `help()`
+- [I. Les méthodes liées à la casse](#08-i-les-méthodes-liées-à-la-casse)
+- [II. Remplacer et nettoyer](#08-ii-remplacer-et-nettoyer)
+- [III. Séparer et joindre](#08-iii-séparer-et-joindre)
+- [IV. Contrôler une chaîne](#08-iv-contrôler-une-chaîne)
+- [V. Compter](#08-v-compter)
+- [VI. Chercher](#08-vi-chercher)
+- [VII. La fonction `help()`](#08-vii-la-fonction-help)
+
+<a id="08-i-les-méthodes-liées-à-la-casse"></a>
 
 ## I. Les méthodes liées à la casse
 
@@ -62,6 +64,8 @@ minuscules ; `title()` en met une à **chaque mot**.
 > Besoin concret : afficher l'identité des utilisateurs d'un site selon la norme
 > `NOM Prénom`. Avec ce que vous savez déjà, quelles méthodes appliquez-vous à la
 > chaîne saisie, et dans quel ordre ? Testez votre réponse sur `"jean dupont"`.
+
+<a id="08-ii-remplacer-et-nettoyer"></a>
 
 ## II. Remplacer et nettoyer
 
@@ -107,6 +111,8 @@ concerne.
 `rstrip()` et `lstrip()` ont le même comportement que `strip()`, sauf que l'on choisit
 de l'appliquer uniquement à **droite** (*right*) ou à **gauche** (*left*) de la chaîne.
 
+<a id="08-iii-séparer-et-joindre"></a>
+
 ## III. Séparer et joindre
 
 ### A. `split()`
@@ -147,6 +153,8 @@ join  = "|".join(liste) # soulève une erreur
 La liste contenait des entiers, pas des chaînes : la méthode refuse. Vous verrez au
 chapitre 14 comment transformer tous les éléments d'une liste d'un coup.
 
+<a id="08-iv-contrôler-une-chaîne"></a>
+
 ## IV. Contrôler une chaîne
 
 ### A. `islower()` et `isupper()`
@@ -173,6 +181,8 @@ C'est le contrôle réflexe avant une conversion : plutôt que de tenter `int()
 l'aveugle, on vérifie d'abord que la saisie ne contient que des chiffres. Le
 chapitre 11 l'utilisera dans une condition.
 
+<a id="08-v-compter"></a>
+
 ## V. Compter
 
 ### `count()`
@@ -187,6 +197,8 @@ print("coucou".count("cou ")) # 0, car il n'y a pas d'espace après 'cou' dans '
 
 Deux détails à retenir : la recherche **respecte la casse** (un `C` majuscule n'est
 pas un `c`), et elle est **littérale** (l'espace fait partie du morceau cherché).
+
+<a id="08-vi-chercher"></a>
 
 ## VI. Chercher
 
@@ -238,6 +250,8 @@ comparaison respecte la casse.
 > 💡 **Usage concret** : déterminer si un fichier reçu est bien une image, c'est-à-dire
 > si son nom se termine par `.png`, `.jpg` ou `.gif` — avec `endswith()`.
 
+<a id="08-vii-la-fonction-help"></a>
+
 ## VII. La fonction `help()`
 
 Il existe énormément de fonctions et de méthodes en Python, rien que pour les chaînes.
@@ -252,6 +266,8 @@ help('str.join')
 
 La liste complète des méthodes de chaîne est rappelée dans l'annexe
 [Vocabulaire et ressources](A-Glossaire-et-ressources.md).
+
+## Exercices
 
 ### Exercice 1 — Chaîner les remplacements
 

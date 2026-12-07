@@ -13,12 +13,14 @@ généré tout seul à partir du fichier source. Ce chapitre les range.
 
 Au programme :
 
-- I. La documentation en Python
-- II. Les commentaires
-- III. Les docstrings
-- IV. Documenter une variable
-- V. Les annotations de type comme documentation
-- VI. Structure de documentation de fichier
+- [I. La documentation en Python](#22-i-la-documentation-en-python)
+- [II. Les commentaires](#22-ii-les-commentaires)
+- [III. Les docstrings](#22-iii-les-docstrings)
+- [IV. Documenter une variable](#22-iv-documenter-une-variable)
+- [V. Les annotations de type comme documentation](#22-v-les-annotations-de-type-comme-documentation)
+- [VI. Structure de documentation de fichier](#22-vi-structure-de-documentation-de-fichier)
+
+<a id="22-i-la-documentation-en-python"></a>
 
 ## I. La documentation en Python
 
@@ -30,6 +32,8 @@ Il existe plusieurs types de documentation couramment utilisés pour rendre le c
 
 Elle est également utile pour générer automatiquement des documentations conviviales pour les utilisateurs de vos bibliothèques et modules.
 
+<a id="22-ii-les-commentaires"></a>
+
 ## II. Les commentaires
 
 Les commentaires sont le moyen le plus simple de documenter votre code. Ils sont destinés aux développeurs qui lisent le code source et ne sont pas inclus dans la documentation générée automatiquement.
@@ -37,6 +41,8 @@ Les commentaires sont le moyen le plus simple de documenter votre code. Ils sont
 ```python
 # Ceci est un commentaire simple
 ```
+
+<a id="22-iii-les-docstrings"></a>
 
 ## III. Les docstrings
 
@@ -122,6 +128,8 @@ def division(dividende, diviseur):
     return dividende / diviseur
 ```
 
+<a id="22-iv-documenter-une-variable"></a>
+
 ## IV. Documenter une variable
 
 La documentation de variable est utilisée pour expliquer le but d'une variable, en particulier lorsqu'elle n'est pas évidente.
@@ -129,6 +137,8 @@ La documentation de variable est utilisée pour expliquer le but d'une variable,
 ```python
 nombre_de_clients: int = 100  # Le nombre total de clients dans la base de données
 ```
+
+<a id="22-v-les-annotations-de-type-comme-documentation"></a>
 
 ## V. Les annotations de type comme documentation
 
@@ -140,6 +150,8 @@ def addition(a: int, b: int) -> int:
 ```
 
 C'est le sujet du [chapitre précédent](21-les-annotations-de-type.md) : les deux pratiques se cumulent, une docstring explique le **quoi**, l'annotation rappelle le **type**.
+
+<a id="22-vi-structure-de-documentation-de-fichier"></a>
 
 ## VI. Structure de documentation de fichier
 

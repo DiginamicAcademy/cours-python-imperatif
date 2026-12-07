@@ -12,9 +12,11 @@ décident, et ils se cachent dans des endroits surprenants.
 
 Au programme :
 
-- I. Deux valeurs, et pas une de plus
-- II. Le booléen, un entier qui s'ignore
-- III. La fonction `bool()` : une valeur est-elle « vraie » ?
+- [I. Deux valeurs, et pas une de plus](#04-i-deux-valeurs-et-pas-une-de-plus)
+- [II. Le booléen, un entier qui s'ignore](#04-ii-le-booléen-un-entier-qui-signore)
+- [III. La fonction `bool()` : une valeur est-elle « vraie » ?](#04-iii-la-fonction-bool -une-valeur-est-elle- vraie)
+
+<a id="04-i-deux-valeurs-et-pas-une-de-plus"></a>
 
 ## I. Deux valeurs, et pas une de plus
 
@@ -29,6 +31,8 @@ bool_false = False
 Attention à l'écriture : `True` et `False` prennent une majuscule initiale, et ce
 sont des mots réservés du langage — vous ne pouvez pas les utiliser comme noms de
 variables. `true`, `TRUE` ou `vrai` soulèveraient une erreur.
+
+<a id="04-ii-le-booléen-un-entier-qui-signore"></a>
 
 ## II. Le booléen, un entier qui s'ignore
 
@@ -57,6 +61,8 @@ print(True + 3) # 4
 Ce n'est pas une coquetterie : vous manipulerez cette propriété sans le savoir
 quand vous compterez des éléments valides — chaque valeur vraie comptant pour 1.
 Le chapitre 11, sur les conditions, rendra ce réflexe utile.
+
+<a id="04-iii-la-fonction-bool -une-valeur-est-elle- vraie"></a>
 
 ## III. La fonction `bool()` : une valeur est-elle « vraie » ?
 

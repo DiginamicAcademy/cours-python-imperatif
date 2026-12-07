@@ -13,11 +13,13 @@ et quelques-uns de leurs cousins.
 
 Au programme :
 
-- I. Les opérateurs de base
-- II. Les opérations avancées avec la bibliothèque `math`
-- III. L'opérateur d'assignation
-- IV. Les opérateurs de comparaison
-- V. L'opérateur d'appartenance `in`
+- [I. Les opérateurs de base](#09-i-les-opérateurs-de-base)
+- [II. Les opérations avancées avec la bibliothèque `math`](#09-ii-les-opérations-avancées-avec-la-bibliothèque-math)
+- [III. L'opérateur d'assignation](#09-iii-lopérateur-dassignation)
+- [IV. Les opérateurs de comparaison](#09-iv-les-opérateurs-de-comparaison)
+- [V. L'opérateur d'appartenance `in`](#09-v-lopérateur-dappartenance-in)
+
+<a id="09-i-les-opérateurs-de-base"></a>
 
 ## I. Les opérateurs de base
 
@@ -39,6 +41,8 @@ Ce sont `%` et `//` qui surprennent le plus : `29 / 5` demande « combien font
 > est pair, répartir des éléments par groupes, faire tourner un cycle… tout cela
 > passe par le reste d'une division.
 
+<a id="09-ii-les-opérations-avancées-avec-la-bibliothèque-math"></a>
+
 ## II. Les opérations avancées avec la bibliothèque `math`
 
 La bibliothèque `math` fournit des fonctions pour des **opérations mathématiques** plus complexes. On l'**importe** avec le mot-clé `import`, puis on appelle ses fonctions (le chapitre [Les modules standards](12-les-modules-standards-de-python.md) détaille ce mécanisme).
@@ -57,6 +61,8 @@ print(arrondi) # 3
 
 📚 [Fonctions proposées par la bibliothèque `math`](https://docs.python.org/3/library/math.html)
 
+<a id="09-iii-lopérateur-dassignation"></a>
+
 ## III. L'opérateur d'assignation
 
 Comme vous le pratiquez depuis le début du cours, l'opérateur d'assignation d'une valeur à une variable est `=`. Il peut être **couplé à un opérateur mathématique** pour mettre à jour la variable à partir d'elle-même.
@@ -74,6 +80,8 @@ Tous les opérateurs de la table précédente se combinent ainsi : `-=` et `%=`
 > ⚠️ Contrairement à beaucoup d'autres langages de programmation, Python
 > n'autorise pas l'incrémentation d'une variable `x` avec la syntaxe `x++`.
 > On écrit `x += 1`.
+
+<a id="09-iv-les-opérateurs-de-comparaison"></a>
 
 ## IV. Les opérateurs de comparaison
 
@@ -99,6 +107,8 @@ Chacun renvoie un booléen : `True` ou `False`. C'est ce résultat qui nourrira
 > plus léger. Python n'a pas cette double forme : `==` compare la valeur, `is`
 > compare l'identité de l'objet en mémoire.
 
+<a id="09-v-lopérateur-dappartenance-in"></a>
+
 ## V. L'opérateur d'appartenance `in`
 
 L'opérateur `in` permet de déterminer si oui ou non un élément est présent dans une collection d'objets. Son contraire s'écrit `not in`.
@@ -116,6 +126,8 @@ print("test" not in ma_liste) # True
 ```
 
 Sur une chaîne de caractères, `in` cherche donc une **sous-chaîne** : `"trop"` est bien dans la phrase, alors qu'une lettre isolée comme `'x'` n'y figure pas.
+
+## Exercices
 
 ### Exercice 1 — Calculs de base
 

@@ -13,9 +13,11 @@ chapitre suivant.
 
 Au programme :
 
-- I. Un langage interprété
-- II. Ce qui fait la force de Python
-- III. Ce que vous allez faire de ces deux jours
+- [I. Un langage interprété](#0002-i-un-langage-interprété)
+- [II. Ce qui fait la force de Python](#0002-ii-ce-qui-fait-la-force-de-python)
+- [III. Ce que vous allez faire de ces deux jours](#0002-iii-ce-que-vous-allez-faire-de-ces-deux-jours)
+
+<a id="0002-i-un-langage-interprété"></a>
 
 ## I. Un langage interprété
 
@@ -36,6 +38,8 @@ qu'un programme compilé. Pour l'immense majorité des scripts d'entreprise, la
 différence est imperceptible — et le temps gagné à écrire le code est bien
 supérieur au temps perdu à l'exécuter.
 
+<a id="0002-ii-ce-qui-fait-la-force-de-python"></a>
+
 ## II. Ce qui fait la force de Python
 
 - **Syntaxe lisible.** Python se caractérise par une syntaxe claire, proche de
@@ -54,6 +58,8 @@ Python est un langage populaire qui a su gagner en polyvalence. Il continue de
 gagner en popularité au fil des années, notamment dans la **science des données**
 (*data science*), les mathématiques et l'**intelligence artificielle** (**IA**).
 Son essor récent vient surtout de ces trois domaines.
+
+<a id="0002-iii-ce-que-vous-allez-faire-de-ces-deux-jours"></a>
 
 ## III. Ce que vous allez faire de ces deux jours
 

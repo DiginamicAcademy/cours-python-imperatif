@@ -14,9 +14,11 @@ déjà.
 
 Au programme :
 
-- I. Introduction
-- II. Les nouveautés de la 3.10
-- III. Les annotations usuelles
+- [I. Introduction](#21-i-introduction)
+- [II. Les nouveautés de la 3.10](#21-ii-les-nouveautés-de-la-310)
+- [III. Les annotations usuelles](#21-iii-les-annotations-usuelles)
+
+<a id="21-i-introduction"></a>
 
 ## I. Introduction
 
@@ -39,6 +41,8 @@ print(add(x, z)) # soulèvera une erreur explicite
 
 L'annotation n'affecte pas l'exécution du code, mais elle peut être utilisée par des outils (comme le greffon SonarLint dans un éditeur de code) et des IDE (Integrated Development Environment, un environnement de développement) pour détecter des erreurs potentielles et améliorer la documentation du code. Elle permet aussi de profiter de l'auto-complétion dans la plupart des IDE modernes, facilitant grandement le développement et empêchant un bon nombre de bugs.
 
+<a id="21-ii-les-nouveautés-de-la-310"></a>
+
 ## II. Les nouveautés de la 3.10
 
 Depuis la version 3.10, les annotations de types ont été améliorées.
@@ -57,6 +61,8 @@ Nombre = int | float
 def addition(a: Nombre, b: Nombre) -> Nombre: 
     return a + b
 ```
+
+<a id="21-iii-les-annotations-usuelles"></a>
 
 ## III. Les annotations usuelles
 

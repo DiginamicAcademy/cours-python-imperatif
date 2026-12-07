@@ -12,8 +12,10 @@ sait pas faire.
 
 Au programme :
 
-- I. Les nombres entiers — `int`
-- II. Les nombres décimaux — `float`
+- [I. Les nombres entiers — `int`](#03-i-les-nombres-entiers--int)
+- [II. Les nombres décimaux — `float`](#03-ii-les-nombres-décimaux--float)
+
+<a id="03-i-les-nombres-entiers--int"></a>
 
 ## I. Les nombres entiers — `int`
 
@@ -51,6 +53,8 @@ nombre_entier_negatif = -1_000_000
 nombre_entier_negatif_simplifie = -1_0_0_0_0_0_0 # à éviter, mais possible
 print(nombre_entier_negatif, nombre_entier_negatif_simplifie)
 ```
+
+<a id="03-ii-les-nombres-décimaux--float"></a>
 
 ## II. Les nombres décimaux — `float`
 

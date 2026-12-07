@@ -13,9 +13,11 @@ les concepts reviendront pas à pas.
 
 Au programme :
 
-- I. La programmation impérative
-- II. La programmation orientée objet
-- III. Les standards de code
+- [I. La programmation impérative](#0001-i-la-programmation-impérative)
+- [II. La programmation orientée objet](#0001-ii-la-programmation-orientée-objet)
+- [III. Les standards de code](#0001-iii-les-standards-de-code)
+
+<a id="0001-i-la-programmation-impérative"></a>
 
 ## I. La programmation impérative
 
@@ -48,6 +50,8 @@ Les deux approches coexistent et se complètent. En SQL (le langage des bases de
 données), on déclare ce qu'on veut récupérer ; en Python, on écrit le comment.
 Retenez simplement cette distinction : **impératif = les étapes, déclaratif = le
 résultat attendu**.
+
+<a id="0001-ii-la-programmation-orientée-objet"></a>
 
 ## II. La programmation orientée objet
 
@@ -97,6 +101,8 @@ des caractéristiques et savent faire des choses. C'est exactement ce que vous
 utiliserez en appelant des méthodes sur des chaînes de caractères plus loin dans
 ce cours. Pas besoin de savoir *construire* un objet pour commencer : il faut
 surtout accepter que **votre variable est un objet**.
+
+<a id="0001-iii-les-standards-de-code"></a>
 
 ## III. Les standards de code
 

@@ -10,6 +10,8 @@ que tape l'utilisateur est du texte.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
+<a id="07-i-la-fonction-input"></a>
+
 ## I. La fonction `input()`
 
 ### A. Poser une question, stocker la réponse
@@ -48,6 +50,8 @@ range le résultat. C'est la forme que vous écrirez couramment. Tant que vous n
 maîtrisez pas les conditions (chapitre 11), cette conversion peut échouer si
 l'utilisateur tape autre chose qu'un nombre : le programme s'arrête sur une erreur,
 et c'est acceptable à ce stade.
+
+## Exercices
 
 ### Exercice 1 — Recueillir une fiche
 

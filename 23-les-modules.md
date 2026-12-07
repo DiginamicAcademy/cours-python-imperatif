@@ -13,19 +13,23 @@ et où vous découvrez que quelqu'un a déjà écrit la moitié de ce que vous a
 
 Au programme :
 
-- I. Définition de module
-- II. Les types de modules
-- III. Importer un module
-- IV. Obtenir la liste des éléments d'un module
-- V. Installer, lister et désinstaller un package avec `pip`
-- VI. Présentation de quelques modules courants
-- VII. Exercices
+- [I. Définition de module](#23-i-définition-de-module)
+- [II. Les types de modules](#23-ii-les-types-de-modules)
+- [III. Importer un module](#23-iii-importer-un-module)
+- [IV. Obtenir la liste des éléments d'un module](#23-iv-obtenir-la-liste-des-éléments-dun-module)
+- [V. Installer, lister et désinstaller un package avec `pip`](#23-v-installer-lister-et-désinstaller-un-package-avec-pip)
+- [VI. Présentation de quelques modules courants](#23-vi-présentation-de-quelques-modules-courants)
+- [VII. Exercices](#23-vii-exercices)
+
+<a id="23-i-définition-de-module"></a>
 
 ## I. Définition de module
 
 Un **module** en Python est un fichier contenant des déclarations et des définitions de fonctions, de classes, de variables et d'instructions. Ces éléments peuvent être réutilisés dans d'autres programmes Python. Les modules sont une manière efficace d'organiser et de structurer le code pour le rendre plus lisible et réutilisable.
 
 > 📓 [Pypi](https://pypi.org) est un site qui propose un catalogue exhaustif des modules créés par la communauté Python afin d'étendre ses fonctionnalités.
+
+<a id="23-ii-les-types-de-modules"></a>
 
 ## II. Les types de modules
 
@@ -34,6 +38,8 @@ Il existe deux types de modules en Python :
 1. **Modules intégrés (built-in modules)** : Ce sont des modules intégrés dans Python et disponibles par défaut. Par exemple, le module `math` pour les opérations mathématiques.
 
 2. **Modules personnalisés (user-defined modules)** : Ce sont des modules que vous créez vous-même pour organiser votre code en le divisant en fichiers séparés.
+
+<a id="23-iii-importer-un-module"></a>
 
 ## III. Importer un module
 
@@ -61,6 +67,8 @@ Si vous n'avez besoin que de certains éléments d'un module, vous pouvez les im
 from math import sqrt
 ```
 
+<a id="23-iv-obtenir-la-liste-des-éléments-dun-module"></a>
+
 ## IV. Obtenir la liste des éléments d'un module
 
 Pour obtenir la liste de tous les éléments d'un module, vous pouvez utiliser la fonction `dir()`. Par exemple, pour afficher la liste des éléments du module `math`, vous pouvez faire ceci :
@@ -69,6 +77,8 @@ Pour obtenir la liste de tous les éléments d'un module, vous pouvez utiliser l
 import math
 print(dir(math))
 ```
+
+<a id="23-v-installer-lister-et-désinstaller-un-package-avec-pip"></a>
 
 ## V. Installer, lister et désinstaller un package avec `pip`
 
@@ -93,6 +103,8 @@ pip list
 ```shell
 pip uninstall nom_du_package 
 ```
+
+<a id="23-vi-présentation-de-quelques-modules-courants"></a>
 
 ## VI. Présentation de quelques modules courants
 
@@ -171,7 +183,11 @@ Les expressions régulières utilisent des **métacaractères** pour définir de
 | `[]`          | Permet de spécifier un ensemble de caractères valides.                           |
 | `\|`          | Permet de spécifier une alternative.                                             |
 
+<a id="23-vii-exercices"></a>
+
 ## VII. Exercices
+
+## Exercices
 
 ### Exercice 1 — Créer un module de calcul
 

@@ -13,13 +13,15 @@ enregistrement chargé en mémoire ou un fichier de configuration.
 
 Au programme :
 
-- I. Définition et création
-- II. Accéder aux valeurs d'un dictionnaire
-- III. Modifier, ajouter ou supprimer une clé
-- IV. Boucler sur un dictionnaire
-- V. Trier un dictionnaire
-- VI. Exercices
-- VII. Aller plus loin
+- [I. Définition et création](#17-i-définition-et-création)
+- [II. Accéder aux valeurs d'un dictionnaire](#17-ii-accéder-aux-valeurs-dun-dictionnaire)
+- [III. Modifier, ajouter ou supprimer une clé](#17-iii-modifier-ajouter-ou-supprimer-une-clé)
+- [IV. Boucler sur un dictionnaire](#17-iv-boucler-sur-un-dictionnaire)
+- [V. Trier un dictionnaire](#17-v-trier-un-dictionnaire)
+- [VI. Exercices](#17-vi-exercices)
+- [VII. Aller plus loin](#17-vii-aller-plus-loin)
+
+<a id="17-i-définition-et-création"></a>
 
 ## I. Définition et création
 
@@ -33,6 +35,8 @@ mon_dict = {
     "prenom": "Gérard"
 }
 ```
+
+<a id="17-ii-accéder-aux-valeurs-dun-dictionnaire"></a>
 
 ## II. Accéder aux valeurs d'un dictionnaire
 
@@ -81,6 +85,8 @@ print(mon_dict.get(3, "La clé demandée n'existe pas !"))
 > 📓 Conseil d'utilisation
 >
 > Utiliser `dict.get(clé)` au lieu de `dict[clé]` permet de boucler sur une liste de dictionnaires aux données incomplètes sans risquer de planter la boucle si une clé n'existe pas dans l'un d'entre eux.
+
+<a id="17-iii-modifier-ajouter-ou-supprimer-une-clé"></a>
 
 ## III. Modifier, ajouter ou supprimer une clé
 
@@ -132,6 +138,8 @@ if 2 in mon_dict: # contrôler la présence de la clé pour éviter de soulever 
 print(mon_dict)
 ```
 
+<a id="17-iv-boucler-sur-un-dictionnaire"></a>
+
 ## IV. Boucler sur un dictionnaire
 
 Il est possible de boucler sur un dictionnaire directement avec une boucle `for`, et cela va, par défaut, **boucler sur les clés**.
@@ -180,6 +188,8 @@ for key, value in mon_dict.items(): # Séparation de la clé et la valeur en 2 v
     print(f"la clé {key} a pour valeur {value}")
 ```
 
+<a id="17-v-trier-un-dictionnaire"></a>
+
 ## V. Trier un dictionnaire
 
 On peut utiliser les méthodes `sort()` et `sorted()` en passant en paramètre la liste de tuples obtenue à partir de la méthode `dict.items()`, et utiliser le paramètre `key` pour utiliser une fonction `lambda` de tri (nous verrons les fonctions lambda dans le [chapitre consacré aux fonctions](19-les-fonctions.md)). Enfin, la liste de tuples triée obtenue peut être reconvertie en dictionnaire.
@@ -199,6 +209,8 @@ mon_dict = {
 sorted_dict = sorted(mon_dict.items(), key=lambda x: x[1])
 print(dict(sorted_dict))
 ```
+
+<a id="17-vi-exercices"></a>
 
 ## VI. Exercices
 
@@ -254,6 +266,8 @@ mes_sites = {
 ```
 
 > 📌 [Documentation de pprint](https://docs.python.org/fr/3/library/pprint.html)
+
+## Exercices
 
 ### Exercice 1 — Ajouter un utilisateur
 
@@ -361,6 +375,8 @@ print("moyenne d'âge des utilisateurs:", total / compteur)
 ```
 
 </details>
+
+<a id="17-vii-aller-plus-loin"></a>
 
 ## VII. Aller plus loin
 

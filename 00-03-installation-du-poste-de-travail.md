@@ -13,10 +13,12 @@ installation bâclée se paie pendant tout le parcours.
 
 Au programme :
 
-- I. Installer Python
-- II. Installer Git
-- III. Installer et configurer VS Code
-- IV. Préparer son espace de notes : Obsidian
+- [I. Installer Python](#0003-i-installer-python)
+- [II. Installer Git](#0003-ii-installer-git)
+- [III. Installer et configurer VS Code](#0003-iii-installer-et-configurer-vs-code)
+- [IV. Préparer son espace de notes : Obsidian](#0003-iv-préparer-son-espace-de-notes -obsidian)
+
+<a id="0003-i-installer-python"></a>
 
 ## I. Installer Python
 
@@ -59,6 +61,8 @@ Le chapitre final de ce cours y est consacré pour de bon. Pour l'instant, reten
 seulement que Python installé « globalement » suffit pour apprendre : vous travaillerez
 en environnement virtuel dès que vous travaillerez sur un vrai projet.
 
+<a id="0003-ii-installer-git"></a>
+
 ## II. Installer Git
 
 1. Rendez-vous sur [le site de Git](https://git-scm.com/downloads) et téléchargez la version correspondant à votre système.
@@ -70,6 +74,8 @@ en environnement virtuel dès que vous travaillerez sur un vrai projet.
 > commande doit répondre un numéro de version. Si elle ne répond pas, fermez et
 > rouvrez le terminal : l'inscription au `PATH` ne devient visible qu'au
 > démarrage d'une nouvelle session.
+
+<a id="0003-iii-installer-et-configurer-vs-code"></a>
 
 ## III. Installer et configurer VS Code
 
@@ -116,6 +122,8 @@ par ligne, pendant que le programme s'arrête sur votre point d'arrêt.
 
 C'est l'outil le plus utile de votre parcours d'apprentissage : au lieu de deviner
 ce que contient une variable, vous la regardez.
+
+<a id="0003-iv-préparer-son-espace-de-notes -obsidian"></a>
 
 ## IV. Préparer son espace de notes : Obsidian
 

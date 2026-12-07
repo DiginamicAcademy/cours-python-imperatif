@@ -13,17 +13,21 @@ croiserez dans presque toute la documentation de Python.
 
 Au programme :
 
-- I. Introduction
-- II. `*args` : arguments de fonction positionnels
-- III. `**kwargs` : arguments de fonction par mot-clé
-- IV. Combinaison de `*args` et `**kwargs`
-- V. Utilisations courantes
-- VI. Exercices
-- VII. Aller plus loin
+- [I. Introduction](#20-i-introduction)
+- [II. `*args` : arguments de fonction positionnels](#20-ii-args -arguments-de-fonction-positionnels)
+- [III. `**kwargs` : arguments de fonction par mot-clé](#20-iii-kwargs -arguments-de-fonction-par-mot-clé)
+- [IV. Combinaison de `*args` et `**kwargs`](#20-iv-combinaison-de-args-et-kwargs)
+- [V. Utilisations courantes](#20-v-utilisations-courantes)
+- [VI. Exercices](#20-vi-exercices)
+- [VII. Aller plus loin](#20-vii-aller-plus-loin)
+
+<a id="20-i-introduction"></a>
 
 ## I. Introduction
 
 En Python, `*args` et `**kwargs` sont des concepts puissants pour gérer les arguments de fonction de manière flexible. Ils permettent de traiter un nombre variable d'arguments positionnels (`*args`) et d'arguments par mot-clé (`**kwargs`) dans une fonction.
+
+<a id="20-ii-args -arguments-de-fonction-positionnels"></a>
 
 ## II. `*args` : arguments de fonction positionnels
 
@@ -38,6 +42,8 @@ ma_fonction(1, 2, 3, 4, 5)
 ```
 
 Dans cet exemple, la fonction `ma_fonction` accepte un nombre variable d'arguments positionnels, puis les affiche un par un.
+
+<a id="20-iii-kwargs -arguments-de-fonction-par-mot-clé"></a>
 
 ## III. `**kwargs` : arguments de fonction par mot-clé
 
@@ -54,6 +60,8 @@ ma_fonction(nom="Alice", age=30, ville="Paris")
 ```
 
 Dans cet exemple, la fonction `ma_fonction` accepte un nombre variable d'arguments par mot-clé, puis les affiche avec leur nom et leur valeur.
+
+<a id="20-iv-combinaison-de-args-et-kwargs"></a>
 
 ## IV. Combinaison de `*args` et `**kwargs`
 
@@ -72,6 +80,8 @@ ma_fonction("Premier", 2, 3, nom="Alice", age=30, ville="Paris")
 
 Dans cet exemple, `arg1` est un argument positionnel, `*args` reçoit les arguments positionnels supplémentaires, et `**kwargs` reçoit les arguments par mot-clé.
 
+<a id="20-v-utilisations-courantes"></a>
+
 ## V. Utilisations courantes
 
 `*args` et `**kwargs` sont couramment utilisés pour créer des fonctions flexibles qui peuvent traiter un nombre variable d'arguments. Voici quelques utilisations courantes :
@@ -80,7 +90,11 @@ Dans cet exemple, `arg1` est un argument positionnel, `*args` reçoit les argume
 - Créer des fonctions de log pour enregistrer des informations sur les appels de fonctions, notamment les arguments et les valeurs de retour.
 - Créer des fonctions utilitaires qui doivent interagir avec un grand nombre d'arguments.
 
+<a id="20-vi-exercices"></a>
+
 ## VI. Exercices
+
+## Exercices
 
 ### Exercice 1 — Somme et affichage avec `*args`
 
@@ -204,6 +218,8 @@ affiche_details("Test", a=10, b=20)
 Le second appel, `affiche_details("Test", a=10, b=20)`, montre que `*args` peut fort bien ne rien recevoir du tout : le tuple est simplement vide.
 
 </details>
+
+<a id="20-vii-aller-plus-loin"></a>
 
 ## VII. Aller plus loin
 

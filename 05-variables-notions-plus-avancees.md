@@ -13,9 +13,11 @@ débutants.
 
 Au programme :
 
-- I. Ce que renvoie `id()`
-- II. Les affectations multiples
-- III. Les affectations parallèles
+- [I. Ce que renvoie `id()`](#05-i-ce-que-renvoie-id)
+- [II. Les affectations multiples](#05-ii-les-affectations-multiples)
+- [III. Les affectations parallèles](#05-iii-les-affectations-parallèles)
+
+<a id="05-i-ce-que-renvoie-id"></a>
 
 ## I. Ce que renvoie `id()`
 
@@ -68,6 +70,8 @@ identifiants se ressembler puis diverger que l'image devient solide.
 > valeur, il ajoute une deuxième étiquette sur le même objet. `a = 42` détache
 > l'étiquette `a` et la colle sur un nouvel objet.
 
+<a id="05-ii-les-affectations-multiples"></a>
+
 ## II. Les affectations multiples
 
 Les **affectations multiples** déclarent et affectent plusieurs variables à la même
@@ -81,6 +85,8 @@ a = b = c = 0
 
 La seconde ligne, commentée ici, ne s'écrirait jamais : Python refuse d'affecter une
 valeur à une valeur.
+
+<a id="05-iii-les-affectations-parallèles"></a>
 
 ## III. Les affectations parallèles
 
@@ -142,6 +148,8 @@ infos, name, address = message.content.split(':')[0], message.content.split('[')
 Une seule ligne, trois découpes différentes, trois variables : personne ne pourra
 la relire six mois plus tard. Quand l'affectation parallèle dépasse deux ou trois
 termes évidents, reprenez-la en lignes séparées.
+
+## Exercices
 
 ### Exercice 1 — Utiliser la fonction `id()`
 

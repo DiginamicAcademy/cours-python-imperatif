@@ -14,14 +14,18 @@ regarder.
 
 Au programme :
 
-- I. Ce qu'est un module
-- II. Les modules de la bibliothèque standard
-- III. La fonction `dir()`
-- IV. Créer son propre module
+- [I. Ce qu'est un module](#12-i-ce-quest-un-module)
+- [II. Les modules de la bibliothèque standard](#12-ii-les-modules-de-la-bibliothèque-standard)
+- [III. La fonction `dir()`](#12-iii-la-fonction-dir)
+- [IV. Créer son propre module](#12-iv-créer-son-propre-module)
+
+<a id="12-i-ce-quest-un-module"></a>
 
 ## I. Ce qu'est un module
 
 Les modules sont des **fichiers Python contenant des fonctions**. Certains modules sont inclus de base avec Python, d'autres peuvent être téléchargés depuis internet. Ces derniers relèvent des *paquets* installés avec `pip` : c'est le sujet du chapitre [Les modules](23-les-modules.md), plus loin dans le cours.
+
+<a id="12-ii-les-modules-de-la-bibliothèque-standard"></a>
 
 ## II. Les modules de la bibliothèque standard
 
@@ -103,6 +107,8 @@ print(p.suffix)          # Print l'extension du fichier
 
 Un `Path` est un **objet** qui connaît son nom, son extension, son contenu : on manipule un chemin au lieu de bricoler une chaîne de caractères. C'est l'écriture à préférer aujourd'hui. Notez que l'exemple suppose que le dossier `Documents` existe déjà : `touch()` crée un fichier, pas les dossiers qui le précèdent.
 
+<a id="12-iii-la-fonction-dir"></a>
+
 ## III. La fonction `dir()`
 
 Permet de dresser une liste des fonctions disponibles dans un module. Utile pour savoir quelles fonctionnalités offre un module.
@@ -117,6 +123,8 @@ Les noms entourés de doubles underscores (`__name__`, `__doc__`, …) appartien
 
 > 📌 Je vous renvoie à [la fonction `help`](08-les-methodes-de-chaines-de-caracteres.md) pour obtenir une aide sur la fonction particulière d'un module : `help(random.randint)` affiche la documentation de cette seule fonction.
 
+<a id="12-iv-créer-son-propre-module"></a>
+
 ## IV. Créer son propre module
 
 Pour créer son propre module il suffit de créer un nouveau fichier Python. Dans le fichier où l'on veut importer ce module, un simple `import nom_du_fichier` suffit à importer tout son contenu.
@@ -127,6 +135,8 @@ Concrètement : vous écrivez vos fonctions dans `outils.py`, et n'importe quel
 > nom qu'un module standard de Python comme `random.py` ou `math.py`, sous peine
 > d'écraser tout leur contenu : c'est votre fichier qui serait importé à la place
 > du vrai module, et l'erreur se propage loin de sa cause.
+
+## Exercices
 
 ### Exercice 1 — Cinq nombres dans un fichier
 

@@ -11,9 +11,11 @@ la ligne et comment on écrit un anti-slash sans que le langage y voie un ordre.
 
 Au programme :
 
-- I. Délimiter une chaîne
-- II. Les chaînes multilignes
-- III. Caractères spéciaux et échappement
+- [I. Délimiter une chaîne](#02-i-délimiter-une-chaîne)
+- [II. Les chaînes multilignes](#02-ii-les-chaînes-multilignes)
+- [III. Caractères spéciaux et échappement](#02-iii-caractères-spéciaux-et-échappement)
+
+<a id="02-i-délimiter-une-chaîne"></a>
 
 ## I. Délimiter une chaîne
 
@@ -47,6 +49,8 @@ String doubleQuote = "Ok, là j'accepte.";
 
 Autant prendre la bonne habitude dès le premier langage.
 
+<a id="02-ii-les-chaînes-multilignes"></a>
+
 ## II. Les chaînes multilignes
 
 Une chaîne ordinaire ne peut pas s'étendre sur plusieurs lignes du fichier source.
@@ -73,6 +77,8 @@ print(simple_quote_triple)
 Notez le troisième exemple : en plus de passer à la ligne, les triples quotes
 laissent les apostrophes tranquilles. C'est ce qui en fait l'outil naturel pour les
 blocages de documentation de fonction, que vous croiserez au chapitre 22.
+
+<a id="02-iii-caractères-spéciaux-et-échappement"></a>
 
 ## III. Caractères spéciaux et échappement
 

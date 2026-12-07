@@ -13,9 +13,11 @@ certains se laissent modifier sur place, d'autres non.
 
 Au programme :
 
-- I. Les objets muables
-- II. Les objets immuables
-- III. Ce que ça change dans votre code
+- [I. Les objets muables](#13-i-les-objets-muables)
+- [II. Les objets immuables](#13-ii-les-objets-immuables)
+- [III. Ce que ça change dans votre code](#13-iii-ce-que-ça-change-dans-votre-code)
+
+<a id="13-i-les-objets-muables"></a>
 
 ## I. Les objets muables
 
@@ -30,6 +32,8 @@ Exemples d'objets muables :
 - sets
 
 Concrètement : l'objet est modifié **là où il est**. Partout où il est déjà référencé, on voit le changement — inutile de réaffecter la variable.
+
+<a id="13-ii-les-objets-immuables"></a>
 
 ## II. Les objets immuables
 
@@ -46,6 +50,8 @@ Exemples d'objets immuables :
 > ce cours. Python, lui, passe toujours l'objet ; simplement, un objet immuable ne
 > peut pas être modifié sur place, donc on repart toujours d'un nouvel objet. Ce
 > qui compte opérationnellement : **le résultat se récupère**, il ne se devine pas.
+
+<a id="13-iii-ce-que-ça-change-dans-votre-code"></a>
 
 ## III. Ce que ça change dans votre code
 

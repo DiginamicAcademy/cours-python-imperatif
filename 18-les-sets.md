@@ -12,11 +12,13 @@ différentes, et des opérations pour les comparer entre elles.
 
 Au programme :
 
-- I. Définition
-- II. Valeurs identiques interdites
-- III. Méthodes de sets entre eux
-- IV. Exercices
-- V. Aller plus loin
+- [I. Définition](#18-i-définition)
+- [II. Valeurs identiques interdites](#18-ii-valeurs-identiques-interdites)
+- [III. Méthodes de sets entre eux](#18-iii-méthodes-de-sets-entre-eux)
+- [IV. Exercices](#18-iv-exercices)
+- [V. Aller plus loin](#18-v-aller-plus-loin)
+
+<a id="18-i-définition"></a>
 
 ## I. Définition
 
@@ -25,6 +27,8 @@ Le set est un type de Collection dans Python. Il n'est **pas ordonné**, c'est-�
 ```python
 mon_set = {"mon", "super", "set"}
 ```
+
+<a id="18-ii-valeurs-identiques-interdites"></a>
 
 ## II. Valeurs identiques interdites
 
@@ -39,6 +43,8 @@ print(duplicats_interdit) # {1, 2, 3}
 my_list = [1, 2, 3, 1]
 print(set(my_list)) # {1, 2, 3}
 ```
+
+<a id="18-iii-méthodes-de-sets-entre-eux"></a>
 
 ## III. Méthodes de sets entre eux
 
@@ -82,7 +88,11 @@ print(union) # {'rhubarbe', 'kaki', 'orange', 'banane', 'poire', 'pomme'}
 
 > 📌 [Liste exhaustive des méthodes de set](https://www.w3schools.com/python/python_sets_methods.asp).
 
+<a id="18-iv-exercices"></a>
+
 ## IV. Exercices
+
+## Exercices
 
 ### Exercice 1 — Union, éléments communs, éléments distincts
 
@@ -118,6 +128,8 @@ print(set_1.symmetric_difference(set_2))
 Deux particularités de ce jeu de données méritent un arrêt : `True` et `1` d'une part, `False` et `0` d'autre part, se valent en Python — un set contenant `True` et `1` ne garderait qu'une de ces deux valeurs. Et `2` (entier) comme `2.2` (flottant) sont deux valeurs différentes, toutes deux conservées.
 
 </details>
+
+<a id="18-v-aller-plus-loin"></a>
 
 ## V. Aller plus loin
 

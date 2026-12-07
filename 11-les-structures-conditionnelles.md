@@ -14,11 +14,13 @@ la place des gardes.
 
 Au programme :
 
-- I. Une condition, des branches
-- II. L'importance de l'indentation
-- III. L'opérateur ternaire
-- IV. Les opérateurs logiques
-- V. Le `match case`
+- [I. Une condition, des branches](#11-i-une-condition-des-branches)
+- [II. L'importance de l'indentation](#11-ii-limportance-de-lindentation)
+- [III. L'opérateur ternaire](#11-iii-lopérateur-ternaire)
+- [IV. Les opérateurs logiques](#11-iv-les-opérateurs-logiques)
+- [V. Le `match case`](#11-v-le-match-case)
+
+<a id="11-i-une-condition-des-branches"></a>
 
 ## I. Une condition, des branches
 
@@ -82,6 +84,8 @@ else:                           # ne sera jamais évaluée
 
 Dès qu'une branche est vraie, les suivantes ne sont **pas** évaluées. C'est commode, et c'est aussi ce qui rend l'ordre des tests important : placez le plus restrictif en premier.
 
+<a id="11-ii-limportance-de-lindentation"></a>
+
 ## II. L'importance de l'indentation
 
 En Python, **l'indentation est extrêmement importante** : c'est elle qui remplace les accolades de la plupart des autres langages pour délimiter un bloc. Il est donc important que le code situé dans une des branches de la condition **soit décalé d'un cran** par rapport à la condition elle-même.
@@ -96,6 +100,8 @@ print("majeur") # ce code soulèvera une erreur IndentationError
 > viennent : boucles, fonctions, `match case`. Un bloc non indenté n'est pas un
 > bloc moins important, c'est une erreur — ou pire, un bloc qui fait autre chose
 > que ce que vous vouliez.
+
+<a id="11-iii-lopérateur-ternaire"></a>
 
 ## III. L'opérateur ternaire
 
@@ -119,6 +125,8 @@ print(min_value) # Output: 10
 ```
 
 Lisez-le de gauche à droite comme une phrase : « `min_value` vaut `x` **si** `x` est plus petit que `y`, **sinon** `y` ».
+
+<a id="11-iv-les-opérateurs-logiques"></a>
 
 ## IV. Les opérateurs logiques
 
@@ -157,6 +165,8 @@ Matrice des opérateurs logiques :
 | 1 | 1 | 1 | 1 | 0 | 0 |
 
 La dernière ligne est celle qui piège le plus : `A OR B` est vrai dès qu'**au moins** une des deux est vraie, y compris les deux. Si vous voulez « l'un ou l'autre, mais pas les deux », c'est `^` (OU exclusif) qu'il faut.
+
+<a id="11-v-le-match-case"></a>
 
 ## V. Le `match case`
 
@@ -220,6 +230,8 @@ for coord in coords:
 > langages dans lesquels le match case est implémenté, ici le mot `break` n'est
 > pas obligatoire entre les différents cas : un cas exécuté ne « tombe » pas dans
 > le suivant.
+
+## Exercices
 
 ### Exercice 1 — Pair, impair, ou n'importe quoi
 

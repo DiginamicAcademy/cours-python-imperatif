@@ -12,16 +12,20 @@ première de tout ce qui suivra.
 
 Au programme :
 
-- I. Définition
-- II. Création d'un environnement Python
-- III. Exercices
-- IV. Aller plus loin
+- [I. Définition](#24-i-définition)
+- [II. Création d'un environnement Python](#24-ii-création-dun-environnement-python)
+- [III. Exercices](#24-iii-exercices)
+- [IV. Aller plus loin](#24-iv-aller-plus-loin)
+
+<a id="24-i-définition"></a>
 
 ## I. Définition
 
 Un environnement virtuel est une version de python indépendante de la version installée sur le système d'exploitation. Il contiendra également des librairies différentes que le python natif, en fonction des besoin du projet.
 
 ![Deux sorties de `pip list` côte à côte : à gauche, un interpréteur déjà chargé de bibliothèques de données ; à droite, un environnement neuf où ne figurent que `pip`, `setuptools` et `wheel`](assets/venv-pip-list.png)
+
+<a id="24-ii-création-dun-environnement-python"></a>
 
 ## II. Création d'un environnement Python
 
@@ -65,7 +69,11 @@ Vous devriez voir le chemin de dossier de l'interpréteur courant, et il devrait
 deactivate
 ```
 
+<a id="24-iii-exercices"></a>
+
 ## III. Exercices
+
+## Exercices
 
 ### Exercice 1 — Création et activation d'un environnement virtuel
 
@@ -134,6 +142,8 @@ pip list
 C'est la seconde liste qui porte tout l'enjeu de ce chapitre : `requests` et `flask` y ont disparu. Ils avaient été installés dans l'environnement virtuel, et l'installation partagée du système, elle, est restée intacte.
 
 </details>
+
+<a id="24-iv-aller-plus-loin"></a>
 
 ## IV. Aller plus loin
 

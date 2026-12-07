@@ -14,12 +14,14 @@ faut savoir lire plus que produire.
 
 Au programme :
 
-- I. La boucle `for`
-- II. La boucle `for… else`
-- III. La boucle `while`
-- IV. `continue` et `break`
-- V. Les compréhensions de listes
-- VI. `any()` et `all()`
+- [I. La boucle `for`](#16-i-la-boucle-for)
+- [II. La boucle `for… else`](#16-ii-la-boucle-for-else)
+- [III. La boucle `while`](#16-iii-la-boucle-while)
+- [IV. `continue` et `break`](#16-iv-continue-et-break)
+- [V. Les compréhensions de listes](#16-v-les-compréhensions-de-listes)
+- [VI. `any()` et `all()`](#16-vi-any-et-all)
+
+<a id="16-i-la-boucle-for"></a>
 
 ## I. La boucle `for`
 
@@ -59,6 +61,8 @@ for index, char in enumerate(ma_liste):
 
 C'est l'`enumerate()` du chapitre sur les tuples, retrouvé ici dans une boucle : deux variables après le `for`, parce que `enumerate()` fournit un couple `(index, valeur)` à chaque tour — on le « déballle » directement.
 
+<a id="16-ii-la-boucle-for-else"></a>
+
 ## II. La boucle `for… else`
 
 Cette boucle se comporte comme une boucle `for` à l'exception qu'une branche `else` est placée **au niveau du `for`** (et non dans le `if` de l'intérieur) : elle s'exécute si la boucle s'est terminée normalement, c'est-à-dire si aucun `break` n'a été rencontré.
@@ -77,6 +81,8 @@ else:
 Lisons le parcours : aucun élément n'est `True`, donc aucun `break` n'est exécuté, la boucle va jusqu'au bout, et le `else` s'affiche. Si un seul `True` s'était trouvé, le `break` aurait coupé la boucle **et** sauté le `else`.
 
 C'est une particularité de Python, qui surprend même des développeurs expérimentés : le `else` d'une boucle répond à « **est-ce que je suis allé au bout ?** », pas à « est-ce que le test a échoué ? ». Il est à son place quand on cherche quelque chose : `else` = « je ne l'ai pas trouvé ».
+
+<a id="16-iii-la-boucle-while"></a>
 
 ## III. La boucle `while`
 
@@ -102,6 +108,8 @@ while x < total:
 > de la boucle.
 
 Le choix entre les deux boucles se pose dès qu'on écrit : avec un **nombre d'éléments à parcourir**, prenez `for` ; avec une **condition à attendre** — une saisie valide, une valeur atteinte, un fichier à lire — prenez `while`. Si vous vous surprenez à écrire un compteur et à l'incrémenter vous-même dans un `while`, c'est généralement un `for` qui demande à sortir.
+
+<a id="16-iv-continue-et-break"></a>
 
 ## IV. `continue` et `break`
 
@@ -138,6 +146,8 @@ for x in ma_liste:
 ```
 
 À comparer avec `continue` : ici le `4` et le `5` ne seront jamais traités, la boucle est terminée. `break` est le geste naturel dès qu'on a **trouvé ce qu'on cherchait** — continuer à chercher coûte du temps pour rien.
+
+<a id="16-v-les-compréhensions-de-listes"></a>
 
 ## V. Les compréhensions de listes
 
@@ -189,6 +199,8 @@ Les deux blocs font la même chose. Pour lire une compréhension, retrouvez l'or
 > Cette ligne est un cas d'école : elle fonctionne, et personne ne la relit sans
 > la dérouler dans sa tête. Un `for` explicite sur six lignes aurait été plus
 > clair — et c'est l'exemple à éviter, pas à copier.
+
+<a id="16-vi-any-et-all"></a>
 
 ## VI. `any()` et `all()`
 
@@ -254,6 +266,8 @@ if any([x < 10 for x in notes]):
 ```
 
 **Une précision utile.** Le deuxième exemple de la version d'origine testait `x >= 10`, ce qui est vrai pour presque toutes les notes : le message s'affichait donc quoi qu'il arrive, pour une raison inverse de celle annoncée. Pour repérer une note sous 10, la condition est `x < 10` — c'est ce que montre le code ci-dessus, et c'est ce que vous écrirez à l'exercice 7.
+
+## Exercices
 
 ### Exercice 1 — L'intrus
 

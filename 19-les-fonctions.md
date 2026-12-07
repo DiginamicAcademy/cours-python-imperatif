@@ -13,16 +13,18 @@ Tout le reste du cours, et tout programme un peu honnête, repose dessus.
 
 Au programme :
 
-- I. Définitions
-- II. Le mot clé `return`
-- III. Valeur de retour d'une fonction
-- IV. Les paramètres d'une fonction
-- V. Hiérarchie du code
-- VI. Les fonctions `lambda`
-- VII. Passage d'un paramètre par référence
-- VIII. Récursivité
-- IX. Exercices
-- X. Aller plus loin
+- [I. Définitions](#19-i-définitions)
+- [II. Le mot clé `return`](#19-ii-le-mot-clé-return)
+- [III. Valeur de retour d'une fonction](#19-iii-valeur-de-retour-dune-fonction)
+- [IV. Les paramètres d'une fonction](#19-iv-les-paramètres-dune-fonction)
+- [V. Hiérarchie du code](#19-v-hiérarchie-du-code)
+- [VI. Les fonctions `lambda`](#19-vi-les-fonctions-lambda)
+- [VII. Passage d'un paramètre par référence](#19-vii-passage-dun-paramètre-par-référence)
+- [VIII. Récursivité](#19-viii-récursivité)
+- [IX. Exercices](#19-ix-exercices)
+- [X. Aller plus loin](#19-x-aller-plus-loin)
+
+<a id="19-i-définitions"></a>
 
 ## I. Définitions
 
@@ -43,6 +45,8 @@ result = add(2, 3)
 print(result)
 ```
 
+<a id="19-ii-le-mot-clé-return"></a>
+
 ## II. Le mot clé `return`
 
 Le mot clé `return` permet de signaler à la fonction qu'elle doit **retourner une valeur**. Une fois le `return` exécuté, nous **sortons** de la fonction et toute ligne de code qui se situerait à la suite de cette instruction `return` ne sera **jamais exécutée**.
@@ -56,6 +60,8 @@ def increment(x):
 print(increment(2))
 ```
 
+<a id="19-iii-valeur-de-retour-dune-fonction"></a>
+
 ## III. Valeur de retour d'une fonction
 
 Une fonction retourne **toujours** quelque chose, même s'il n'y a pas de `return` dans sa définition. Ainsi la valeur retournée dans ce cas sera `None`.
@@ -67,6 +73,8 @@ def do_nothing():
 
 print(do_nothing())
 ```
+
+<a id="19-iv-les-paramètres-dune-fonction"></a>
 
 ## IV. Les paramètres d'une fonction
 
@@ -95,6 +103,8 @@ print(dire_bonjour())           # Coucou mystérieux inconnu !
 ```
 
 > ⚠️ Si vous définissez des paramètres par défaut avec des paramètres obligatoires, vous devez vous assurer que les paramètres par défaut sont déclarés après tous les paramètres requis.
+
+<a id="19-v-hiérarchie-du-code"></a>
 
 ## V. Hiérarchie du code
 
@@ -164,17 +174,23 @@ pprint(locals())
 
 On voit ici que `variable_local` n'est pas accessible depuis l'espace global, mais que l'intégralité de l'espace global depuis l'intérieur de la fonction `faire_un_truc()` est disponible.
 
+<a id="19-vi-les-fonctions-lambda"></a>
+
 ## VI. Les fonctions `lambda`
 
 Les fonctions `lambda` ou fonctions anonymes sont des fonctions n'ayant pas de nom et qui sont placées en paramètres d'autres fonctions. Elles sont alors appelées des `callback`.
 
 Les fonctions anonymes sont présentes dans l'exemple de la méthode `filter()` du chapitre sur [les listes](14-les-listes.md), et dans le chapitre pour [trier un dictionnaire](17-les-dictionnaires.md).
 
+<a id="19-vii-passage-dun-paramètre-par-référence"></a>
+
 ## VII. Passage d'un paramètre par référence
 
 Comme nous l'avons vu lorsque nous avons parlé des [objets muables et immuables](13-les-objets-muables-et-immuables.md), certains objets sont passés par **valeur**, d'autres par **référence**. Les objets [immuables](13-les-objets-muables-et-immuables.md) comme les nombres sont passés par **valeur**, c'est-à-dire qu'une **copie** de l'objet est créée lorsqu'ils sont appelés dans la fonction, et l'objet originel **n'est pas altéré**.
 
 Au contraire, les listes qui sont des objets **muables**, vont être passées par **référence**, c'est-à-dire par **adresse mémoire**, et seront altérées dans la fonction. On en a vu un exemple dans le code du titre « Espace global et espace local ».
+
+<a id="19-viii-récursivité"></a>
 
 ## VIII. Récursivité
 
@@ -253,7 +269,11 @@ def show_tree(dir=".", indent=""):
 show_tree()
 ```
 
+<a id="19-ix-exercices"></a>
+
 ## IX. Exercices
+
+## Exercices
 
 ### Exercice 1 — Une fonction racine carrée
 
@@ -410,6 +430,8 @@ find_maze_exit(maze, 0, 0)
 Le marquage `m[y][x] = -1` est la clé : la case visitée cesse d'être un chemin possible, ce qui empêche la fonction de repartir en arrière et de boucler indéfiniment. C'est exactement le piège des « quatre 1 en carré » annoncé dans l'énoncé.
 
 </details>
+
+<a id="19-x-aller-plus-loin"></a>
 
 ## X. Aller plus loin
 

@@ -13,10 +13,12 @@ contenu identique.
 
 Au programme :
 
-- I. Définir un tuple
-- II. Convertir entre liste et tuple
-- III. Immuable, mais pas blindé
-- IV. Quel intérêt ?
+- [I. Définir un tuple](#15-i-définir-un-tuple)
+- [II. Convertir entre liste et tuple](#15-ii-convertir-entre-liste-et-tuple)
+- [III. Immuable, mais pas blindé](#15-iii-immuable-mais-pas-blindé)
+- [IV. Quel intérêt ?](#15-iv-quel-intérêt)
+
+<a id="15-i-définir-un-tuple"></a>
 
 ## I. Définir un tuple
 
@@ -29,6 +31,8 @@ mon_tuple_mix = ("coucou", True, 45, [1, 2, 3])
 ```
 
 Comme une liste, un tuple accepte des types différents et peut contenir une autre collection. Comme une liste aussi, il est **ordonné** : `mon_tuple[0]` vaut `1`, `mon_tuple[-1]` vaut `3`. Ce qui change, c'est ce que vous avez le droit de faire **après**.
+
+<a id="15-ii-convertir-entre-liste-et-tuple"></a>
 
 ## II. Convertir entre liste et tuple
 
@@ -43,6 +47,8 @@ print(tuple([1, 2, 3])) # (1, 2, 3)
 
 Ces deux allers-retours sont le moyen le plus simple de travailler sur un tuple : on le convertit en liste, on modifie, on reconvertit. Vous ferez exactement cela dans l'exercice 1.
 
+<a id="15-iii-immuable-mais-pas-blindé"></a>
+
 ## III. Immuable, mais pas blindé
 
 On ne peut certes pas modifier un tuple, mais on peut modifier les **objets muables** qui appartiennent au tuple.
@@ -56,6 +62,8 @@ print(mon_tuple_mix)     # ('coucou', True, 45, [42, 2, 3])
 
 Lisons la ligne de droite à gauche : `mon_tuple_mix[3]` désigne la liste `[1, 2, 3]` — le tuple, lui, ne bouge pas, on ne remplace aucun de ses éléments — puis `[0] = 42` modifie **cette liste**, qui est muable. Ce que le tuple garantit, c'est la stabilité de **ses références** : ni ajout, ni retrait, ni remplacement d'un élément (`mon_tuple_mix[1] = 200` lève une `TypeError`). Ce qu'il ne garantit pas, c'est le contenu des objets muables qu'il héberge.
 
+<a id="15-iv-quel-intérêt"></a>
+
 ## IV. Quel intérêt ?
 
 Les tuples proposent moins de fonctionnalités mais apportent de **meilleures performances**. C'est une structure de données à privilégier lorsque l'on sait d'avance le nombre d'éléments qu'il y aura dans notre collection et qu'on n'a pas besoin d'y faire des opérations d'ajout, de modification ou de suppression.
@@ -67,6 +75,8 @@ Trois situations où le tuple est le bon choix :
 - un **retour multiple** depuis une fonction, comme le renvoie `enumerate()` vu au chapitre suivant.
 
 Le réflexe inverse est tout aussi simple : dès qu'il faut ajouter, retirer ou trier, on prend une liste.
+
+## Exercices
 
 ### Exercice 1 — Créer, convertir, reconvertir
 

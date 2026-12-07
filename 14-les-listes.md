@@ -14,12 +14,14 @@ les index.
 
 Au programme :
 
-- I. Ce qu'est une liste
-- II. Ajouter ou retirer des éléments
-- III. Récupérer les éléments d'une liste
-- IV. Les slices
-- V. Diverses méthodes de liste
-- VI. Les ranges
+- [I. Ce qu'est une liste](#14-i-ce-quest-une-liste)
+- [II. Ajouter ou retirer des éléments](#14-ii-ajouter-ou-retirer-des-éléments)
+- [III. Récupérer les éléments d'une liste](#14-iii-récupérer-les-éléments-dune-liste)
+- [IV. Les slices](#14-iv-les-slices)
+- [V. Diverses méthodes de liste](#14-v-diverses-méthodes-de-liste)
+- [VI. Les ranges](#14-vi-les-ranges)
+
+<a id="14-i-ce-quest-une-liste"></a>
 
 ## I. Ce qu'est une liste
 
@@ -35,6 +37,8 @@ liste_mix     = [1, "Super", True, [1, 2, "Bonjour"]]
 Les listes reposent sur un système d'index, ce qui en fait des objets **ordonnés**. Les fonctions qui sont appliquées à une liste vont changer la valeur de la liste en mémoire : c'est un objet [muable](13-les-objets-muables-et-immuables.md).
 
 Ce dernier point est le plus important du chapitre. `liste_mix` contient un nombre, une chaîne, un booléen **et une autre liste** : une liste n'est pas une « ligne de cases », c'est une suite de références vers des objets, de n'importe quel type.
+
+<a id="14-ii-ajouter-ou-retirer-des-éléments"></a>
 
 ## II. Ajouter ou retirer des éléments
 
@@ -96,6 +100,8 @@ print(liste) # [1, 2, 4]
 
 `pop()` se distingue de `remove()` sur deux points : elle travaille par **index**, et elle **retourne** l'élément retiré — `x = liste.pop()` retire et récupère en même temps.
 
+<a id="14-iii-récupérer-les-éléments-dune-liste"></a>
+
 ## III. Récupérer les éléments d'une liste
 
 Pour accéder à un élément d'une liste, on utilise des index qui représentent l'ordre dans lequel l'élément est disposé.
@@ -114,6 +120,8 @@ print(ma_liste[-2])    # Retourne l'avant-dernier élément de la liste
 > ⚠️ **Index.** L'indice du premier élément d'une liste est toujours `0`. Le
 > deuxième est `1`. Et `ma_liste[-1]` est le dernier, sans avoir à connaître la
 > longueur de la liste.
+
+<a id="14-iv-les-slices"></a>
 
 ## IV. Les slices
 
@@ -164,6 +172,8 @@ print(ma_liste[::-1])  # [6, 5, 4, 3, 2, 1] - entièreté de la liste en sens in
 ```
 
 `[::-1]` — pas de -1, donc parcours à l'envers — est le réflexe le plus utile de toute cette section : il retourne une liste en trois caractères, sans tri et sans copie manuelle.
+
+<a id="14-v-diverses-méthodes-de-liste"></a>
 
 ## V. Diverses méthodes de liste
 
@@ -236,6 +246,8 @@ Le `lambda x: x > 100` est une **fonction écrite en ligne**, sans nom : « pr
 
 `join()` permet de joindre les éléments d'une liste dans une même chaîne, tandis que `split()` permet de séparer une chaîne en une liste (voir [Les méthodes de chaînes de caractères](08-les-methodes-de-chaines-de-caracteres.md)).
 
+<a id="14-vi-les-ranges"></a>
+
 ## VI. Les ranges
 
 Retourne un objet de type `range` qui, converti en liste, vous donne une suite de nombres avec un incrément de 1, commençant à la valeur `x` jusqu'à la valeur `y` exclue. Un troisième paramètre peut être ajouté pour paramétrer le pas.
@@ -253,6 +265,8 @@ Retrouvez la convention des slices : la borne de fin est exclue. `range(1, 10)`
 > ⚠️ Il faut transformer le résultat de `range` en liste avec la fonction
 > `list()`, sinon l'affichage vous surprendra ! Sans conversion, on affiche
 > l'objet `range` lui-même, et son nom — pas les nombres qu'il contient.
+
+## Exercices
 
 ### Exercice 1 — Plonger dans une liste
 

@@ -99,12 +99,6 @@ c'est là qu'il est manipulé, pas ici.
 - **Le module `venv`** — <https://docs.python.org/3.11/library/venv.html> — la création et l'activation d'un environnement virtuel.
 - **quote** — <https://pypi.org/project/quote/> — le paquet de citations employé par le travail pratique de fin de cours.
 
-## Dans ce cours
-
-- La plupart des chapitres proposent un ou plusieurs exercices, avec leur correction à déplier juste après : ils servent à s'exercer, pas à être notés.
-- Le travail pratique de fin de parcours mobilise tout le cours sur un seul livrable ; son énoncé et ses données sont fournis dans le dossier `tp/` du dépôt.
-- Les deux références qui resservent vraiment : la [documentation officielle](https://docs.python.org/3.11/), citée plus haut, et les chapitres eux-mêmes — ils renvoient à la documentation plutôt que de recopier une liste de méthodes.
-
 ---
 
 [← Chapitre précédent](24-les-environnements-virtuels.md) · [Sommaire](Readme.md)

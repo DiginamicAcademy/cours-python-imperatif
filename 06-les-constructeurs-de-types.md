@@ -11,9 +11,11 @@ des fabriques d'objets, c'est se donner le moyen de les converter sans deviner.
 
 Au programme :
 
-- I. Un type est une classe
-- II. Converter d'un type à un autre
-- III. Aller plus loin
+- [I. Un type est une classe](#06-i-un-type-est-une-classe)
+- [II. Converter d'un type à un autre](#06-ii-converter-dun-type-à-un-autre)
+- [III. Aller plus loin](#06-iii-aller-plus-loin)
+
+<a id="06-i-un-type-est-une-classe"></a>
 
 ## I. Un type est une classe
 
@@ -39,6 +41,8 @@ analyse la valeur écrite à droite du signe égal.
 
 Gardez pourtant la seconde en tête : elle devient indispensable quand le type n'est
 pas devinable, c'est-à-dire quand la valeur arrive d'une conversion.
+
+<a id="06-ii-converter-dun-type-à-un-autre"></a>
 
 ## II. Converter d'un type à un autre
 
@@ -75,6 +79,8 @@ langage : une chaîne qui ne décrit pas un nombre ne devient pas un nombre.
 
 Vous verrez au chapitre 07 pourquoi ce détail est capital : tout ce que saisit un
 utilisateur arrive sous forme de chaîne, et se convertit donc **explicitement**.
+
+## Exercices
 
 ### Exercice 1 — Types et conversions
 
@@ -119,6 +125,8 @@ partir des objets eux-mêmes. Les deux écritures se rencontrent ; la première
 plus directe.
 
 </details>
+
+<a id="06-iii-aller-plus-loin"></a>
 
 ## III. Aller plus loin
 

@@ -11,10 +11,12 @@ tient presque dans cette image : on range, on retrouve, on remplace.
 
 Au programme :
 
-- I. Ce que fait une variable
-- II. Des noms de variables valides
-- III. Affecter, et voir ce qu'on manipule
-- IV. Aller plus loin
+- [I. Ce que fait une variable](#01-i-ce-que-fait-une-variable)
+- [II. Des noms de variables valides](#01-ii-des-noms-de-variables-valides)
+- [III. Affecter, et voir ce qu'on manipule](#01-iii-affecter-et-voir-ce-quon-manipule)
+- [IV. Aller plus loin](#01-iv-aller-plus-loin)
+
+<a id="01-i-ce-que-fait-une-variable"></a>
 
 ## I. Ce que fait une variable
 
@@ -51,6 +53,8 @@ confort de développement certain, en contrepartie d'une perte de performance :
 vous ne gérez jamais la mémoire vous-même, et vous payez ce service en vitesse
 d'exécution.
 
+<a id="01-ii-des-noms-de-variables-valides"></a>
+
 ## II. Des noms de variables valides
 
 ### A. Les règles imposées par le langage
@@ -80,6 +84,8 @@ reliés par des `_`, comme `nombre_de_commandes`. D'autres langages préfèrent 
 [camel case](https://fr.wikipedia.org/wiki/Camel_case) (`nombreDeCommandes`) ou
 d'autres syntaxes. En Python, écrivez en `snake_case` : votre code deviendra
 immédiatement reconnaissable comme du Python.
+
+<a id="01-iii-affecter-et-voir-ce-quon-manipule"></a>
 
 ## III. Affecter, et voir ce qu'on manipule
 
@@ -112,6 +118,8 @@ directement sur la valeur. Vous avez rencontré ce vocabulaire au chapitre 00.1�
 une variable Python possède des caractéristiques et sait faire des choses. Nous
 n'irons pas plus loin sur ce point dans ce cours, mais gardez-le en tête : quand
 vous écrivez `ma_chaine.upper()`, vous utilisez exactement le même mécanisme.
+
+## Exercices
 
 ### Exercice 1 — Créer ses premières variables
 
@@ -193,6 +201,8 @@ et un chiffre en **deuxième** position ou plus est autorisé. Le contenu du tex
 affecté à `var_2` n'a aucune incidence sur la validité du nom.
 
 </details>
+
+<a id="01-iv-aller-plus-loin"></a>
 
 ## IV. Aller plus loin
 
