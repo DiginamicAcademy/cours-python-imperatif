@@ -13,7 +13,7 @@
 | Durée | 2 jours, soit 14 heures |
 | Mode de déroulement | Mixte : présentiel, distanciel ou combiné |
 | Encadrement | Formateur ou formatrice |
-| Version du cours | v0.3.20 |
+| Version du cours | v0.3.23 |
 | Mise à jour | 7 décembre 2026 |
 
 ## 2. Public visé
@@ -55,9 +55,9 @@ Ce sont les deux compétences de ce bloc que le module travaille ; les deux autr
 
 ## 5. Programme
 
-Le parcours est organisé sur deux journées de 7 heures, de 9h00 à 12h30 et de 13h30 à 17h00, avec une pause déjeuner de 12h30 à 13h30. Les durées des chapitres reprennent celles du cours ; les extensions facultatives sont intégrées au minutage et peuvent être abandonnées si le temps manque.
+Le parcours est organisé sur deux journées de 7 heures, de 9h00 à 12h30 et de 13h30 à 17h00, avec une pause déjeuner de 12h30 à 13h30. Les durées des chapitres reprennent le calibrage du cours ; les extensions facultatives retenues sont intégrées au minutage et peuvent être abandonnées si le temps manque.
 
-### Journée 1 : des données aux conditions
+### Journée 1 : les briques du langage
 
 | Horaire | Contenu | Durée |
 | --- | --- | --- |
@@ -112,7 +112,7 @@ Le parcours est organisé sur deux journées de 7 heures, de 9h00 à 12h30 et de
 | --- | --- | --- |
 | TP-01, Analyser deux jeux de données | environ 2 h, plus un approfondissement facultatif d'environ 45 min | Travail individuel, hors temps de présence, rendu noté |
 
-Le TP mobilise l'ensemble du programme sur deux jeux de données réels : un corpus de citations littéraires récupéré avec un module tiers, puis les passagers du Titanic lus avec le seul module standard `csv`. Les livrables exigés sont `citations.py` et `titanic.py` ; l'approfondissement facultatif produit `auteurs.py` et `classement_the.csv`.
+Le TP mobilise l'ensemble du programme sur deux jeux de données réels : un corpus de citations littéraires récupéré avec un module tiers, puis les passagers du Titanic lus avec le seul module standard `csv`. Les livrables exigés sont `citations.py` et `titanic.py` ; l'approfondissement facultatif fournit `auteurs.py` et `classement_the.csv`.
 
 ## 6. Méthodes pédagogiques
 
@@ -139,7 +139,7 @@ Le TP mobilise l'ensemble du programme sur deux jeux de données réels : un cor
 Deux instruments sont prévus :
 
 - **QCM évaluatif** : 15 questions à choix unique, 20 minutes, seuil de réussite fixé à 0,7 (11 réponses justes sur 15). Il porte sur les chapitres 01 à 24.
-- **TP intégrateur noté** : travail individuel d'environ 2 h, hors temps de présence, complété par un approfondissement facultatif d'environ 45 min. Les livrables exigés sont `citations.py` et `titanic.py` ; l'approfondissement produit `auteurs.py` et `classement_the.csv`. Une note unique porte sur l'ensemble du TP.
+- **TP intégrateur noté** : travail individuel d'environ 2 h, hors temps de présence, complété par un approfondissement facultatif d'environ 45 min. Les livrables exigés sont `citations.py` et `titanic.py` ; l'approfondissement fournit `auteurs.py` et `classement_the.csv`. Une note unique porte sur l'ensemble du TP.
 
 Les exercices des chapitres sont formatifs et ne sont pas notés ; leur correction est fournie sous l'énoncé. Le TP comporte une auto-évaluation sous forme de liste de contrôle, à remplir avant le rendu.
 
@@ -151,7 +151,7 @@ La formation peut se dérouler en présentiel, en distanciel ou en mode mixte. �
 
 ## 10. Ressources
 
-Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy/cours-python-imperatif](https://github.com/DiginamicAcademy/cours-python-imperatif), version v0.3.20. Chaque chapitre est résumé ci-dessous avec les objectifs pédagogiques qu'il sert.
+Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy/cours-python-imperatif](https://github.com/DiginamicAcademy/cours-python-imperatif), version v0.3.23. Chaque chapitre est résumé ci-dessous avec les objectifs pédagogiques qu'il sert.
 
 ### Journée 1
 
@@ -167,7 +167,7 @@ Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy
 - **07, Intéragir avec l'utilisateur.** Apprend à lire une saisie avec `input()` et à convertir le texte reçu vers le type attendu. Portée : O1 et O2, en reliant lecture, conversion et affichage.
 - **08, Les méthodes de chaînes de caractères.** Parcourt les méthodes de casse, de remplacement, de découpage, de contrôle, de comptage et de recherche, et montre `help()`. Portée : O4 et O1, en outillant la transformation et l'affichage du texte.
 - **09, Les opérateurs mathématiques.** Présente les opérateurs arithmétiques, la bibliothèque `math`, les assignations composées, les comparaisons et l'opérateur `in`. Portée : O1 et O5, en fournissant les calculs et les tests dont les conditions ont besoin.
-- **10, Formatter les chaînes de caractères.** Compare les f-strings, `format()`, les options de formatage, l'opérateur `%` et la concaténation avec `+`. Portée : O4, en montrant comment produire un texte lisible à partir de valeurs.
+- **10, Formatter les chaînes de caractères.** Compare les f-strings, `format()`, les options de formatage, l'opérateur `%` et la concaténation avec `+`. Portée : O4, en montrant comment écrire un texte lisible à partir de valeurs.
 - **11, Les structures conditionnelles.** Traite `if`, `elif`, `else`, l'indentation, l'opérateur ternaire, les opérateurs logiques et `match case`. Portée : O5, en apprenant à traduire un énoncé en branches et à éviter les pièges d'ordre.
 - **12, Les modules standards de Python.** Montre ce qu'est un module, comment utiliser la bibliothèque standard, manipuler l'arborescence et les fichiers avec `os` puis `pathlib`, lister les éléments d'un module avec `dir()` et créer son propre module. Portée : O7, en ouvrant la bibliothèque livrée avec Python.
 - **13, Les objets muables et immuables.** Distingue les objets modifiables sur place des objets immuables et tire les conséquences pour le code. Portée : O3, en expliquant ce que devient une valeur quand elle est partagée entre plusieurs noms ou passée à une fonction.
@@ -200,4 +200,4 @@ Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy
 
 ## 11. Mise à jour
 
-Syllabus mis à jour le 7 décembre 2026. Il correspond à la version v0.3.20 du cours. Le référentiel RNCP a été consulté le 7 décembre 2026 : fiche RNCP37873, [https://www.francecompetences.fr/recherche/rncp/37873/](https://www.francecompetences.fr/recherche/rncp/37873/).
+Syllabus mis à jour le 7 décembre 2026. Il correspond à la version v0.3.23 du cours. Le référentiel RNCP a été consulté le 7 décembre 2026 : fiche RNCP37873, [https://www.francecompetences.fr/recherche/rncp/37873/](https://www.francecompetences.fr/recherche/rncp/37873/).
