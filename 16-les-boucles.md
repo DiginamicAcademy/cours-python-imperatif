@@ -187,7 +187,7 @@ Les deux blocs font la même chose. Pour lire une compréhension, retrouvez l'or
 >
 > Les compréhensions de liste proposent une fonctionnalité intéressante pour faire
 > des opérations sur des listes, mais comme pour
-> [l'assignation parallèle et les variables multiples](05-variables-notions-plus-avancees.md)
+> [l'assignation parallèle et les variables multiples](05-les-affectations.md)
 > ou [l'opérateur ternaire](11-les-structures-conditionnelles.md), elles sont à
 > utiliser avec mesure et doivent être évitées lorsque cela met en péril la
 > lisibilité de votre code.

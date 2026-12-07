@@ -53,7 +53,7 @@ footer: "![height:20px](assets/Logo-diginamic-color-blk.png)"
 | 02 | Les chaînes de caractères | 11 | Conditions | 20 | Arguments flexibles |
 | 03 | Les nombres | 12 | Modules standards | 21 | Annotations de type |
 | 04 | Les booléens | 13 | Muable et immuable | 22 | Documentation |
-| 05 | Variables avancées | 14 | Les listes | 23 | Les modules |
+| 05 | Les affectations | 14 | Les listes | 23 | Les modules |
 | 06 | Constructeurs de types | 15 | Les tuples | 24 | Environnements virtuels |
 
 ---
@@ -386,23 +386,9 @@ Que vaut `True + 3` ?
 
 <!-- _class: lead -->
 
-# 05 - Les variables, notions plus avancées
+# 05 - Les affectations multiples et parallèles
 
-## Deux variables peuvent désigner un seul objet
-
----
-
-## Ce que renvoie `id()`
-
-```python
-ma_variable = 55
-print("id de ma_variable: ", id(ma_variable))
-```
-
-- `id()` ne renvoie **pas** une adresse mémoire : un **identifiant unique**, géré par Python.
-- Ce qui compte est ce qu'on en déduit : **deux variables qui affichent le même `id()` désignent le même objet**.
-
-![Deux variables désignent d'abord le même objet, puis deux objets distincts w:620](assets/python_reference_variables.png)
+## Une valeur, ou plusieurs, sur une seule ligne
 
 ---
 
@@ -426,12 +412,13 @@ Une seule ligne, trois découpes différentes, trois variables : personne ne po
 
 <!-- _class: exercise -->
 
-## EXERCICE 1 — Utiliser la fonction `id()` (≈ 3 min)
+## EXERCICE — Échanger deux variables (≈ 3 min)
 
-- Initialisez une variable `x` avec une valeur entière.
-- Utilisez la fonction `id()` pour afficher l'identifiant de `x`.
+- Posez `message1 = "Hello"` et `message2 = "World"` sur une seule ligne.
+- Échangez leurs valeurs sans variable temporaire.
+- Affichez-les pour vérifier.
 
-**Qui corrige :** un volontaire, une ligne au projecteur.
+**Qui corrige :** un volontaire, une ligne au projecteur.
 
 ---
 

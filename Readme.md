@@ -46,7 +46,7 @@ Vous serez capable de :
 | 02 | [Les chaînes de caractères](02-les-chaines-de-caracteres.md) | 16 | [Les boucles](16-les-boucles.md) |
 | 03 | [Les nombres](03-les-nombres.md) | 17 | [Les dictionnaires](17-les-dictionnaires.md) |
 | 04 | [Les booléens](04-les-booleens.md) | 18 | [Les sets](18-les-sets.md) |
-| 05 | [Les variables, notions plus avancées](05-variables-notions-plus-avancees.md) | 19 | [Les fonctions](19-les-fonctions.md) |
+| 05 | [Les affectations](05-les-affectations.md) | 19 | [Les fonctions](19-les-fonctions.md) |
 | 06 | [Les constructeurs de types](06-les-constructeurs-de-types.md) | 20 | [Les arguments flexibles](20-les-arguments-flexibles.md) |
 | 07 | [Intéragir avec l'utilisateur](07-interaction-avec-lutilisateur.md) | 21 | [Les annotations de type](21-les-annotations-de-type.md) |
 | 08 | [Les méthodes de chaînes de caractères](08-les-methodes-de-chaines-de-caracteres.md) | 22 | [Les différentes documentations](22-les-differentes-documentations.md) |

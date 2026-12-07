@@ -1,4 +1,4 @@
-[← Chapitre précédent](03-les-nombres.md) · [Sommaire](Readme.md) · [Chapitre suivant →](05-variables-notions-plus-avancees.md)
+[← Chapitre précédent](03-les-nombres.md) · [Sommaire](Readme.md) · [Chapitre suivant →](05-les-affectations.md)
 
 # 04 - Les booléens
 
@@ -97,4 +97,4 @@ façon.
 
 ---
 
-[← Chapitre précédent](03-les-nombres.md) · [Sommaire](Readme.md) · [Chapitre suivant →](05-variables-notions-plus-avancees.md)
+[← Chapitre précédent](03-les-nombres.md) · [Sommaire](Readme.md) · [Chapitre suivant →](05-les-affectations.md)

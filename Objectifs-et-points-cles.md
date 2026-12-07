@@ -142,26 +142,20 @@ Chaque chapitre du support n'en porte plus que le renvoi.
   reste est vrai.
 - `bool([0])` est `True` : c'est le **contenant** qui est jugé, pas le contenu.
 
-## 05 - Les variables, notions plus avancées
+## 05 - Les affectations multiples et parallèles
 
-À l'issue de ce chapitre, vous serez capable de :
+À l'issue de ce chapitre, vous serez capable de :
 
-- **Lire** la valeur renvoyée par la fonction `id()` et dire ce qu'elle représente.
-- **Prévoir** si deux variables partagent le même objet, avant et après réaffectation.
 - **Écrire** une affectation multiple et une affectation parallèle.
 - **Échanger** les valeurs de deux variables sans variable temporaire.
 - **Repérer** les écritures compactes illisibles et les éviter.
 
 ### Points clés
 
-- `id()` renvoie un **identifiant d'objet**, pas une adresse mémoire ; deux `id()`
-  égaux signifient deux noms sur **un même objet**.
-- `b = a` **ne copie pas** : il ajoute une étiquette. `a = ...` **réaffecte** : il
-  déplace l'étiquette.
-- Affectation **multiple** : `a = b = c = 0`. Affectation **parallèle** :
+- Affectation **multiple** : `a = b = c = 0`. Affectation **parallèle** :
   `a, b = 2, 3`.
 - L'échange `a, b = b, a` ne demande aucune variable temporaire.
-- Une affectation parallèle à rallonge est une **dette de lisibilité** : on la
+- Une affectation parallèle à rallonge est une **dette de lisibilité** : on la
   découpe.
 
 ## 06 - Les constructeurs de types
