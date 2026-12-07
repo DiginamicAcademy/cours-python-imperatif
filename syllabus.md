@@ -13,7 +13,7 @@
 | Durée | 2 jours, soit 14 heures |
 | Mode de déroulement | Mixte : présentiel, distanciel ou combiné |
 | Encadrement | Formateur ou formatrice |
-| Version du cours | v0.3.27 |
+| Version du cours | v0.3.29 |
 | Mise à jour | 7 décembre 2026 |
 
 ## 2. Public visé
@@ -151,7 +151,7 @@ La formation peut se dérouler en présentiel, en distanciel ou en mode mixte. �
 
 ## 10. Ressources
 
-Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy/cours-python-imperatif](https://github.com/DiginamicAcademy/cours-python-imperatif), version v0.3.27. Chaque chapitre est résumé ci-dessous avec les objectifs pédagogiques qu'il sert.
+Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy/cours-python-imperatif](https://github.com/DiginamicAcademy/cours-python-imperatif), version v0.3.29. Chaque chapitre est résumé ci-dessous avec les objectifs pédagogiques qu'il sert.
 
 ### Journée 1
 
@@ -164,7 +164,7 @@ Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy
 - **04, Les booléens.** Présente les deux valeurs booléennes, leur lien avec les entiers et la conversion d'une valeur en vrai ou faux avec `bool()`. Portée : O2 et O5, en préparant les tests qui commandent les conditions.
 - **05, Les affectations multiples et parallèles.** Montre comment affecter la même valeur à plusieurs variables en une ligne, puis comment apparier plusieurs valeurs à plusieurs noms, y compris pour échanger deux variables sans variable temporaire ; il signale les écritures compactes illisibles. Portée : O1 et O2, en outillant l'affectation et en montrant que les valeurs déballées d'un tuple ou d'un dictionnaire gardent leur type.
 - **06, Les constructeurs de types.** Montre qu'un type est une classe et comment convertir une valeur d'un type à un autre. Portée : O2, en donnant les conversions qui permettent de choisir le type adapté.
-- **07, Intéragir avec l'utilisateur.** Apprend à lire une saisie avec `input()` et à convertir le texte reçu vers le type attendu. Portée : O1 et O2, en reliant lecture, conversion et affichage.
+- **07, Intéragir avec l'utilisateur.** Apprend à lire une saisie avec `input()`, dont la signature `input(prompt='') -> str` annonce une invite facultative et un résultat toujours de type chaîne, puis à convertir ce texte vers le type attendu. Portée : O1 et O2, en reliant lecture, conversion et affichage.
 - **08, Les méthodes de chaînes de caractères.** Parcourt les méthodes de casse, de remplacement, de découpage, de contrôle, de comptage et de recherche, et montre `help()`. Portée : O4 et O1, en outillant la transformation et l'affichage du texte.
 - **09, Les opérateurs mathématiques.** Présente les opérateurs arithmétiques, la bibliothèque `math`, les assignations composées, les comparaisons et l'opérateur `in`. Portée : O1 et O5, en fournissant les calculs et les tests dont les conditions ont besoin.
 - **10, Formatter les chaînes de caractères.** Compare les f-strings, `format()`, les options de formatage, l'opérateur `%` et la concaténation avec `+`. Portée : O4, en montrant comment écrire un texte lisible à partir de valeurs.
@@ -200,4 +200,4 @@ Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy
 
 ## 11. Mise à jour
 
-Syllabus mis à jour le 7 décembre 2026. Il correspond à la version v0.3.27 du cours. Le référentiel RNCP a été consulté le 7 décembre 2026 : fiche RNCP37873, [https://www.francecompetences.fr/recherche/rncp/37873/](https://www.francecompetences.fr/recherche/rncp/37873/).
+Syllabus mis à jour le 7 décembre 2026. Il correspond à la version v0.3.29 du cours. Le référentiel RNCP a été consulté le 7 décembre 2026 : fiche RNCP37873, [https://www.francecompetences.fr/recherche/rncp/37873/](https://www.francecompetences.fr/recherche/rncp/37873/).
