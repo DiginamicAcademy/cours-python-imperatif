@@ -283,6 +283,7 @@ print(prenom, age, majeur, voie)
 
 Deux pièges : le booléen s'écrit `True` avec une majuscule, et le nombre à virgule avec un **point** — `9,75` serait deux valeurs séparées par une virgule.
 
+
 ---
 
 <!-- _class: lead -->
@@ -290,6 +291,25 @@ Deux pièges : le booléen s'écrit `True` avec une majuscule, et le nombre à 
 # 02 - Les chaînes de caractères
 
 ## Délimiter, multilignes, échapper
+
+---
+
+## Une chaîne, c'est une suite de caractères
+
+```text
+   "  P    y    t    h    o    n  "
+      0    1    2    3    4    5
+```
+
+```python
+mot = "Python"
+print(mot[0], mot[-1])   # P n
+```
+
+- Chaque caractère a sa **place**, numérotée à partir de 0 : on y accède comme dans une liste.
+- On la parcourt de la même façon : `for lettre in mot`.
+- Cette idée d'un tableau de caractères indexé vient du **C** : en Python, une chaîne n'est pas un objet opaque, c'est une suite de caractères.
+
 
 ---
 
