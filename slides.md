@@ -743,14 +743,13 @@ Entre accolades, on peut mettre une **expression**, pas seulement un nom.
 
 ---
 
-## II, III, IV et V : les autres écritures
+## II, III, IV et V : les autres écritures
 
-- **`format()`** : une chaîne modèle réutilisable, avec des paramètres nommés.
-- **Les options de formatage** : largeurs, zéros de remplissage, codes de date.
+- **`format()`** : une chaîne modèle réutilisable, avec des paramètres nommés.
+- **Les options de formatage** : largeurs, zéros de remplissage, codes de date.
+- **`%`** et **`+`** : à reconnaître, pas à adopter.
 
-![Résumé des codes de formatage d'un objet date w:700](assets/formatage_date.png)
-
-- **`%`** et **`+`** : à reconnaître, pas à adopter.
+![Résumé des codes de formatage d'un objet date w:500](assets/formatage_date.png)
 
 ---
 
@@ -777,10 +776,21 @@ date_naissance = date(1992, 5, 26)
 
 ## Correction — Le bulletin de naissance
 
-- Le `B` majuscule de « Bobby » vient d'une **méthode de chaîne**, pas d'une réécriture à la main.
-- Le `0030` vient d'une **option de formatage**, pas d'une concaténation de zéros.
-- La date est produite par un **code de formatage**, pas en tapant mois, jour et année dans l'ordre.
+```python
+from datetime import date
 
+prenom = "bobby"
+age = 30
+date_naissance = date(1992, 5, 26)
+
+print(f"Bonjour, je m'appelle {prenom.capitalize()}, "
+      f"j'ai {age:04d} ans, "
+      f"je suis né le {date_naissance:%B %d %Y}.")
+```
+
+- `{prenom.capitalize()}` : une méthode de chaîne, pas une réécriture à la main.
+- `{age:04d}` : une option de formatage, pas des zéros collés à la main.
+- `{date_naissance:%B %d %Y}` : les codes de date produisent « May 26 1992 ».
 ---
 
 <!-- _class: lead -->
@@ -802,6 +812,34 @@ date_naissance = date(1992, 5, 26)
 | l'opérateur ternaire | une valeur choisie sur une ligne |
 | les opérateurs logiques | `and`, `or`, `not` |
 | `match case` | valeurs déterminées, motifs, conditions gardes |
+
+---
+
+## Une condition, c'est un arbre
+
+```
+        age >= 18 ?
+        ├── vrai ──► « majeur »
+        └── faux ──► « mineur »
+```
+
+- Une question posée une fois, **deux** branches, une seule exécutée.
+- L'arbre se lit de haut en bas : on ne descend que du côté où la réponse tombe.
+
+---
+
+## L'arbre grandit par le bas
+
+```
+        note >= 10 ?
+        ├── vrai ──► « admis »
+        └── faux ──► note >= 8 ?
+                     ├── vrai ──► « rattrapage »
+                     └── faux ──► « refusé »
+```
+
+- Une branche peut poser sa propre question : c'est `elif` dans le code.
+- Trois issues, trois chemins, jamais deux à la fois.
 
 ---
 
@@ -935,29 +973,26 @@ Trois exercices au chapitre : **Cinq nombres dans un fichier**, **Un âge avec 
 
 ---
 
-## Muable ou immuable : la liste complète
+## Muable ou immuable : ce que ça change
 
-- **Muables** — modifiés en mémoire, passés par **référence** : listes, dictionnaires, sets.
-- **Immuables** — les méthodes retournent une **copie modifiée**, passés par **valeur** : chaîne de caractères, nombres, tuples.
-- Nuance à garder : Python passe toujours l'objet ; un objet immuable ne peut simplement pas être modifié sur place.
-- Le réflexe à prendre pour chaque méthode : **modifie-t-elle sur place, ou retourne-t-elle un nouvel objet ?**
-
----
-
-## Ce que ça change dans votre code
+- **Muables**, modifiés en mémoire : listes, dictionnaires, sets.
+- **Immuables**, les méthodes retournent une **copie** : chaîne de caractères, nombres, tuples.
 
 ```python
 string_immuable = "coucou ca va ?"
 string_immuable.upper()
-
-print(string_immuable) # La string demeure inchangée car elle est immuable
+print(string_immuable)  # inchangée : la méthode a rendu une copie
 
 liste_muable = [1, 4, 3, 2]
 liste_muable.sort()
+print(liste_muable)     # [1, 2, 3, 4] : triée en mémoire
 
-print(liste_muable) # La liste sera triée en mémoire et changée pour toujours car elle est muable
+nombre = 10
+nombre + 1
+print(nombre)           # 10 : rien n'a été stocké
 ```
 
+- Le réflexe pour chaque méthode : **modifie-t-elle sur place, ou retourne-t-elle un nouvel objet ?**
 ---
 
 <!-- _class: exercise -->
