@@ -13,7 +13,7 @@
 | Durée | 2 jours, soit 14 heures |
 | Mode de déroulement | Mixte : présentiel, distanciel ou combiné |
 | Encadrement | Formateur ou formatrice |
-| Version du cours | v0.3.23 |
+| Version du cours | v0.3.25 |
 | Mise à jour | 7 décembre 2026 |
 
 ## 2. Public visé
@@ -69,7 +69,7 @@ Le parcours est organisé sur deux journées de 7 heures, de 9h00 à 12h30 et de
 | 10h30 à 10h45 | 02, Les chaînes de caractères | 15 min |
 | 10h45 à 10h55 | 03, Les nombres | 10 min |
 | 10h55 à 11h05 | 04, Les booléens | 10 min |
-| 11h05 à 11h30 | 05, Les variables, notions plus avancées | 25 min |
+| 11h05 à 11h30 | 05, Les affectations multiples et parallèles | 25 min |
 | 11h30 à 11h45 | 06, Les constructeurs de types | 15 min |
 | 11h45 à 11h55 | 07, Intéragir avec l'utilisateur | 10 min |
 | 11h55 à 12h30 | 08, Les méthodes de chaînes de caractères | 35 min |
@@ -151,7 +151,7 @@ La formation peut se dérouler en présentiel, en distanciel ou en mode mixte. �
 
 ## 10. Ressources
 
-Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy/cours-python-imperatif](https://github.com/DiginamicAcademy/cours-python-imperatif), version v0.3.23. Chaque chapitre est résumé ci-dessous avec les objectifs pédagogiques qu'il sert.
+Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy/cours-python-imperatif](https://github.com/DiginamicAcademy/cours-python-imperatif), version v0.3.25. Chaque chapitre est résumé ci-dessous avec les objectifs pédagogiques qu'il sert.
 
 ### Journée 1
 
@@ -162,7 +162,7 @@ Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy
 - **02, Les chaînes de caractères.** Explique comment délimiter une chaîne, l'écrire sur plusieurs lignes et échapper les caractères spéciaux. Portée : O1 et O2, en fournissant le type de base du texte.
 - **03, Les nombres.** Distingue les entiers des nombres à virgule et signale les limites du calcul flottant. Portée : O1 et O2, en précisant le choix et le comportement des types numériques.
 - **04, Les booléens.** Présente les deux valeurs booléennes, leur lien avec les entiers et la conversion d'une valeur en vrai ou faux avec `bool()`. Portée : O2 et O5, en préparant les tests qui commandent les conditions.
-- **05, Les variables, notions plus avancées.** Explique `id()`, les affectations multiples et parallèles, et le fait que deux noms peuvent désigner le même objet. Portée : O3, en montrant ce qu'est une référence et comment elle se partage.
+- **05, Les affectations multiples et parallèles.** Montre comment affecter la même valeur à plusieurs variables en une ligne, puis comment apparier plusieurs valeurs à plusieurs noms, y compris pour échanger deux variables sans variable temporaire ; il signale les écritures compactes illisibles. Portée : O1 et O2, en outillant l'affectation et en montrant que les valeurs déballées d'un tuple ou d'un dictionnaire gardent leur type.
 - **06, Les constructeurs de types.** Montre qu'un type est une classe et comment convertir une valeur d'un type à un autre. Portée : O2, en donnant les conversions qui permettent de choisir le type adapté.
 - **07, Intéragir avec l'utilisateur.** Apprend à lire une saisie avec `input()` et à convertir le texte reçu vers le type attendu. Portée : O1 et O2, en reliant lecture, conversion et affichage.
 - **08, Les méthodes de chaînes de caractères.** Parcourt les méthodes de casse, de remplacement, de découpage, de contrôle, de comptage et de recherche, et montre `help()`. Portée : O4 et O1, en outillant la transformation et l'affichage du texte.
@@ -200,4 +200,4 @@ Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy
 
 ## 11. Mise à jour
 
-Syllabus mis à jour le 7 décembre 2026. Il correspond à la version v0.3.23 du cours. Le référentiel RNCP a été consulté le 7 décembre 2026 : fiche RNCP37873, [https://www.francecompetences.fr/recherche/rncp/37873/](https://www.francecompetences.fr/recherche/rncp/37873/).
+Syllabus mis à jour le 7 décembre 2026. Il correspond à la version v0.3.25 du cours. Le référentiel RNCP a été consulté le 7 décembre 2026 : fiche RNCP37873, [https://www.francecompetences.fr/recherche/rncp/37873/](https://www.francecompetences.fr/recherche/rncp/37873/).
