@@ -258,7 +258,7 @@ Et l'usage impose le **snake_case** : `nombre_de_commandes`, pas `nombreDeComma
 - **Exercice 1**
 - **Exercice 2**
 
-[Énoncés et corrections, chapitre 01](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/01-les-variables.md)
+[Énoncés et corrections, chapitre 01](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/01-les-variables.md#exercices)
 
 ---
 
@@ -406,7 +406,7 @@ Une seule ligne, trois découpes différentes, trois variables : personne ne pou
 - **Exercice 3**
 - **Exercice 4**
 
-[Énoncés et corrections, chapitre 05](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/05-les-affectations.md)
+[Énoncés et corrections, chapitre 05](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/05-les-affectations.md#exercices)
 
 ---
 
@@ -481,7 +481,7 @@ error = int("Python") # lève une erreur
 
 - **Exercice 5**
 
-[Énoncés et corrections, chapitre 06](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/06-les-constructeurs-de-types.md)
+[Énoncés et corrections, chapitre 06](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/06-les-constructeurs-de-types.md#exercices)
 
 ---
 
@@ -513,7 +513,7 @@ input(prompt='') -> str
 - **Exercice 6**
 - **Exercice 7**
 
-[Énoncés et corrections, chapitre 07](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/07-interaction-avec-lutilisateur.md)
+[Énoncés et corrections, chapitre 07](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/07-interaction-avec-lutilisateur.md#exercices)
 
 ---
 
@@ -631,7 +631,7 @@ help('str.join')
 - **Exercice 10**
 - **Exercice 11**
 
-[Énoncés et corrections, chapitre 08](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/08-les-methodes-de-chaines-de-caracteres.md)
+[Énoncés et corrections, chapitre 08](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/08-les-methodes-de-chaines-de-caracteres.md#exercices)
 
 ---
 
@@ -682,7 +682,7 @@ help('str.join')
 - **Exercice 15**
 - **Exercice 16**
 
-[Énoncés et corrections, chapitre 09](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/09-les-operateurs-mathematiques.md)
+[Énoncés et corrections, chapitre 09](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/09-les-operateurs-mathematiques.md#exercices)
 
 ---
 
@@ -753,7 +753,7 @@ print(modele.format(x, y, x + y))
 
 - **Exercice 17**
 
-[Énoncés et corrections, chapitre 10](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/10-formatter-les-chaines-de-caracteres.md)
+[Énoncés et corrections, chapitre 10](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/10-formatter-les-chaines-de-caracteres.md#exercices)
 
 ---
 
@@ -868,7 +868,7 @@ Depuis Python 3.10. Au-delà de l'égalité de valeur : l'**égalité de motif*
 - **Exercice 19**
 - **Exercice 20**
 
-[Énoncés et corrections, chapitre 11](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/11-les-structures-conditionnelles.md)
+[Énoncés et corrections, chapitre 11](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/11-les-structures-conditionnelles.md#exercices)
 
 ---
 
@@ -921,7 +921,7 @@ print(randint(0, 5))
 - **Exercice 22**
 - **Exercice 23**
 
-[Énoncés et corrections, chapitre 12](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/12-les-modules-standards-de-python.md)
+[Énoncés et corrections, chapitre 12](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/12-les-modules-standards-de-python.md#exercices)
 
 ---
 
@@ -1103,7 +1103,7 @@ Même convention que les slices : la borne de fin est exclue. Sans `list()`, on
 - **Exercice 25**
 - **Exercice 26**
 
-[Énoncés et corrections, chapitre 14](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/14-les-listes.md)
+[Énoncés et corrections, chapitre 14](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/14-les-listes.md#exercices)
 
 ---
 
@@ -1248,7 +1248,7 @@ Compact ne rime pas avec qualité.
 - **Exercice 33**
 - **Exercice 34**
 
-[Énoncés et corrections, chapitre 15](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/15-les-boucles.md)
+[Énoncés et corrections, chapitre 15](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/15-les-boucles.md#exercices)
 
 ---
 
@@ -1373,7 +1373,7 @@ print(dict(sorted_dict))
 - **Exercice 37**
 - **Exercice 38**
 
-[Énoncés et corrections, chapitre 16](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/16-les-dictionnaires.md)
+[Énoncés et corrections, chapitre 16](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/16-les-dictionnaires.md#exercices)
 
 ---
 
@@ -1425,7 +1425,7 @@ Le tuple garantit ses **références**, pas le contenu des objets muables qu'il 
 - **Exercice 40**
 - **Exercice 41**
 
-[Énoncés et corrections, chapitre 17](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/17-les-tuples.md)
+[Énoncés et corrections, chapitre 17](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/17-les-tuples.md#exercices)
 
 ---
 
@@ -1471,7 +1471,7 @@ Le tuple garantit ses **références**, pas le contenu des objets muables qu'il 
 
 - **Exercice 42**
 
-[Énoncés et corrections, chapitre 18](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/18-les-sets.md)
+[Énoncés et corrections, chapitre 18](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/18-les-sets.md#exercices)
 
 ---
 
@@ -1547,7 +1547,7 @@ Tous obligatoires, tous par défaut, ou un mélange des deux : trois formes, à
 - **Exercice 45**
 - **Exercice 46**
 
-[Énoncés et corrections, chapitre 19](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/19-les-fonctions.md)
+[Énoncés et corrections, chapitre 19](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/19-les-fonctions.md#exercices)
 
 ---
 
@@ -1623,7 +1623,7 @@ Usages courants : des **wrappers**, des fonctions de **log**, des fonctions **u
 - **Exercice 48**
 - **Exercice 49**
 
-[Énoncés et corrections, chapitre 20](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/20-les-arguments-flexibles.md)
+[Énoncés et corrections, chapitre 20](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/20-les-arguments-flexibles.md#exercices)
 
 ---
 
@@ -1825,7 +1825,7 @@ Sous Linux, c'est parfois `pip3` : certaines distributions réservent encore `pi
 
 - **Exercice 50**
 
-[Énoncés et corrections, chapitre 23](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/23-les-modules.md)
+[Énoncés et corrections, chapitre 23](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/23-les-modules.md#exercices)
 
 ---
 
@@ -1886,7 +1886,7 @@ deactivate
 - **Exercice 52**
 - **Exercice 53**
 
-[Énoncés et corrections, chapitre 24](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/24-les-environnements-virtuels.md)
+[Énoncés et corrections, chapitre 24](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/24-les-environnements-virtuels.md#exercices)
 
 ---
 
