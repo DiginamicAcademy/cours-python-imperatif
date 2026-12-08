@@ -151,7 +151,7 @@ Concrètement : vous écrivez vos fonctions dans `outils.py`, et n'importe quel
 
 📌 [Documentation pathlib](https://docs.python.org/fr/3/library/pathlib.html)
 
-### Corrections
+<a id="corrections"></a>
 
 <details>
 <summary>Corrigé</summary>

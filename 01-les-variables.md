@@ -137,7 +137,7 @@ Complétez le script suivant, puis exécutez-le.
 # Afficher la valeur de chaque variable
 ```
 
-### Corrections
+<a id="corrections"></a>
 
 <details>
 <summary>Corrigé</summary>

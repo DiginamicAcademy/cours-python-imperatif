@@ -275,7 +275,7 @@ mes_sites = {
 # Ajoutez un nouvel utilisateur au dictionnaire de "Mon super site", avec le nom, le prénom, la date de naissance et le nombre d'abonnés de votre choix, puis affichez le dictionnaire obtenu avec pprint pour un résultat plus lisible
 ```
 
-### Corrections
+<a id="corrections"></a>
 
 <details>
 <summary>Voir la correction</summary>

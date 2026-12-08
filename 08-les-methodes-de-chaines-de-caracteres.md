@@ -278,7 +278,7 @@ En chaînant la méthode `replace()`, remplacez les morceaux de la phrase suivan
 base = "Au clair de la lune"
 ```
 
-### Corrections
+<a id="corrections"></a>
 
 <details>
 <summary>Corrigé</summary>

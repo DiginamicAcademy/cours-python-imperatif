@@ -197,7 +197,7 @@ Les expressions régulières utilisent des **métacaractères** pour définir de
 
 2. Créez un fichier `main.py` qui importe le module `calcul` et appelle ses fonctions. Assurez-vous d'utiliser des annotations de type pour les variables et les fonctions.
 
-### Corrections
+<a id="corrections"></a>
 
 <details>
 <summary>Voir la correction</summary>

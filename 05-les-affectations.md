@@ -104,7 +104,7 @@ termes évidents, reprenez-la en lignes séparées.
 - Utilisez l'affectation parallèle pour échanger les valeurs de `message1` et `message2`.
 - Affichez les valeurs de `message1` et `message2` pour vérifier l'échange.
 
-### Corrections
+<a id="corrections"></a>
 
 <details>
 <summary>Corrigé</summary>

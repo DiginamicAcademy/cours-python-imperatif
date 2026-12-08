@@ -278,7 +278,7 @@ if any([x < 10 for x in notes]):
 liste = ["bernard", "gérard", "gontran", "jacqueline", "intrus", "nadia", "jack"]
 ```
 
-### Corrections
+<a id="corrections"></a>
 
 <details>
 <summary>Corrigé</summary>
