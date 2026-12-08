@@ -26,6 +26,16 @@ style: |
     letter-spacing: 0.22em;
     color: #8393f0;
   }
+  section pre code {color: #e8e8f2 !important}
+  .hljs-string, .hljs-regexp {color: #9ae6a0 !important}
+  .hljs-subst, .hljs-literal {color: #ffd479 !important}
+  .hljs-built_in, .hljs-builtin-name {color: #8fd9e8 !important}
+  .hljs-keyword, .hljs-selector-tag {color: #a3b4ff !important}
+  .hljs-title, .hljs-title.function_, .hljs-title.class_ {color: #f3cf7a !important}
+  .hljs-number {color: #ffb0a0 !important}
+  .hljs-variable, .hljs-params, .hljs-attr, .hljs-meta {color: #e8e8f2 !important}
+  .hljs-comment {color: #a0a0b2 !important; font-style: italic}
+  .hljs-punctuation, .hljs-operator {color: #cfcfe0 !important}
 paginate: true
 header: "Python impératif — les fondamentaux"
 footer: "![height:20px](assets/Logo-diginamic-color-blk.png)"
