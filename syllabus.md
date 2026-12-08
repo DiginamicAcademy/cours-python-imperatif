@@ -13,8 +13,8 @@
 | Durée | 2 jours, soit 14 heures |
 | Mode de déroulement | Présentiel, distanciel ou mixte |
 | Encadrement | Formateur ou formatrice |
-| Version du cours | v0.5 |
-| Mise à jour | 7 décembre 2026 |
+| Version du cours | v0.6 |
+| Mise à jour | 8 décembre 2026 |
 
 ## 2. Public visé
 
@@ -55,7 +55,7 @@ Ce sont les deux compétences de ce bloc que le module travaille ; les deux autr
 
 ## 5. Programme
 
-Le parcours est organisé sur deux journées de 7 heures, de 9h00 à 12h30 et de 13h30 à 17h00, avec une pause déjeuner de 12h30 à 13h30. Les durées des chapitres reprennent le calibrage du cours ; les extensions facultatives retenues sont intégrées au minutage et peuvent être abandonnées si le temps manque. Les chapitres 18 et 20 sont eux-mêmes signalés facultatifs dans le cours : le minutage les prévoit, ils peuvent être sautés sans casser la suite.
+Le parcours est organisé sur deux journées de 7 heures, de 9h00 à 12h30 et de 13h30 à 17h00, avec une pause déjeuner de 12h30 à 13h30. Les durées des chapitres reprennent le calibrage du cours ; les extensions facultatives retenues sont intégrées au minutage et peuvent être abandonnées si le temps manque. Les chapitres 17, 18 et 20 sont eux-mêmes signalés facultatifs dans le cours : le minutage les prévoit, ils peuvent être sautés sans casser la suite.
 
 ### Journée 1 : les briques du langage
 
@@ -92,7 +92,7 @@ Le parcours est organisé sur deux journées de 7 heures, de 9h00 à 12h30 et de
 | 9h55 à 10h50 | 15, Les boucles | 55 min |
 | 10h50 à 10h58 | Extension facultative du chapitre 15 | 8 min |
 | 10h58 à 11h33 | 16, Les dictionnaires | 35 min |
-| 11h33 à 11h53 | 17, Les tuples | 20 min |
+| 11h33 à 11h53 | 17, Les tuples (facultatif) | 20 min |
 | 11h53 à 11h59 | Extension facultative du chapitre 17 | 6 min |
 | 11h59 à 12h14 | 18, Les sets (facultatif) | 15 min |
 | 12h14 à 12h30 | Présentation du TP et des modalités de rendu | 16 min |
@@ -151,7 +151,7 @@ La formation peut se dérouler en présentiel, en distanciel ou en mode mixte. �
 
 ## 10. Ressources
 
-Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy/cours-python-imperatif](https://github.com/DiginamicAcademy/cours-python-imperatif), version v0.5. Chaque chapitre est résumé ci-dessous avec les objectifs pédagogiques qu'il sert.
+Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy/cours-python-imperatif](https://github.com/DiginamicAcademy/cours-python-imperatif), version v0.6. Chaque chapitre est résumé ci-dessous avec les objectifs pédagogiques qu'il sert.
 
 ### Journée 1
 
@@ -177,7 +177,7 @@ Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy
 - **14, Les listes.** Couvre la création d'une liste, l'ajout et le retrait avec `append()`, `extend()`, `insert()`, `remove()` et `pop()`, l'accès par index, les slices avec pas, les méthodes `len()`, `index()`, `count()`, `sort()` et `filter()`, ainsi que `range()`. Portée : O2, O5 et O8, en fournissant la collection ordonnée et les parcours qui servent aux traitements de données.
 - **15, Les boucles.** Présente `for` et `enumerate()`, la clause `else` de `for`, `while`, `continue`, `break`, les compréhensions de listes, `any()` et `all()`. Portée : O5 et O8, en donnant les répétitions et les filtres d'un traitement de données.
 - **16, Les dictionnaires.** Montre la création, l'accès avec `dict[clé]` ou `get()`, la modification, le parcours et le tri d'un dictionnaire. Portée : O2 et O8, en introduisant la structure qui range des valeurs derrière des noms.
-- **17, Les tuples.** Définit les tuples, leur conversion avec les listes, leur immuabilité et leur intérêt. Portée : O2 et O3, en montrant une collection non modifiable et les effets de cette contrainte.
+- **17, Les tuples.** Chapitre facultatif. Définit les tuples, leur conversion avec les listes, leur immuabilité et leur intérêt. Portée : O2 et O3, en montrant une collection non modifiable et les effets de cette contrainte.
 - **18, Les sets.** Chapitre facultatif. Définit les sets, l'unicité des valeurs et les opérations entre ensembles avec `difference()`, `intersection()` et `union()`. Portée : O2 et O8, en fournissant les comparaisons et les dédoublonnages.
 - **19, Les fonctions.** Traite la définition et l'appel, `return`, les paramètres obligatoires et par défaut, les espaces global et local, les fonctions `lambda`, le passage par référence et la récursivité, avec la recherche dichotomique et le parcours d'arborescence. Portée : O6 et O3, en apprenant à découper un programme et à suivre ce que deviennent les arguments.
 - **20, Les arguments flexibles.** Chapitre facultatif. Explique `*args`, `**kwargs`, leur combinaison et leurs usages courants. Portée : O6, en rendant les fonctions adaptables au nombre et à la forme des arguments.
@@ -200,4 +200,4 @@ Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy
 
 ## 11. Mise à jour
 
-Syllabus mis à jour le 7 décembre 2026. Il correspond à la version v0.5 du cours. Le référentiel RNCP a été consulté le 7 décembre 2026 : fiche RNCP37873, [https://www.francecompetences.fr/recherche/rncp/37873/](https://www.francecompetences.fr/recherche/rncp/37873/).
+Syllabus mis à jour le 8 décembre 2026. Il correspond à la version v0.6 du cours. Le référentiel RNCP a été consulté le 8 décembre 2026 : fiche RNCP37873, [https://www.francecompetences.fr/recherche/rncp/37873/](https://www.francecompetences.fr/recherche/rncp/37873/).
