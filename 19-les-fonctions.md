@@ -294,8 +294,6 @@ show_tree()
 # Appeler la fonction avec un nombre donné et afficher sa valeur de retour
 ```
 
-<a id="corrections"></a>
-
 <details>
 <summary>Voir la correction</summary>
 

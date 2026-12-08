@@ -110,8 +110,6 @@ set_1 = {"coucou", True, 2, 't', 76, False, "test"}
 set_2 = {"python", 2.2, 'x', False, "test", 76, "la réponse D"}
 ```
 
-<a id="corrections"></a>
-
 <details>
 <summary>Voir la correction</summary>
 

@@ -82,8 +82,6 @@ deactivate
 3. Activez cet environnement virtuel.
 4. Vérifiez que l'environnement virtuel est activé en affichant le chemin de l'interpréteur Python.
 
-<a id="corrections"></a>
-
 <details>
 <summary>Voir la correction</summary>
 

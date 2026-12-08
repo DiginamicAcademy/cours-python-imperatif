@@ -242,8 +242,6 @@ for coord in coords:
 # Testez si la saisie est bien un nombre : si ce n'est pas le cas, affichez "Vous devez entrer un nombre!"
 ```
 
-<a id="corrections"></a>
-
 <details>
 <summary>Corrigé</summary>
 

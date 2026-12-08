@@ -93,8 +93,6 @@ Le réflexe inverse est tout aussi simple : dès qu'il faut ajouter, retirer ou
 # 4. Convertissez la liste modifiée en un nouveau tuple, puis affichez ce nouveau tuple.
 ```
 
-<a id="corrections"></a>
-
 <details>
 <summary>Corrigé</summary>
 
