@@ -29,6 +29,7 @@ style: |
 paginate: true
 header: "Python impératif — les fondamentaux"
 footer: "![height:20px](assets/Logo-diginamic-color-blk.png)"
+
 ---
 
 <!-- _class: lead -->
@@ -206,25 +207,6 @@ C'est l'outil le plus utile de votre apprentissage : au lieu de deviner ce que 
 
 ---
 
-<!-- _class: exercise -->
-
-## EXERCICE 53 — Repérer les noms invalides
-
-Le script ci-dessous ne s'exécute pas. Supprimez les variables dont le nom est
-invalide, jusqu'à ce qu'il s'exécute sans erreur.
-
-```python
-break    = 3
-_var     = "coucou"
-123var_  = 123
-%coucou% = 'ça marche là'
-var_2    = 'toujours pas, non...'
-
-print("Plus d'erreurs à signaler (ง ͠° ͟ل͜ ͡°)ง")
-```
-
----
-
 ## Ce que fait une variable
 
 ```python
@@ -266,42 +248,23 @@ print(keyword.kwlist)
 Et l'usage impose le **snake_case** : `nombre_de_commandes`, pas `nombreDeCommandes`.
 
 ---
-
 <!-- _class: exercise -->
 
-## EXERCICE 1 — Créer ses premières variables (≈ 5 min)
+## Les deux exercices du chapitre
 
-```python
-# Créer une variable prenom contenant votre prénom
-
-# Créer une variable age contenant votre âge
-
-# Créer une variable majeur contenant un booléen pour déterminer si oui ou non, vous êtes majeur(e)
-
-# Créer une variable voie contenant le nombre à virgule (float) 9.75
-
-# Afficher les variables
-
-# Optionnel : annoter chaque variable avec son type (str, int, bool, float)
-```
+- **1.** Noms invalides : supprimer les noms que Python refuse, parmi `break`, `_var`, `123var_`, `%coucou%`, `var_2`.
+- **2.** Premières variables : poser `prenom`, `age`, `majeur` et `voie` (9.75), puis les afficher.
 
 ---
 
 <!-- _class: correction -->
 
-## Correction — Créer ses premières variables
+## Les corrections, la clé de chacune
 
-```python
-prenom: str = "Victor"
-age: int = 30
-majeur: bool = True
-voie: float = 9.75
+- **1.** Trois noms tombent : `break` réservé, `123var_` en chiffre, `%coucou%` non alphanumérique
+- **2.** `prenom: str = "Victor"`, `majeur: bool = True`, `voie: float = 9.75` : un point, pas une virgule
 
-print(prenom, age, majeur, voie)
-```
-
-Deux pièges : le booléen s'écrit `True` avec une majuscule, et le nombre à virgule avec un **point** — `9,75` serait deux valeurs séparées par une virgule.
-
+Le code complet de chaque correction est au chapitre 01 du support.
 
 ---
 
@@ -420,17 +383,6 @@ print(True + 3)
 
 ---
 
-<!-- _class: exercise -->
-
-## EXERCICE 52 — Affectations multiple et parallèle
-
-- Initialisez trois variables à la même valeur, en une seule ligne.
-- Initialisez deux variables `message1` et `message2` avec des chaînes de caractères différentes en même temps.
-- Utilisez l'affectation parallèle pour échanger les valeurs de `message1` et `message2`.
-- Affichez les valeurs de `message1` et `message2` pour vérifier l'échange.
-
----
-
 ## Les affectations multiples et parallèles
 
 - **Affectation simple** : `a = 2`.
@@ -452,14 +404,23 @@ infos, name, address = message.content.split(':')[0], message.content.split('[')
 Une seule ligne, trois découpes différentes, trois variables : personne ne pourra la relire six mois plus tard.
 
 ---
-
 <!-- _class: exercise -->
 
-## EXERCICE 2 — Échanger deux variables (≈ 3 min)
+## Les deux exercices du chapitre
 
-- Posez `message1 = "Hello"` et `message2 = "World"` sur une seule ligne.
-- Échangez leurs valeurs sans variable temporaire.
-- Affichez-les pour vérifier.
+- **3.** Même valeur, puis messages : `a = b = c` à 0, `message1` et `message2` posés puis échangés en une ligne.
+- **4.** Échange sans temporaire : `message1 = "Hello"` et `message2 = "World"` posés en une ligne, puis échangés.
+
+---
+
+<!-- _class: correction -->
+
+## Les corrections, la clé de chacune
+
+- **3.** `a = b = c = 0`, puis `message1, message2 = "Hello", "World"`
+- **4.** `message1, message2 = message2, message1` : le côté droit se construit avant l'affectation
+
+Le code complet de chaque correction est au chapitre 05 du support.
 
 ---
 
@@ -516,41 +477,6 @@ error = int("Python") # lève une erreur
 
 ---
 
-<!-- _class: exercise -->
-
-## EXERCICE 3 — Types et conversions (≈ 7 min)
-
-```python
-boolean = True
-nombre_entier = 12
-
-# Vérifier si le type bool est bien une sous-classe du type int, et afficher le résultat
-print()
-
-# Converter nombre_entier en string sans le stocker, et afficher le résultat
-print()
-
-# Afficher le type de nombre_entier dans la console
-print()
-```
-
----
-
-<!-- _class: correction -->
-
-## Correction — Types et conversions
-
-```python
-print(issubclass(bool, int))    # True
-print(issubclass(int, bool))    # False : l'hérédité ne se lit pas en sens inverse
-
-print(str(nombre_entier))
-
-print(type(nombre_entier))
-```
-
----
-
 <!-- _class: synthese -->
 
 <div class="synthese-label">SYNTHÈSE</div>
@@ -563,42 +489,22 @@ print(type(nombre_entier))
 - Nommer une variable, la lire, la réaffecter, et poser plusieurs valeurs d'un coup.
 
 ---
+<!-- _class: exercise -->
+
+## L'exercice du chapitre
+
+- **5.** Types et conversions : compléter les trois `print()` vides, sur `boolean = True` et `nombre_entier = 12`.
+- Clé : `issubclass(bool, int)`, puis `str(nombre_entier)` et `type(nombre_entier)`
+
+Le code complet de la correction est au chapitre 06 du support.
+
+---
 
 <!-- _class: lead -->
 
 # 07 - Intéragir avec l'utilisateur
 
 ## `input()`, et son piège
-
----
-
-<!-- _class: exercise -->
-
-## EXERCICE 50 — Recueillir une fiche
-
-Complétez le script : demandez le nom, le prénom et l'âge de l'utilisateur, puis
-affichez toutes les informations à la fin du script.
-
-```python
-# Utiliser la fonction input pour recueillir le nom, le prénom et l'âge
-
-# Afficher toutes les informations à la fin du script
-```
-
----
-
-<!-- _class: exercise -->
-
-## EXERCICE 51 — Calculer à partir d'une saisie
-
-Complétez le script : demandez à l'utilisateur un nombre entier, puis affichez ce
-nombre auquel vous aurez préalablement ajouté `3.14`.
-
-```python
-# Utiliser la fonction input pour demander à l'utilisateur de donner un nombre entier
-
-# Afficher le nombre donné auquel on a préalablement ajouté 3.14
-```
 
 ---
 
@@ -615,53 +521,31 @@ input(prompt='') -> str
 - C'est le chapitre 06 qui fournit la clé : `int()`, `float()`.
 
 ---
+<!-- _class: exercise -->
+
+## Les deux exercices du chapitre
+
+- **6.** Recueillir une fiche : trois `input()` pour le nom, le prénom et l'âge, puis tout afficher.
+- **7.** Saisie calculée : demander un nombre entier, puis afficher ce nombre auquel on ajoute `3.14`.
+
+---
+
+<!-- _class: correction -->
+
+## Les corrections, la clé de chacune
+
+- **6.** `nom = input("Insérez votre nom : ")`, trois fois, et `age` reste une chaîne
+- **7.** `print(int(nombre) + 3.14)`, le `int()` fait toute la différence
+
+Le code complet de chaque correction est au chapitre 07 du support.
+
+---
 
 <!-- _class: lead -->
 
 # 08 - Les méthodes de chaînes de caractères
 
 ## Votre premier contact avec les méthodes d'un objet
-
----
-
-<!-- _class: exercise -->
-
-## EXERCICE 47 — Compter une lettre
-
-Comptez le nombre de `e` dans la phrase suivante, puis affichez le résultat.
-
-```python
-phrase = "J'aime bien le python même si le snake case, ça fait bizarre au début"
-```
-
----
-
-<!-- _class: exercise -->
-
-## EXERCICE 48 — Nettoyer une chaîne
-
-Transformez la phrase suivante pour qu'elle devienne exactement `Python c'est trop
-cool`. **Une seule ligne de code** est autorisée pour la transformation, puis affichez
-le résultat.
-
-```python
-phrase = " python\tc'est\ntrop cool   xx"
-```
-
----
-
-<!-- _class: exercise -->
-
-## EXERCICE 49 — Compter des phrases
-
-Comptez le nombre de phrases dans ce texte, puis affichez le résultat.
-
-```python
-texte_super_interessant = """L'ornithorynque ne peut être confondu avec aucun autre animal. C'est un petit mammifère – il dépasse rarement 2 kg – vraiment original, à la fourrure courte et dense et au large bec de canard.
-
-Son pelage est typique d'une espèce aquatique. La peau est protégée par une dense couche de poils de bourre, qui maintiennent une pellicule d'air tempéré entre elle et l'eau. Les poils de jarre, plus longs, protègent l'ensemble. La fourrure est presque aussi dense sur le ventre que sur le dos. Seule la couleur change.
-"""
-```
 
 ---
 
@@ -762,29 +646,27 @@ help('str.join')
 - La liste complète des méthodes de chaîne est rappelée dans l'annexe du cours.
 
 ---
-
 <!-- _class: exercise -->
 
-## EXERCICE 4 — Chaîner les remplacements (≈ 4 min)
+## Les quatre exercices du chapitre
 
-En chaînant la méthode `replace()`, transformez la phrase suivante en `Au clair du soleil`, puis affichez le résultat.
-
-```python
-base = "Au clair de la lune"
-```
+- **8.** Compter une lettre : combien de `e` dans `phrase`, puis afficher le total.
+- **9.** Nettoyer une chaîne : rendre `phrase` exactement égale à `Python c'est trop cool`, en une seule ligne.
+- **10.** Compter des phrases : combien de phrases dans `texte_super_interessant`, puis afficher le total.
+- **11.** Chaîner les remplacements : faire passer `base` de `Au clair de la lune` à `Au clair du soleil`.
 
 ---
 
 <!-- _class: correction -->
 
-## Correction — Chaîner les remplacements
+## Les corrections, la clé de chacune
 
-```python
-base = "Au clair de la lune"
-repl = base.replace("lune", "soleil").replace("de", "du").replace(" la", "")
+- **8.** `phrase.count('e')`
+- **9.** `phrase.replace("\t", " ").replace("\n", " ").replace("xx", "").strip().capitalize()`
+- **10.** `texte_super_interessant.count('.')`
+- **11.** `base.replace("lune", "soleil").replace("de", "du").replace(" la", "")`
 
-print(repl)
-```
+Le code complet de chaque correction est au chapitre 08 du support.
 
 ---
 
@@ -793,76 +675,6 @@ print(repl)
 # 09 - Les opérateurs mathématiques
 
 ## Sept opérateurs couvrent l'essentiel
-
----
-
-<!-- _class: exercise -->
-
-## EXERCICE 43 — Fonctions de la bibliothèque `math`
-
-```python
-import math
-
-# 1. Calculez la racine carrée de 81
-
-# 2. Arrondissez 7.8 à l'entier inférieur
-
-# 3. Arrondissez 7.2 à l'entier supérieur
-```
-
----
-
-<!-- _class: exercise -->
-
-## EXERCICE 44 — Assignations composées
-
-```python
-# 1. Initialisez la variable a avec la valeur 10, puis ajoutez 5 à a
-
-# 2. Initialisez la variable b avec la valeur 20, puis soustrayez 7 de b
-
-# 3. Initialisez la variable c avec la valeur 3, puis multipliez c par 4
-
-# 4. Initialisez la variable d avec la valeur 50, puis divisez d par 2
-
-# 5. Initialisez la variable e avec la valeur 9, puis calculez le reste de la division de e par 4
-```
-
----
-
-<!-- _class: exercise -->
-
-## EXERCICE 45 — Opérateurs de comparaison
-
-```python
-# 1. Vérifiez si 15 est supérieur à 10
-
-# 2. Vérifiez si 8 est inférieur ou égal à 8
-
-# 3. Vérifiez si 20 est égal à 25
-
-# 4. Vérifiez si 30 est différent de 30
-
-# 5. Vérifiez si "Bonjour" est identique à "bonjour"
-```
-
----
-
-<!-- _class: exercise -->
-
-## EXERCICE 46 — Opérateur d'appartenance
-
-```python
-# 1. Vérifiez si le caractère 'a' est présent dans la chaîne "programmation"
-
-# 2. Vérifiez si le mot "Python" est présent dans la phrase "Le Python est un langage génial"
-
-# 3. Vérifiez si le nombre 5 est présent dans la liste [1, 2, 3, 4, 6]
-
-# 4. Vérifiez si la lettre 'z' est absente de la chaîne "éducation"
-
-# 5. Vérifiez si le nombre 10 n'est pas dans la liste [2, 4, 6, 8]
-```
 
 ---
 
@@ -895,26 +707,29 @@ import math
 À noter : la notation `x++` n'existe pas en Python.
 
 ---
-
 <!-- _class: exercise -->
 
-## EXERCICE 5 — Calculs de base (≈ 4 min)
+## Les cinq exercices du chapitre
 
-```python
-# 1. Calculez la somme de 15 et 23
+- **12.** Fonctions de `math` : la racine carrée de 81, 7.8 arrondi à l'entier inférieur, 7.2 à l'entier supérieur.
+- **13.** Assignations composées : `a` 10 `+= 5`, `b` 20 `-= 7`, `c` 3 `*= 4`, `d` 50 `/= 2`, `e` 9 `%= 4`.
+- **14.** Opérateurs de comparaison : `15` et `10`, `8` et `8`, `20` et `25`, `30` et `30`, `Bonjour` et `bonjour`.
+- **15.** Opérateur d'appartenance : `'a'` dans `programmation`, `5` dans `[1, 2, 3, 4, 6]`, `'z'` absent d'`éducation`.
+- **16.** Calculs de base : les sept opérateurs sur 15 et 23, 57 et 42, 6 et 9, 100 et 25, 29 et 5, puis `2 ** 10`.
 
-# 2. Soustrayez 42 de 57
+---
 
-# 3. Multipliez 6 par 9
+<!-- _class: correction -->
 
-# 4. Divisez 100 par 25
+## Les corrections, la clé de chacune
 
-# 5. Trouvez le reste de la division de 29 par 5
+- **12.** `math.sqrt(81)`, `math.floor(7.8)`, `math.ceil(7.2)`
+- **13.** `a += 5`, `b -= 7`, `c *= 4`, `d /= 2`, `e %= 4`
+- **14.** `15 > 10`, `8 <= 8`, `20 == 25`, `30 != 30`, puis `"Bonjour" is "bonjour"`
+- **15.** `'a' in "programmation"`, et `'z' not in "éducation"` pour une absence
+- **16.** `29 % 5` pour le reste, `29 // 5` pour la division entière, `2 ** 10` pour la puissance
 
-# 6. Effectuez une division entière de 29 par 5
-
-# 7. Calculez 2 à la puissance de 10
-```
+Le code complet de chaque correction est au chapitre 09 du support.
 
 ---
 
@@ -979,45 +794,14 @@ print(modele.format(x, y, x + y))
 - Python 3.14 ajoute les **template strings** (`t"..."`), hors programme : trop récentes pour être partout installées.
 
 ---
-
 <!-- _class: exercise -->
 
-## EXERCICE 6 — Le bulletin de naissance (≈ 10 min)
+## L'exercice du chapitre
 
-```python
-# À partir des variables suivantes, et sans les modifier, formater la chaîne suivante pour obtenir le résultat suivant :
-# "Bonjour, je m'appelle Bobby, j'ai 0030 ans, je suis né le May 26 1992."
+- **17.** Bulletin de naissance : `prenom`, `age` et `date_naissance` formatés en `Bobby`, `0030 ans`, `May 26 1992`.
+- Clé : `{prenom.capitalize()}`, `{age:04d}` et `{date_naissance:%b %d %Y}` dans une seule f-string.
 
-# Printer la phrase
-
-from datetime import date 
-
-prenom         = "bobby"
-age            = 30
-date_naissance = date(1992, 5, 26)
-```
-
----
-
-<!-- _class: correction -->
-
-## Correction — Le bulletin de naissance
-
-```python
-from datetime import date
-
-prenom = "bobby"
-age = 30
-date_naissance = date(1992, 5, 26)
-
-print(f"Bonjour, je m'appelle {prenom.capitalize()}, "
-      f"j'ai {age:04d} ans, "
-      f"je suis né le {date_naissance:%B %d %Y}.")
-```
-
-- `{prenom.capitalize()}` : une méthode de chaîne, pas une réécriture à la main.
-- `{age:04d}` : une option de formatage, pas des zéros collés à la main.
-- `{date_naissance:%B %d %Y}` : les codes de date produisent « May 26 1992 ».
+Le code complet de la correction est au chapitre 10 du support.
 
 ---
 
@@ -1026,42 +810,6 @@ print(f"Bonjour, je m'appelle {prenom.capitalize()}, "
 # 11 - Les structures conditionnelles
 
 ## Un pilier de la programmation
-
----
-
-<!-- _class: exercise -->
-
-## EXERCICE 41 — Le OU exclusif
-
-```python
-# Demander à un utilisateur de taper un mot
-# Si celui-ci possède la lettre e OU la lettre a printer "Beep"
-# Si celui-ci possède la lettre e OU la lettre a, mais sans que les deux conditions soient vraies en même temps, printer "Boop"
-```
-
----
-
-<!-- _class: exercise -->
-
-## EXERCICE 42 — Couleurs en match case (facultatif)
-
-```python
-# A l'aide d'un match case et d'une boucle, printer "RGB" lorsque la couleur présente dans la liste suivante est une couleur au format RGB (Red Green Blue), et printer "RGBA" lorsque la couleur est au format RGBA (Red Green Blue Alpha).
-
-# Si r, g, et b sont égaux à 0 (quel que soit le format de la couleur), alors il faudra printer "Couleur noire" en priorité seulement si la valeur d'alpha (si elle existe) est supérieure à 0
-
-# Si r, g, et b sont égaux à 255 (quel que soit le format de la couleur), alors il faudra printer "Couleur blanche" en priorité seulement si la valeur d'alpha (si elle existe) est supérieure à 0
-
-# Résultat attendu: RGB RGBA RGB de couleur noire RGBA RGBA RGBA de couleur blanche RGBA
-
-colors = [(12, 72, 89), (23, 77, 200, 1), (0, 0, 0), (123, 123, 67, 1), (255, 255, 255, 0), (255, 255, 255, 1), (0, 0, 0, 0)]
-
-# … la suite est dans le support
-```
-
-> ⚠️ Le gabarit ci-dessus est indenté avec des **tabulations**, comme dans le
-> fichier d'origine. Reprenez-le avec 4 espaces : Python 3 refuse de mélanger
-> tabulations et espaces dans un même bloc.
 
 ---
 
@@ -1160,36 +908,25 @@ match mot:
 Depuis Python 3.10. Au-delà de l'égalité de valeur : l'**égalité de motif** et les **conditions gardes**.
 
 ---
-
 <!-- _class: exercise -->
 
-## EXERCICE 7 — Pair, impair, ou n'importe quoi (≈ 8 min)
+## Les trois exercices du chapitre
 
-```python
-# Demander à l'utilisateur de taper un nombre
-# Si celui-ci est pair, printer "Vous avez entré un nombre pair."
-# Si celui-ci est impair, printer "Vous avez entré un nombre impair."
-# Si l'information entrée n'est pas un nombre printer "Vous devez entrer un nombre!"
-```
+- **18.** Le OU exclusif : sur un mot saisi, `Boop` si une seule des lettres `a` ou `e`, `Beep` si les deux.
+- **19.** Couleurs en `match case` (facultatif) : les sept tuples de `colors` en `RGB`, `RGBA`, noir ou blanc.
+- **20.** Pair, impair, ou n'importe quoi : un nombre saisi, pair ou impair, et le refus si ce n'est pas un nombre.
 
 ---
 
 <!-- _class: correction -->
 
-## Correction — Pair, impair, ou n'importe quoi
+## Les corrections, la clé de chacune
 
-```python
-nombre = input("Taper un nombre")
+- **18.** `("a" in mot) ^ ("e" in mot)` donne `Boop`, le `and` des deux donne `Beep`
+- **19.** La longueur du motif trie : `[r, g, b]` ou `[r, g, b, a]`, les gardes `if` avant le cas général
+- **20.** `if not nombre.isdigit():` d'abord, puis `int(nombre) % 2 == 0`
 
-if not nombre.isdigit():
-    print("Vous devez entrer un nombre!")
-elif int(nombre) % 2 == 0:
-    print("Vous avez entré un nombre pair.")
-elif int(nombre) % 2 != 0:
-    print("Vous avez entré un nombre impair.")
-```
-
-La dernière branche pourrait s'écrire `else:`. Et `isdigit()` répond `False` pour `"−3"` ou `"2,5"`.
+Le code complet de chaque correction est au chapitre 11 du support.
 
 ---
 
@@ -1198,54 +935,6 @@ La dernière branche pourrait s'écrire `else:`. Et `isdigit()` répond `False` 
 # 12 - Les modules standards de Python
 
 ## Ce qui est déjà là quand Python s'installe
-
----
-
-<!-- _class: exercise -->
-
-## EXERCICE 39 — Un âge avec `datetime`
-
-```python
-# Avec l'aide du module datetime, afficher l'âge de la personne possédant la date de naissance suivante
-
-date_naissance = "1998-04-23"
-```
-
-📌 [Documentation datetime](https://docs.python.org/fr/3/library/datetime.html)
-
----
-
-<!-- _class: exercise -->
-
-## EXERCICE 40 — Un trieur de fichiers (facultatif)
-
-```python
-# A l'aide du module zipfile, extraire l'archive sources.zip
-# A l'aide du module pathlib, ou os, et d'une boucle, créer un trieur de fichier qui va répartir les fichiers extraits en 5 dossiers (Musique, Videos, Images, Documents, Divers) selon les règles suivantes
-# 1.  mp3, wav, flac : Musique
-# 2.  avi, mp4, gif : Videos
-# 3.  bmp, png, jpg : Images
-# 4.  txt, pptx, csv, xls, odp, pages : Documents
-# 5.  autres : Divers
-```
-
-**Préparation.** L'archive n'étant pas fournie avec le cours, fabriquez-la vous-mêmes avec ce script : il crée douze fichiers vides dans un dossier `data/`, puis les range dans `sources.zip`.
-
-```python
-import pathlib
-import zipfile
-
-racine = pathlib.Path("data")
-racine.mkdir(exist_ok=True)
-
-for index, extension in enumerate([".mp3", ".wav", ".flac", ".avi", ".mp4", ".gif",
-                                   ".bmp", ".png", ".jpg", ".txt", ".csv", ".xyz"]):
-    racine.joinpath(f"fichier-{index}{extension}").touch()
-
-# … la suite est dans le support
-```
-
-📌 [Documentation ZipFile](https://docs.python.org/fr/3/library/zipfile.html)
 
 ---
 
@@ -1282,14 +971,25 @@ print(randint(0, 5))
 `from … import …` est **déconseillé** : on écrase la fonction importée, et l'implicite nuit à la lisibilité.
 
 ---
-
 <!-- _class: exercise -->
 
-## EXERCICE 8 — Cinq nombres dans un fichier (extrait)
+## Les trois exercices du chapitre
 
-Objectif du chapitre : écrire un script qui produit des valeurs, les met en forme, et s'appuie sur un module de la bibliothèque standard.
+- **21.** Un âge avec `datetime` : à partir de `"1998-04-23"`, l'âge en années.
+- **22.** Trieur de fichiers (facultatif) : extraire `sources.zip`, ranger chaque fichier par extension.
+- **23.** Cinq nombres dans un fichier : cinq entiers tirés au hasard, écrits puis relus dans un `.txt`.
 
-Trois exercices au chapitre : **Cinq nombres dans un fichier**, **Un âge avec `datetime`**, **Un trieur de fichiers**.
+---
+
+<!-- _class: correction -->
+
+## Les corrections, la clé de chacune
+
+- **21.** `(datetime.datetime.now() - datetime.datetime.fromisoformat(date_naissance)).days // 365`
+- **22.** `match file.suffix:` avec l'alternative `|` par famille, et `case _:` pour `Divers`
+- **23.** `path.write_text(...)`, `path.read_text()` puis `path.unlink()`, sur `Path.home() / "Documents"`
+
+Le code complet de chaque correction est au chapitre 12 du support.
 
 ---
 
@@ -1342,35 +1042,6 @@ Un collègue écrit `notes.sort()` puis `print(sorted(notes))` et s'étonne du r
 # 14 - Les listes
 
 ## La collection que vous utiliserez tous les jours
-
----
-
-<!-- _class: exercise -->
-
-## EXERCICE 37 — Plonger dans une liste
-
-```python
-# Printer le nombre 5 à partir de la liste suivante
-liste = [1, 2, [3, 4, [5, 6, 7]]]
-
-# A l'aide d'une slice, extrayez une liste contenant 3 et 4
-```
-
----
-
-<!-- _class: exercise -->
-
-## EXERCICE 38 — Un texte, des phrases, un ordre inverse
-
-```python
-# A partir du texte suivant, créer une liste contenant chacune des phrases
-# Créer une slice regroupant les phrases du texte en inversant leur ordre d'apparition
-# Joindre la slice avec un antislash pour séparateur et printer le résultat
-
-texte = "Les Cucurbitaceae (Cucurbitacées) sont une famille de plantes dicotylédones de l'ordre des Cucurbitales, originaires pour la plupart des régions tropicales et subtropicales, qui comprend environ 800 espèces réparties en 180 genres. Ce sont généralement des plantes herbacées, annuelles ou vivaces, à port rampant ou grimpant, aux tiges munies de vrilles, et plus rarement des arbustes. Ces plantes sont sensibles au gel. Les fleurs sont unisexuées, portées parfois par les mêmes plantes (monoïques), parfois par des plantes différentes (dioïques). Les fruits sont le plus souvent des baies modifiées appelées péponides, plus rarement des fruits secs (capsules, samares). De nombreuses espèces sont cultivées pour leur fruits comestibles (courges, courgettes, concombres, cornichons, doubeurres, melons, pastèques, chayotes, etc.) et parfois pour leurs graines (courge à huile, pistache africaine). Leur domestication est très ancienne et remonte à plusieurs milliers d'années, tant dans le Nouveau Monde (Cucurbita, Sechium) que dans l'Ancien (Citrullus, Cucumis, Lagenaria, Luffa, Albanus Quénetus)."
-```
-
-*Pour aller plus loin (facultatif).* Comptez le nombre de phrases obtenues avec `len()`, puis vérifiez que le dernier élément de la liste inversée est bien la première phrase du texte.
 
 ---
 
@@ -1492,39 +1163,25 @@ print(list(range_pas_2)) # [1, 3, 5, 7, 9]
 Même convention que les slices : la borne de fin est exclue. Sans `list()`, on affiche l'objet `range`, pas les nombres.
 
 ---
-
 <!-- _class: exercise -->
 
-## EXERCICE 9 — Insérer, trier… et filtrer (~10 min)
+## Les trois exercices du chapitre
 
-```python
-# Ajouter/insérer 2 en dernier élément de la liste
-# Ajouter/insérer 31 en premier élément de la liste
-# Ajouter/insérer 100 au milieu de la liste (doit fonctionner quelle que soit la longueur de la liste)
-# Printer la liste obtenue
-# Créer un objet filter, qui ne retient de la liste que les éléments inférieurs ou égaux à 30
-# Printer l'objet sous forme d'une liste
-
-li = [23, 12, 7, 38, 90, 9, 1, 0]
-```
+- **24.** Plonger dans une liste : afficher `5` depuis `[1, 2, [3, 4, [5, 6, 7]]]`, puis `[3, 4]` par une slice.
+- **25.** Un texte, des phrases : découper `texte` en phrases, inverser l'ordre par slice, joindre avec un antislash.
+- **26.** Insérer et filtrer : sur `li`, ajouter `2` en fin, `31` en tête, `100` au milieu, puis filtrer à `<= 30`.
 
 ---
 
 <!-- _class: correction -->
 
-## Correction — Insérer, trier… et filtrer
+## Les corrections, la clé de chacune
 
-```python
-li = [23, 12, 7, 38, 90, 9, 1, 0]
-li.append(2)
-li.insert(0, 31)
-li.insert(len(li) // 2, 100)
-print(li)
-filtre = filter(lambda x: x <= 30, li)
-print(list(filtre))
-```
+- **24.** `liste[2][2][0]` pour descendre d'un niveau par crochet, puis `liste[2][:2]` pour la slice
+- **25.** `texte.split('. ')`, puis `phrases[::-1]` et `"\\".join(...)` pour recoller les morceaux
+- **26.** `append(2)`, `insert(0, 31)`, `insert(len(li) // 2, 100)`, puis `filter(lambda x: x <= 30, li)`
 
-Le milieu passe par `len(li) // 2` — **division entière** : `len(li) / 2` donnerait un flottant que `insert()` refuse. Et on nomme la variable `filtre`, jamais `filter`.
+Le code complet de chaque correction est au chapitre 14 du support.
 
 ---
 
@@ -1533,84 +1190,6 @@ Le milieu passe par `len(li) // 2` — **division entière** : `len(li) / 2` do
 # 15 - Les boucles
 
 ## Répéter sans se répéter dans le code
-
----
-
-<!-- _class: exercise -->
-
-## EXERCICE 31 — La somme, sans `sum()`
-
-```python
-# Sans utiliser la fonction sum(), retourner la somme de la liste suivante à l'aide d'une boucle
-
-liste_somme = [12.3, 34, 1, 0.4, 23, -17, 76, -300.2]
-```
-
----
-
-<!-- _class: exercise -->
-
-## EXERCICE 32 — Le factoriel de 10
-
-```python
-# A l'aide d'une boucle et d'une range, calculer le factoriel de 10 (Résultat: 3 628 800) (1*2*3*4*5*6*7*8*9*10)
-# Le factoriel d'un entier n est le produit des nombres entiers strictement positifs inférieurs ou égaux à n
-# Printer le résultat
-```
-
----
-
-<!-- _class: exercise -->
-
-## EXERCICE 33 — Oui, ou non
-
-```python
-# A l'aide d'une boucle while, demander à l'utilisateur de "Taper oui, ou non.", et tant que ce dernier n'a pas tapé "non", continuer de lui demander "Taper oui, ou non."
-# Si l'utilisateur ne tape ni "oui", ni "non", continuer la boucle en lui mettant un message d'erreur car l'input est invalide
-```
-
----
-
-<!-- _class: exercise -->
-
-## EXERCICE 34 — Index et valeurs
-
-```python
-# A partir de la liste suivante printer le résultat suivant à l'aide d'une boucle :
-# "L'élément à l'index 0 est a"
-# "L'élément à l'index 1 est 3"
-# "L'élément à l'index 2 est True"
-# ...
-
-ma_liste = ['a', 3, True, "coucou", 'r', 3.14, [1, 2, 3]]
-```
-
----
-
-<!-- _class: exercise -->
-
-## EXERCICE 35 — Compréhension avec `else`
-
-```python
-# A l'aide d'une compréhension de liste générer une nouvelle liste suivant les règles suivante :
-# Si le chiffre est un multiple de 5, le multiplier par 2
-# Sinon, retourner sa division entière par 3
-# Printer la nouvelle liste obtenue
-
-liste_de_base = [23, 1, 27, 28, 3, 4, 763, 12, 90]
-```
-
----
-
-<!-- _class: exercise -->
-
-## EXERCICE 36 — Aplatir et trier (facultatif)
-
-```python
-# A l'aide de boucles imbriquées, créer une nouvelle liste "flat", qui sera une liste aplatie de "liste", ayant les éléments classés dans l'ordre décroissant : [7, 6, 5, 4, 3, 2, 1]
-
-liste = [1, 3, 7, [4, 6, [5, 2]]]
-```
 
 ---
 
@@ -1734,46 +1313,35 @@ print(liste_paire) # [4, 8]
 Compact ne rime pas avec qualité.
 
 ---
-
 <!-- _class: exercise -->
 
-## EXERCICE 10 — L'intrus (~3 min)
+## Les huit exercices du chapitre
 
-```python
-# A l'aide d'une boucle, parcourir la liste suivante à la recherche de l'intrus
-# Une fois l'intrus trouvé, printer "intrus trouvé!" et sortir de la boucle
-
-liste = ["bernard", "gérard", "gontran", "jacqueline", "intrus", "nadia", "jack"]
-```
+- **27.** La somme, sans `sum()` : additionner `liste_somme` avec une boucle.
+- **28.** Le factoriel de 10 : une boucle et un `range`, résultat 3 628 800.
+- **29.** Oui, ou non : redemander `Taper oui, ou non.` tant que la réponse n'est pas `non`, et signaler une saisie invalide.
+- **30.** Index et valeurs : afficher `L'élément à l'index 0 est a` pour chaque élément de la liste.
+- **31.** Compréhension avec `else` : multiple de 5 multiplié par 2, sinon division entière par 3, en une seule compréhension.
+- **32.** Aplatir et trier (facultatif) : aplatir `[1, 3, 7, [4, 6, [5, 2]]]` par boucles imbriquées, puis trier à l'envers.
+- **33.** L'intrus : trouver `"intrus"` dans la liste, l'annoncer et quitter la boucle.
+- **34.** Tous les palindromes : afficher une seule fois `True` si toutes les chaînes en sont, `False` sinon.
 
 ---
 
 <!-- _class: correction -->
 
-## Correction — L'intrus
+## Les corrections, la clé de chacune
 
-```python
-for name in liste:
-    if name == "intrus":
-        print("intrus trouvé!")
-        break
-```
+- **27.** `total = 0`, puis `for nombre in liste_somme: total += nombre`
+- **28.** `resultat = 1`, puis `for i in range(1, 11): resultat *= i`
+- **29.** `while saisie != "non":`, avec un `if saisie not in ("oui", "non")` qui affiche l'erreur
+- **30.** `for index, valeur in enumerate(ma_liste): print(f"L'élément à l'index {index} est {valeur}")`
+- **31.** `[n * 2 if n % 5 == 0 else n // 3 for n in liste_de_base]`
+- **32.** Deux boucles imbriquées, `append()` puis `extend()`, et `flat.sort(reverse=True)`
+- **33.** `for nom in liste:` puis `if nom == "intrus":` afficher et `break`
+- **34.** Comparer chaque mot à `mot[::-1]`, et sortir dès qu'un seul échoue
 
-`nadia` et `jack` ne sont jamais regardés : le `break` quitte la boucle. On pourrait ajouter un `else` aligné sur le `for` pour signaler qu'aucun intrus n'a été trouvé.
-
----
-
-<!-- _class: exercise -->
-
-## EXERCICE 11 — Tous les palindromes sont-ils là ? (~5 min)
-
-```python
-# A l'aide d'une boucle, printer une seule fois True si toutes les chaînes de la liste sont des palindromes, False sinon.
-
-palindromes = ["kayak", "coloc", "malayalam", "pop", "erre"]
-```
-
-Un palindrome se lit de la même manière de gauche à droite que de droite à gauche. Huit exercices à ce chapitre : la somme sans `sum()`, le factoriel de 10, oui ou non, index et valeurs, compréhension avec `else`, aplatir et trier (facultatif).
+Le code complet de chaque correction est au chapitre 15 du support.
 
 ---
 
@@ -1782,37 +1350,6 @@ Un palindrome se lit de la même manière de gauche à droite que de droite à g
 # 16 - Les dictionnaires
 
 ## L'association clé - valeur
-
----
-
-<!-- _class: exercise -->
-
-## EXERCICE 28 — Ajouter un utilisateur
-
-```python
-# Ajouter un nouvel utilisateur à "Mon super site" avec le nom, prénom, date de naissance et nombre d'abonnés de votre choix et printer le dictionnaire obtenu avec pprint pour obtenir un résultat plus lisible
-```
-
----
-
-<!-- _class: exercise -->
-
-## EXERCICE 29 — Supprimer une abonnée
-
-```python
-# Supprimer l'abonnée Patricia Kaas et printer le dictionnaire obtenu avec pprint
-```
-
----
-
-<!-- _class: exercise -->
-
-## EXERCICE 30 — Moyenne d'âge des utilisateurs
-
-```python
-# Retourner la moyenne des âges en années des utilisateurs
-# Printer le résultat (~32.5 sans votre utilisateur créé)
-```
 
 ---
 
@@ -1920,32 +1457,27 @@ print(dict(sorted_dict))
 ```
 
 ---
-
 <!-- _class: exercise -->
 
-## EXERCICE 12 — Somme des abonnés de tous les sites (~6 min)
+## Les quatre exercices du chapitre
 
-```python
-# Retourner la somme du nombre d'abonnés de tous les utilisateurs de tous les sites à l'aide d'une boucle
-# Printer le résultat (16583728 sans votre utilisateur créé)
-```
+- **35.** Ajouter un utilisateur : dans "Mon super site", un nom, un prénom, une naissance, des abonnés, puis `pprint`.
+- **36.** Supprimer une abonnée : retirer Patricia Kaas des utilisateurs et afficher le dictionnaire avec `pprint`.
+- **37.** Moyenne d'âge : calculer la moyenne des âges en années depuis `date_naissance`, autour de `32.5`.
+- **38.** Somme des abonnés : additionner `nombre_abonnes` de chaque utilisateur de chaque site, résultat `16583728`.
 
 ---
 
 <!-- _class: correction -->
 
-## Correction — Somme des abonnés de tous les sites
+## Les corrections, la clé de chacune
 
-```python
-total = 0
-for site in mes_sites.values():
-    for utilisateur in site["utilisateurs"]:
-        total += utilisateur["nombre_abonnes"]
+- **35.** `mes_sites[0]["utilisateurs"].append({...})`, puis `pprint(mes_sites)`
+- **36.** `del mes_sites[0]["utilisateurs"][1]`, puis `pprint(mes_sites)`
+- **37.** `datetime.fromisoformat(...)` puis `(now - naissance).days // 365.25`, et `total / compteur` pour la moyenne
+- **38.** Deux boucles : `mes_sites.values()` puis `site["utilisateurs"]`, et `total += utilisateur["nombre_abonnes"]`
 
-print("nombre total d'abonné de tous les utilisateurs:", total)
-```
-
-Boucle externe sur les **sites**, boucle interne sur les **utilisateurs**, accumulateur initialisé **avant** les boucles.
+Le code complet de chaque correction est au chapitre 16 du support.
 
 ---
 
@@ -1956,54 +1488,6 @@ Boucle externe sur les **sites**, boucle interne sur les **utilisateurs**, accum
 ## Des collections ordonnées, mais immuables
 
 *Facultatif : peut être sauté sans casser la suite.*
-
----
-
-<!-- _class: exercise -->
-
-## EXERCICE 25 — Créer, convertir, reconvertir
-
-```python
-# 1. Créez un tuple avec les éléments suivants : 10, 20, 30, 40. Affichez ce tuple.
-
-# 2. Convertissez ce tuple en une liste, puis affichez cette liste.
-
-# 3. Modifiez le premier élément de la liste pour qu'il soit égal à 15, puis affichez la liste.
-
-# 4. Convertissez la liste modifiée en un nouveau tuple, puis affichez ce nouveau tuple.
-```
-
----
-
-<!-- _class: exercise -->
-
-## EXERCICE 26 — Modifier sans modifier
-
-```python
-# 1. Créez un tuple contenant une chaîne de caractères, un nombre, et une liste. Affichez ce tuple.
-
-# 2. Accédez au troisième élément du tuple (la liste) et modifiez son premier élément pour qu'il soit égal à 10. Affichez le tuple.
-
-# 3. Essayez de modifier le deuxième élément du tuple directement pour qu'il soit égal à 200. Que se passe-t-il ?
-```
-
----
-
-<!-- _class: exercise -->
-
-## EXERCICE 27 — Tuple ou liste, la course (facultatif)
-
-```python
-# 1. Créez un tuple contenant les nombres de 1 à 1000. Utilisez la fonction range() pour vous aider.
-
-# 2. DEFI : Comparez le temps de création d'un tuple et d'une liste contenant les mêmes éléments en utilisant la fonction time de la bibliothèque time.
-# Note: Les résultats de temps peuvent varier en fonction de l'environnement d'exécution
-import time
-```
-
-> 📌 La consigne d'origine portait sur un million d'éléments ; le corrigé travaille
-> sur 1000 pour rester rapide à exécuter en salle. Gardez la même écriture avec
-> `range(1, 1_000_001)` si vous voulez une mesure plus nette.
 
 ---
 
@@ -2034,7 +1518,28 @@ mon_tuple_mix[3][0] = 42 # Pour rappel une liste est un objet muable
 print(mon_tuple_mix)     # ('coucou', True, 45, [42, 2, 3])
 ```
 
-Le tuple garantit ses **références**, pas le contenu des objets muables qu'il héberge. Aller-retour en liste, modifier, reconvertir : c'est l'exercice 1 du chapitre.
+Le tuple garantit ses **références**, pas le contenu des objets muables qu'il héberge. Aller-retour en liste, modifier, reconvertir : c'est l'exercice 39.
+
+---
+<!-- _class: exercise -->
+
+## Les trois exercices du chapitre
+
+- **39.** Créer, convertir, reconvertir : `(10, 20, 30, 40)` en liste, le premier élément à 15, puis un nouveau tuple.
+- **40.** Modifier sans modifier : sur `("bonjour", 100, [1, 2, 3])`, le 1 de la liste à 10, puis tenter `[1] = 200`.
+- **41.** Tuple ou liste (facultatif) : `tuple(range(1, 1001))`, puis comparer les temps de création avec `time`.
+
+---
+
+<!-- _class: correction -->
+
+## Les corrections, la clé de chacune
+
+- **39.** `ma_liste = list(mon_tuple)`, puis `ma_liste[0] = 15` et `nouveau_tuple = tuple(ma_liste)`
+- **40.** `mon_tuple_mix[2][0] = 10` passe, `mon_tuple_mix[1] = 200` lève une `TypeError`
+- **41.** `time.time()` avant et après chaque création, puis `fin - debut` : une mesure pour la liste, une pour le tuple
+
+Le code complet de chaque correction est au chapitre 17 du support.
 
 ---
 
@@ -2063,25 +1568,6 @@ Le tuple garantit ses **références**, pas le contenu des objets muables qu'il 
 
 ---
 
-<!-- _class: exercise -->
-
-## EXERCICE 13 — Union, éléments communs, éléments distincts (~7 min)
-
-```python
-# A l'aide d'une méthode de set
-# Extraire une union des 2 sets
-# Extraire les éléments communs aux 2 sets
-# Extraire les éléments qui ne sont pas en commun entre les 2 sets
-# Printer les résultats au fur et à mesure
-
-set_1 = {"coucou", True, 2, 't', 76, False, "test"}
-set_2 = {"python", 2.2, 'x', False, "test", 76, "la réponse D"}
-```
-
-Une **méthode de set** par question, pas une boucle — et les trois résultats imprimés dans l'ordre des questions.
-
----
-
 <!-- _class: synthese -->
 
 <div class="synthese-label">SYNTHÈSE</div>
@@ -2093,58 +1579,22 @@ Une **méthode de set** par question, pas une boucle — et les trois résultats
 - Parcourir, filtrer, trier, et choisir la structure qui raccourcit le code.
 
 ---
+<!-- _class: exercise -->
+
+## L'exercice du chapitre
+
+- **42.** Union, éléments communs, distincts : sur `set_1` et `set_2`, trois opérations de set, une par question.
+- Clé : `set_1.union(set_2)`, puis `set_1.intersection(set_2)`, puis `set_1.symmetric_difference(set_2)`
+
+Le code complet de la correction est au chapitre 18 du support.
+
+---
 
 <!-- _class: lead -->
 
 # 19 - Les fonctions
 
 ## Le mot le plus courant en programmation
-
----
-
-<!-- _class: exercise -->
-
-## EXERCICE 22 — Une fonction qui ne retourne rien
-
-```python
-# Créer une fonction extendator ne prenant aucun paramètre, et qui ne retourne rien.
-# Faire en sorte qu'elle modifie la liste suivante définie dans l'espace global en l'étendant de la liste suivante [4, 5, 6]
-
-liste_depart = [1, 2, 3]
-```
-
----
-
-<!-- _class: exercise -->
-
-## EXERCICE 23 — Composer deux fonctions
-
-```python
-# Créer une fonction add prenant en paramètres deux nombres et qui retourne l'addition de ses deux nombres
-# Créer une fonction carre qui prend un nombre en paramètre et retourne ce dernier élevé au carré
-# A l'aide de ses deux fonction, retourner la somme des carrés de 2 et 3 (2² + 3²)
-# Printer le résultat
-```
-
----
-
-<!-- _class: exercise -->
-
-## EXERCICE 24 — Le labyrinthe (facultatif)
-
-```python
-# Le labyrinthe
-# Partant de maze[0][0] (8) dans le labyrinthe, créer une fonction récursive capable de trouver la sortie (9)
-# Les 0 présents dans le labyrinthe sont les murs infranchissables
-# Les 1 sont des chemins possibles
-# Parcours en diagonale interdit
-# L'entrée du labyrinthe sera toujours à [0][0]
-# La fonction fonctionne quelque soit la longueur et la largeur du labyrinthe
-# La fonction ne prévoit pas le cas de figure suivant où quatre 1 sont côte à côte :
-# [[8, 1, 1*, 1*]
-#  [0, 0, 1*, 1*] -> *quatre 1 en carré interdit boucle infinie probable
-# … la suite est dans le support
-```
 
 ---
 
@@ -2203,31 +1653,27 @@ Tous obligatoires, tous par défaut, ou un mélange des deux : trois formes, à
 - Réflexe : si une fonction modifie son argument, on l'écrit — dans son nom ou dans sa documentation.
 
 ---
-
 <!-- _class: exercise -->
 
-## EXERCICE 14 — Une fonction racine carrée (~5 min)
+## Les quatre exercices du chapitre
 
-```python
-# Créer une fonction square_root prenant un nombre en paramètre, et retournant la racine carrée de ce nombre (vous pouvez utiliser le module math)
-# Printer l'appel de la fonction avec un nombre donné
-```
+- **43.** Une fonction qui ne retourne rien : `extendator()` étend `liste_depart = [1, 2, 3]` de `[4, 5, 6]`.
+- **44.** Composer deux fonctions : `add(a, b)` et `carre(x)`, puis la somme des carrés de 2 et de 3.
+- **45.** Le labyrinthe (facultatif) : une fonction récursive de `maze[0][0]` au 9, 0 pour un mur, 1 pour un chemin.
+- **46.** Une fonction racine carrée : `square_root(nombre)` retourne la racine carrée du nombre, avec le module `math`.
 
 ---
 
 <!-- _class: correction -->
 
-## Correction — Une fonction racine carrée
+## Les corrections, la clé de chacune
 
-```python
-import math
-def square_root(number):
-    return math.sqrt(number)
+- **43.** `liste_depart.extend([4, 5, 6])` dans la fonction, sans `return` : la liste globale est modifiée par référence
+- **44.** `print(add(carre(2), carre(3)))` : les deux fonctions se composent dans l'appel
+- **45.** `m[y][x] = -1` sur chaque case visitée, avant les quatre appels récursifs bornés par `len()`
+- **46.** `return math.sqrt(number)` : la fonction retourne la valeur, elle ne l'imprime pas
 
-print(square_root(4))
-```
-
-La fonction **retourne** une valeur, elle ne se contente pas de la printer ; le module est importé **avant** la définition.
+Le code complet de chaque correction est au chapitre 19 du support.
 
 ---
 
@@ -2238,32 +1684,6 @@ La fonction **retourne** une valeur, elle ne se contente pas de la printer ; le
 ## `*args` et `**kwargs`
 
 *Facultatif : peut être sauté sans casser la suite.*
-
----
-
-<!-- _class: exercise -->
-
-## EXERCICE 20 — Informations et produit avec `**kwargs`
-
-```python
-# 1. Créez une fonction `infos_personnelles` qui prend un nombre variable d'arguments par mot-clé et affiche ces informations. Testez la fonction.
-
-# 2. Créez une fonction `multiplication_kwargs` qui multiplie les valeurs des arguments par mot-clé qui sont des nombres. Testez la fonction.
-
-# Exemple :
-print(multiplication_kwargs(a=2, b=3, c=4)) # 2 * 3 * 4 => 24
-print(multiplication_kwargs(a=2, b="toto", c=4)) # 2 * 4 => 8
-```
-
----
-
-<!-- _class: exercise -->
-
-## EXERCICE 21 — Tout combiner
-
-```python
-# 1. Créez une fonction `affiche_details` qui accepte un argument positionnel, un nombre variable d'arguments positionnels et un nombre variable d'arguments par mot-clé. Testez la fonction.
-```
 
 ---
 
@@ -2321,16 +1741,25 @@ ma_fonction("Premier", 2, 3, nom="Alice", age=30, ville="Paris")
 Usages courants : des **wrappers**, des fonctions de **log**, des fonctions **utilitaires** ouvertes.
 
 ---
-
 <!-- _class: exercise -->
 
-## EXERCICE 15 — Somme et affichage avec `*args` (~5 min)
+## Les trois exercices du chapitre
 
-```python
-# 1. Créez une fonction `addition` qui prend un nombre variable d'arguments et retourne leur somme. Testez la fonction.
-```
+- **47.** `**kwargs` : `infos_personnelles` affiche les paires, `multiplication_kwargs(a=2, b="toto", c=4)` rend 8.
+- **48.** Tout combiner : `affiche_details("Principal", 1, 2, 3, nom="Alice", age=30)`.
+- **49.** Somme et affichage : `addition(1, 2, 3)` rend 6, `liste_arguments("a", "b", "c")` affiche un par un.
 
-Trois exercices à ce chapitre : somme et affichage avec `*args`, informations et produit avec `**kwargs`, puis tout combiner.
+---
+
+<!-- _class: correction -->
+
+## Les corrections, la clé de chacune
+
+- **47.** `for cle, valeur in kwargs.items():` et `isinstance(valeur, (int, float))`, qui écarte `"toto"`
+- **48.** `def affiche_details(arg1, *args, **kwargs):`, un `print` par famille d'arguments
+- **49.** `def addition(*args): return sum(args)`, et `for arg in args: print(arg)` pour l'affichage
+
+Le code complet de chaque correction est au chapitre 20 du support.
 
 ---
 
@@ -2526,15 +1955,14 @@ pip uninstall nom_du_module
 Sous Linux, c'est parfois `pip3` : certaines distributions réservent encore `pip` à Python 2.
 
 ---
-
 <!-- _class: exercise -->
 
-## EXERCICE 16 — Créer un module de calcul (~20 min)
+## L'exercice du chapitre
 
-1. Créez un module `calcul.py` contenant des fonctions de base pour les opérations mathématiques : addition, soustraction, multiplication, et division. Utilisez des annotations de type et des docstrings pour chaque fonction.
-2. Créez un fichier `main.py` qui importe le module `calcul` et utilise ses fonctions. Assurez-vous d'utiliser des annotations de type pour les variables et les fonctions.
+- **50.** Module de calcul : `calcul.py` avec quatre opérations annotées et documentées, puis `main.py` qui l'importe.
+- Clé : `def addition(a: int, b: int) -> int:` avec sa docstring, puis `from calcul import addition` dans `main.py`
 
-Le chapitre 21 et le chapitre 22 se retrouvent ici : **annotations** et **docstrings** sont exigées. Et `main.py` doit être dans le **même répertoire**, sinon l'import ne trouve rien.
+Le code complet de la correction est au chapitre 23 du support.
 
 ---
 
@@ -2543,25 +1971,6 @@ Le chapitre 21 et le chapitre 22 se retrouvent ici : **annotations** et **docst
 # 24 - Les environnements virtuels
 
 ## Un interpréteur propre par projet
-
----
-
-<!-- _class: exercise -->
-
-## EXERCICE 18 — Installation de packages dans l'environnement virtuel
-
-1. Assurez-vous que l'environnement virtuel `myenv` est activé.
-2. Installez les packages `requests` et `flask`.
-3. Vérifiez que les packages sont installés en listant les packages de l'environnement.
-
----
-
-<!-- _class: exercise -->
-
-## EXERCICE 19 — Désactivation de l'environnement virtuel
-
-1. Avec l'environnement virtuel `myenv` activé, désactivez l'environnement.
-2. Vérifiez que l'environnement virtuel est désactivé et afficher de nouveau la liste des packages qui sont installés.
 
 ---
 
@@ -2606,32 +2015,25 @@ deactivate
 - `pip list` doit être **vide de toute bibliothèque de données** avant d'installer quoi que ce soit.
 
 ---
-
 <!-- _class: exercise -->
 
-## EXERCICE 17 — Création et activation d'un environnement virtuel (~7 min)
+## Les trois exercices du chapitre
 
-1. Ouvrez un terminal.
-2. Créez un environnement virtuel nommé `myenv` en utilisant Python 3.11.
-3. Activez cet environnement virtuel.
-4. Vérifiez que l'environnement virtuel est activé en affichant le chemin de l'interpréteur Python.
-
-Trois exercices à ce chapitre, tous dans un terminal.
+- **51.** Installer dans `myenv` : `pip install requests flask`, puis `pip list` pour vérifier.
+- **52.** Désactiver : `deactivate`, puis `pip list` de nouveau, les deux packages ont disparu.
+- **53.** Créer et activer : `py -3.11 -m venv myenv`, l'activer, puis afficher le chemin de l'interpréteur.
 
 ---
 
 <!-- _class: correction -->
 
-## Correction — Création et activation d'un environnement virtuel
+## Les corrections, la clé de chacune
 
-```shell
-py -3.11 -m venv myenv
+- **51.** `pip install requests flask`, puis `pip list` : les deux packages y figurent
+- **52.** `deactivate`, puis `pip list` : `requests` et `flask` ne sont plus là
+- **53.** `py -3.11 -m venv myenv`, puis `myenv\Scripts\activate` ou `source myenv/bin/activate`
 
-# Windows
-.\myenv\Scripts\activate
-```
-
-Le chemin affiché par la vérification doit se trouver **dans le dossier de l'environnement** ; précisez bien la **version** de Python à la création.
+Le code complet de chaque correction est au chapitre 24 du support.
 
 ---
 
