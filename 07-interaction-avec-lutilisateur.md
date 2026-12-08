@@ -73,6 +73,8 @@ affectez chaque réponse à une variable, puis affichez toutes les informations 
 # Afficher toutes les informations à la fin du script
 ```
 
+<a id="corrections"></a>
+
 <details>
 <summary>Corrigé</summary>
 
