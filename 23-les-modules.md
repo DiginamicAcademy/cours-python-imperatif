@@ -19,7 +19,6 @@ Au programme :
 - [IV. Obtenir la liste des éléments d'un module](#23-iv-obtenir-la-liste-des-éléments-dun-module)
 - [V. Installer, lister et désinstaller un package avec `pip`](#23-v-installer-lister-et-désinstaller-un-package-avec-pip)
 - [VI. Présentation de quelques modules courants](#23-vi-présentation-de-quelques-modules-courants)
-- [VII. Exercices](#23-vii-exercices)
 
 <a id="23-i-définition-de-module"></a>
 
@@ -184,10 +183,6 @@ Les expressions régulières utilisent des **métacaractères** pour définir de
 | `\`           | Permet d'échapper un métacaractère pour le traiter comme un caractère ordinaire. |
 | `[]`          | Permet de spécifier un ensemble de caractères valides.                           |
 | `\|`          | Permet de spécifier une alternative.                                             |
-
-<a id="23-vii-exercices"></a>
-
-## VII. Exercices
 
 ## Exercices
 

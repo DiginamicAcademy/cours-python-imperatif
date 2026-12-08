@@ -4,7 +4,6 @@
 
 > ⏭️ **Facultatif.** Ce chapitre peut être sauté sans casser la suite : rien de ce qui suit n'en dépend. Il est là pour ceux qui veulent aller plus loin.
 
-
 ## 0. Introduction
 
 Vous savez écrire `add(2, 3)`. Mais que fait-on quand on ne sait pas combien
@@ -21,7 +20,6 @@ Au programme :
 - [III. `**kwargs` : arguments de fonction par mot-clé](#20-iii-kwargs -arguments-de-fonction-par-mot-clé)
 - [IV. Combinaison de `*args` et `**kwargs`](#20-iv-combinaison-de-args-et-kwargs)
 - [V. Utilisations courantes](#20-v-utilisations-courantes)
-- [VI. Exercices](#20-vi-exercices)
 - [VII. Aller plus loin](#20-vii-aller-plus-loin)
 
 <a id="20-i-introduction"></a>
@@ -92,10 +90,6 @@ Dans cet exemple, `arg1` est un argument positionnel, `*args` reçoit les argume
 - Créer des wrappers de fonctions pour ajouter des fonctionnalités supplémentaires sans connaître à l'avance le nombre d'arguments que la fonction d'origine peut recevoir.
 - Créer des fonctions de log pour enregistrer des informations sur les appels de fonctions, notamment les arguments et les valeurs de retour.
 - Créer des fonctions utilitaires qui doivent interagir avec un grand nombre d'arguments.
-
-<a id="20-vi-exercices"></a>
-
-## VI. Exercices
 
 ## Exercices
 

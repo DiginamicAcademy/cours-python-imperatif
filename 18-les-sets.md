@@ -4,7 +4,6 @@
 
 > ⏭️ **Facultatif.** Ce chapitre peut être sauté sans casser la suite : rien de ce qui suit n'en dépend. Il est là pour ceux qui veulent aller plus loin.
 
-
 ## 0. Introduction
 
 Un set répond à une question très concrète : « qu'est-ce que j'ai, enlevant les
@@ -18,7 +17,6 @@ Au programme :
 - [I. Définition](#18-i-définition)
 - [II. Valeurs identiques interdites](#18-ii-valeurs-identiques-interdites)
 - [III. Méthodes de sets entre eux](#18-iii-méthodes-de-sets-entre-eux)
-- [IV. Exercices](#18-iv-exercices)
 - [V. Aller plus loin](#18-v-aller-plus-loin)
 
 <a id="18-i-définition"></a>
@@ -90,10 +88,6 @@ print(union) # {'rhubarbe', 'kaki', 'orange', 'banane', 'poire', 'pomme'}
 ```
 
 > 📌 [Liste exhaustive des méthodes de set](https://www.w3schools.com/python/python_sets_methods.asp).
-
-<a id="18-iv-exercices"></a>
-
-## IV. Exercices
 
 ## Exercices
 

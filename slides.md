@@ -487,7 +487,7 @@ error = int("Python") # lève une erreur
 
 <!-- _class: lead -->
 
-# 07 - Intéragir avec l'utilisateur
+# 07 - Interagir avec l'utilisateur
 
 ## `input()`, et son piège
 

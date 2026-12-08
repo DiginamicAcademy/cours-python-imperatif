@@ -18,7 +18,6 @@ Au programme :
 - [III. Modifier, ajouter ou supprimer une clé](#16-iii-modifier-ajouter-ou-supprimer-une-clé)
 - [IV. Boucler sur un dictionnaire](#16-iv-boucler-sur-un-dictionnaire)
 - [V. Trier un dictionnaire](#16-v-trier-un-dictionnaire)
-- [VI. Exercices](#16-vi-exercices)
 - [VII. Aller plus loin](#16-vii-aller-plus-loin)
 
 <a id="16-i-définition-et-création"></a>
@@ -210,9 +209,7 @@ sorted_dict = sorted(mon_dict.items(), key=lambda x: x[1])
 print(dict(sorted_dict))
 ```
 
-<a id="16-vi-exercices"></a>
-
-## VI. Exercices
+## Exercices
 
 Les quatre exercices ci-dessous partagent le même jeu de données. La contrainte est la même pour tous : **les codes proposés doivent fonctionner quel que soit le nombre de sites et d'utilisateurs dans le dictionnaire**.
 
@@ -266,8 +263,6 @@ mes_sites = {
 ```
 
 > 📌 [Documentation de pprint](https://docs.python.org/fr/3/library/pprint.html)
-
-## Exercices
 
 ### Exercice 35 — Ajouter un utilisateur
 

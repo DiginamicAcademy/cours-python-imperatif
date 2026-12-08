@@ -1,6 +1,6 @@
 [← Chapitre précédent](06-les-constructeurs-de-types.md) · [Sommaire](Readme.md) · [Chapitre suivant →](08-les-methodes-de-chaines-de-caracteres.md)
 
-# 07 - Intéragir avec l'utilisateur
+# 07 - Interagir avec l'utilisateur
 
 ## 0. Introduction
 

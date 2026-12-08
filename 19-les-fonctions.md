@@ -21,7 +21,6 @@ Au programme :
 - [VI. Les fonctions `lambda`](#19-vi-les-fonctions-lambda)
 - [VII. Passage d'un paramètre par référence](#19-vii-passage-dun-paramètre-par-référence)
 - [VIII. Récursivité](#19-viii-récursivité)
-- [IX. Exercices](#19-ix-exercices)
 - [X. Aller plus loin](#19-x-aller-plus-loin)
 
 <a id="19-i-définitions"></a>
@@ -126,7 +125,6 @@ L'interpréteur Python va exécuter le script de haut en bas. Ainsi la définiti
 
 ```python
 dire_coucou()
-
 
 def dire_coucou():
     print("coucou !") # name 'dire_coucou' is not defined
@@ -280,10 +278,6 @@ def show_tree(dir=".", indent=""):
 
 show_tree()
 ```
-
-<a id="19-ix-exercices"></a>
-
-## IX. Exercices
 
 ## Exercices
 

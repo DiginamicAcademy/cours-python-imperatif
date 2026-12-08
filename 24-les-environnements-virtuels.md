@@ -14,7 +14,6 @@ Au programme :
 
 - [I. Définition](#24-i-définition)
 - [II. Création d'un environnement Python](#24-ii-création-dun-environnement-python)
-- [III. Exercices](#24-iii-exercices)
 - [IV. Aller plus loin](#24-iv-aller-plus-loin)
 
 <a id="24-i-définition"></a>
@@ -68,10 +67,6 @@ Vous devriez voir le chemin de dossier de l'interpréteur courant, et il devrait
 ```shell
 deactivate
 ```
-
-<a id="24-iii-exercices"></a>
-
-## III. Exercices
 
 ## Exercices
 
