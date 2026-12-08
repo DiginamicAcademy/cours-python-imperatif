@@ -48,7 +48,7 @@ print(list(mon_tuple))  # [1, 2, 3]
 print(tuple([1, 2, 3])) # (1, 2, 3)
 ```
 
-Ces deux allers-retours sont le moyen le plus simple de travailler sur un tuple : on le convertit en liste, on modifie, on reconvertit. Vous ferez exactement cela dans l'exercice 1.
+Ces deux allers-retours sont le moyen le plus simple de travailler sur un tuple : on le convertit en liste, on modifie, on reconvertit. Vous ferez exactement cela dans l'exercice 39.
 
 <a id="17-iii-immuable-mais-pas-blindé"></a>
 
@@ -81,7 +81,7 @@ Le réflexe inverse est tout aussi simple : dès qu'il faut ajouter, retirer ou
 
 ## Exercices
 
-### Exercice 1 — Créer, convertir, reconvertir
+### Exercice 39 — Créer, convertir, reconvertir
 
 ```python
 # 1. Déclarez un tuple qui contient les valeurs 10, 20, 30, 40. Affichez ce tuple.
@@ -118,7 +118,7 @@ Essayez, pour voir, d'écrire `mon_tuple[0] = 15` à la place de l'étape 2 : P
 
 </details>
 
-### Exercice 2 — Modifier sans modifier
+### Exercice 40 — Modifier sans modifier
 
 ```python
 # 1. Déclarez un tuple qui contient une chaîne de caractères, un nombre et une liste. Affichez ce tuple.
@@ -149,7 +149,7 @@ print("Tuple après modification indirecte :", mon_tuple_mix)
 
 </details>
 
-### Exercice 3 — Tuple ou liste, la course (facultatif)
+### Exercice 41 — Tuple ou liste, la course (facultatif)
 
 ```python
 # 1. Déclarez un tuple qui contient les nombres de 1 à 1000 : appelez la fonction range() pour le construire.

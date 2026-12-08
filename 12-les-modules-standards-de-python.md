@@ -138,7 +138,7 @@ Concrètement : vous écrivez vos fonctions dans `outils.py`, et n'importe quel
 
 ## Exercices
 
-### Exercice 1 — Cinq nombres dans un fichier
+### Exercice 21 — Cinq nombres dans un fichier
 
 ```python
 # Écrivez un script Python qui déclare cinq variables et affecte à chacune un entier aléatoire entre 0 et 100, puis écrit ces valeurs dans un fichier .txt de votre dossier "Documents"
@@ -184,7 +184,7 @@ Trois remarques :
 
 </details>
 
-### Exercice 2 — Un âge avec `datetime`
+### Exercice 22 — Un âge avec `datetime`
 
 ```python
 # Avec le module datetime, convertissez la chaîne de date de naissance ci-dessous en date, puis affichez l'âge de cette personne
@@ -214,7 +214,7 @@ Le résultat arrondit l'année bissextile au plus juste sur de longues périodes
 
 </details>
 
-### Exercice 3 — Un trieur de fichiers (facultatif)
+### Exercice 23 — Un trieur de fichiers (facultatif)
 
 ```python
 # Importez le module zipfile et extrayez l'archive sources.zip

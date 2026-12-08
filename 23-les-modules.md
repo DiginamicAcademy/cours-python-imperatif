@@ -191,7 +191,7 @@ Les expressions régulières utilisent des **métacaractères** pour définir de
 
 ## Exercices
 
-### Exercice 1 — Créer un module de calcul
+### Exercice 50 — Créer un module de calcul
 
 1. Créez un module `calcul.py` qui définit des fonctions de base pour les opérations mathématiques : addition, soustraction, multiplication, et division. Utilisez des annotations de type et des docstrings pour chaque fonction.
 

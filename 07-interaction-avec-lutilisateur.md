@@ -62,7 +62,7 @@ et c'est acceptable à ce stade.
 
 ## Exercices
 
-### Exercice 1 — Recueillir une fiche
+### Exercice 6 — Recueillir une fiche
 
 Complétez le script : demandez le nom, le prénom et l'âge de l'utilisateur, puis
 affectez chaque réponse à une variable, puis affichez toutes les informations à la fin du script.
@@ -92,7 +92,7 @@ convertis en `int`.
 
 </details>
 
-### Exercice 2 — Calculer à partir d'une saisie
+### Exercice 7 — Calculer à partir d'une saisie
 
 Complétez le script : demandez à l'utilisateur un nombre entier, puis affichez ce
 nombre auquel vous aurez préalablement ajouté `3.14`.

@@ -82,7 +82,7 @@ utilisateur arrive sous forme de chaîne, et se convertit donc **explicitement**
 
 ## Exercices
 
-### Exercice 1 — Types et conversions
+### Exercice 5 — Types et conversions
 
 Complétez les trois appels à `print()` du script ci-dessous, sans modifier les
 variables déjà déclarées.

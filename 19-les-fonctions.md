@@ -287,7 +287,7 @@ show_tree()
 
 ## Exercices
 
-### Exercice 1 — Une fonction racine carrée
+### Exercice 43 — Une fonction racine carrée
 
 ```python
 # Définir une fonction square_root qui prend un paramètre et retourne la racine carrée de ce nombre (vous pouvez importer le module math)
@@ -310,7 +310,7 @@ print(square_root(4))
 
 </details>
 
-### Exercice 2 — Une fonction qui ne retourne rien
+### Exercice 44 — Une fonction qui ne retourne rien
 
 ```python
 # Définir une fonction extendator qui ne prend aucun paramètre et qui ne retourne rien.
@@ -340,7 +340,7 @@ C'est le cas d'école vu plus haut : la liste est un objet muable de l'espace g
 
 </details>
 
-### Exercice 3 — Composer deux fonctions
+### Exercice 45 — Composer deux fonctions
 
 ```python
 # Définir une fonction add qui prend deux nombres en paramètres et retourne la somme de ces deux nombres
@@ -369,7 +369,7 @@ print(add(carre(2), carre(3)))
 
 </details>
 
-### Exercice 4 — Le labyrinthe (facultatif)
+### Exercice 46 — Le labyrinthe (facultatif)
 
 ```python
 # Le labyrinthe

@@ -182,7 +182,7 @@ Chaque valeur qui n'est pas déjà une chaîne doit passer par `str()`, faute de
 
 ## Exercices
 
-### Exercice 1 — Le bulletin de naissance
+### Exercice 17 — Le bulletin de naissance
 
 ```python
 # Sans modifier les variables déclarées plus bas, formatez cette chaîne pour obtenir exactement le résultat suivant :

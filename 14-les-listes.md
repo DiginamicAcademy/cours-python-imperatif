@@ -268,7 +268,7 @@ Retrouvez la convention des slices : la borne de fin est exclue. `range(1, 10)`
 
 ## Exercices
 
-### Exercice 1 — Plonger dans une liste
+### Exercice 24 — Plonger dans une liste
 
 ```python
 # Affichez le nombre 5 en lisant la liste suivante par ses indices
@@ -295,7 +295,7 @@ print(liste[2][:2])
 
 </details>
 
-### Exercice 2 — Un texte, des phrases, un ordre inverse
+### Exercice 25 — Un texte, des phrases, un ordre inverse
 
 ```python
 # A partir du texte suivant, découpez la chaîne en une liste qui contient chacune des phrases
@@ -330,7 +330,7 @@ Dernier détail : la **dernière** phrase du texte se termine par `."` sans esp
 
 </details>
 
-### Exercice 3 — Insérer, trier… et filtrer
+### Exercice 26 — Insérer, trier… et filtrer
 
 ```python
 # Ajoutez l'élément 2 en dernière position de la liste

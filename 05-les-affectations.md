@@ -97,7 +97,7 @@ termes évidents, reprenez-la en lignes séparées.
 
 ## Exercices
 
-### Exercice — Affectations multiple et parallèle
+### Exercice 3 — Affectations multiple et parallèle
 
 - Déclarez trois variables et affectez-leur la même valeur, en une seule ligne.
 - Déclarez deux variables `message1` et `message2` et affectez-leur deux chaînes de caractères différentes en même temps.
@@ -118,6 +118,40 @@ print(message1, message2)
 La ligne d'échange construit d'abord le côté droit avec les **anciennes** valeurs,
 puis affecte côté gauche. C'est ce qui rend l'écriture sûre là où, dans un autre
 langage, il faudrait une troisième variable.
+
+</details>
+
+### Exercice 4 — Échanger deux variables
+
+Échangez les valeurs des deux variables ci-dessous, d'abord à l'aide d'une
+troisième variable, puis sans variable supplémentaire.
+
+```python
+gauche = "a"
+droite = "b"
+```
+
+<details>
+<summary>Corrigé</summary>
+
+```python
+gauche = "a"
+droite = "b"
+
+# Avec une troisième variable : la valeur de gauche est mise de côté
+temporaire = gauche
+gauche = droite
+droite = temporaire
+print(gauche, droite)
+
+# Sans variable supplémentaire : l'affectation parallèle
+gauche, droite = droite, gauche
+print(gauche, droite)
+```
+
+Les deux méthodes affichent `b a`. La seconde n'est possible que parce que le
+côté droit est entièrement évalué avant que le côté gauche soit affecté : les
+anciennes valeurs servent à construire le nouvel état, puis les noms basculent.
 
 </details>
 

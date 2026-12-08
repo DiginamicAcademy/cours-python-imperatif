@@ -99,7 +99,7 @@ Dans cet exemple, `arg1` est un argument positionnel, `*args` reçoit les argume
 
 ## Exercices
 
-### Exercice 1 — Somme et affichage avec `*args`
+### Exercice 47 — Somme et affichage avec `*args`
 
 ```python
 # 1. Définissez une fonction `addition` qui prend un nombre variable d'arguments et retourne leur somme, puis appelez-la pour la tester.
@@ -133,7 +133,7 @@ liste_arguments(1, 2, 3, 4)     # Devrait afficher chaque nombre sur une nouvell
 
 </details>
 
-### Exercice 2 — Informations et produit avec `**kwargs`
+### Exercice 48 — Informations et produit avec `**kwargs`
 
 ```python
 # 1. Définissez une fonction `infos_personnelles` qui prend un nombre variable d'arguments par mot-clé et affiche ces informations, puis appelez-la pour la tester.
@@ -183,7 +183,7 @@ print(multiplication_kwargs(x=1, y=10, z=0.5))  # Devrait afficher 5.0
 
 </details>
 
-### Exercice 3 — Tout combiner
+### Exercice 49 — Tout combiner
 
 ```python
 # 1. Définissez une fonction `affiche_details` qui accepte un argument positionnel, un nombre variable d'arguments positionnels et un nombre variable d'arguments par mot-clé, puis appelez-la pour la tester.
@@ -226,7 +226,7 @@ Le second appel, `affiche_details("Test", a=10, b=20)`, montre que `*args` peut 
 
 ## VII. Aller plus loin
 
-- `sum()` employée dans la correction de l'exercice 1 est une fonction intégrée qui additionne les éléments d'une séquence : elle remplace avantageusement l'accumulateur écrit à la main dans un `for`.
+- `sum()` employée dans la correction de l'exercice 47 est une fonction intégrée qui additionne les éléments d'une séquence : elle remplace avantageusement l'accumulateur écrit à la main dans un `for`.
 - Les wrappers et les fonctions de log évoqués plus haut deviennent concrets quand on découvre les décorateurs, dans le cours consacré à la programmation orientée objet.
 
 ---

@@ -97,7 +97,7 @@ print(union) # {'rhubarbe', 'kaki', 'orange', 'banane', 'poire', 'pomme'}
 
 ## Exercices
 
-### Exercice 1 — Union, éléments communs, éléments distincts
+### Exercice 42 — Union, éléments communs, éléments distincts
 
 ```python
 # En appelant une méthode de set :
@@ -136,7 +136,7 @@ Deux particularités de ce jeu de données méritent un arrêt : `True` et `1` 
 
 ## V. Aller plus loin
 
-- La liste exhaustive des méthodes de set ([w3schools](https://www.w3schools.com/python/python_sets_methods.asp)) couvre notamment `symmetric_difference()`, `isdisjoint()` et `issubset()` : la correction de l'exercice 1 en utilise une que le chapitre ne détaille pas.
+- La liste exhaustive des méthodes de set ([w3schools](https://www.w3schools.com/python/python_sets_methods.asp)) couvre notamment `symmetric_difference()`, `isdisjoint()` et `issubset()` : la correction de l'exercice 42 en utilise une que le chapitre ne détaille pas.
 
 ---
 

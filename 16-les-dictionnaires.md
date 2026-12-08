@@ -269,7 +269,7 @@ mes_sites = {
 
 ## Exercices
 
-### Exercice 1 — Ajouter un utilisateur
+### Exercice 35 — Ajouter un utilisateur
 
 ```python
 # Ajoutez un nouvel utilisateur au dictionnaire de "Mon super site", avec le nom, le prénom, la date de naissance et le nombre d'abonnés de votre choix, puis affichez le dictionnaire obtenu avec pprint pour un résultat plus lisible
@@ -295,7 +295,7 @@ pprint(mes_sites)
 
 </details>
 
-### Exercice 2 — Supprimer une abonnée
+### Exercice 36 — Supprimer une abonnée
 
 ```python
 # Supprimez l'abonnée Patricia Kaas de la liste des utilisateurs, puis affichez le dictionnaire obtenu avec pprint
@@ -314,7 +314,7 @@ pprint(mes_sites)
 
 </details>
 
-### Exercice 3 — Somme des abonnés de tous les sites
+### Exercice 37 — Somme des abonnés de tous les sites
 
 ```python
 # Calculez la somme du nombre d'abonnés de tous les utilisateurs de tous les sites : parcourez les paires clé-valeur du dictionnaire avec une boucle
@@ -338,7 +338,7 @@ print("nombre total d'abonné de tous les utilisateurs:", total)
 
 </details>
 
-### Exercice 4 — Moyenne d'âge des utilisateurs
+### Exercice 38 — Moyenne d'âge des utilisateurs
 
 ```python
 # Calculez la moyenne d'âge, en années, des utilisateurs de tous les sites

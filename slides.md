@@ -818,6 +818,8 @@ else:
 
 Le deux-points final n'est pas décoratif.
 
+---
+
 ## `elif`, ou des `if` à la suite ?
 
 ```python

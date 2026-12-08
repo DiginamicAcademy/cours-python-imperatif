@@ -265,11 +265,11 @@ if any([x < 10 for x in notes]):
     print("un cancre est parmi nous!") # Au moins une des notes est en dessous de 10
 ```
 
-**Une précision utile.** Le deuxième exemple de la version d'origine testait `x >= 10`, ce qui est vrai pour presque toutes les notes : le message s'affichait donc quoi qu'il arrive, pour une raison inverse de celle annoncée. Pour repérer une note sous 10, la condition est `x < 10` — c'est ce que montre le code ci-dessus, et c'est ce que vous écrirez à l'exercice 7.
+**Une précision utile.** Le deuxième exemple de la version d'origine testait `x >= 10`, ce qui est vrai pour presque toutes les notes : le message s'affichait donc quoi qu'il arrive, pour une raison inverse de celle annoncée. Pour repérer une note sous 10, la condition est `x < 10` — c'est ce que montre le code ci-dessus, et c'est ce que vous écrirez à l'exercice 33.
 
 ## Exercices
 
-### Exercice 1 — L'intrus
+### Exercice 27 — L'intrus
 
 ```python
 # A l'aide d'une boucle, parcourez la liste suivante à la recherche de l'intrus
@@ -299,7 +299,7 @@ for name in liste:
 
 </details>
 
-### Exercice 2 — La somme, sans `sum()`
+### Exercice 28 — La somme, sans `sum()`
 
 ```python
 # Sans appeler la fonction sum(), calculez la somme de la liste suivante en parcourant ses éléments avec une boucle
@@ -328,7 +328,7 @@ Attention tout de même au résultat affiché : le calcul fait intervenir des n
 
 </details>
 
-### Exercice 3 — Le factoriel de 10
+### Exercice 29 — Le factoriel de 10
 
 ```python
 # A l'aide d'une boucle et d'un appel à range(), calculez le factoriel de 10 (Résultat: 3 628 800) (1*2*3*4*5*6*7*8*9*10)
@@ -351,13 +351,13 @@ for x in range(1, 11):
 print(total)
 ```
 
-Même patron que l'exercice 2, en multiplication cette fois — d'où `total = 1` et non `0` : partir de `0` donnerait `0` à chaque tour, et le factoriel de 10 vaudrait `0`.
+Même patron que l'exercice 28, en multiplication cette fois — d'où `total = 1` et non `0` : partir de `0` donnerait `0` à chaque tour, et le factoriel de 10 vaudrait `0`.
 
 Le `range(1, 11)` mérite un arrêt sur image : la borne de fin est **exclue**, donc s'arrêter à `11` est ce qui fait monter le produit jusqu'à `10`. Écrire `range(1, 10)` oublierait le dernier facteur et donnerait 362 880.
 
 </details>
 
-### Exercice 4 — Oui, ou non
+### Exercice 30 — Oui, ou non
 
 ```python
 # A l'aide d'une boucle while, demandez à l'utilisateur de "Taper oui, ou non." et, tant qu'il n'a pas tapé "non", continuez de lui poser la question
@@ -388,7 +388,7 @@ Deux détails à repérer :
 
 </details>
 
-### Exercice 5 — Index et valeurs
+### Exercice 31 — Index et valeurs
 
 ```python
 # A partir de la liste suivante, parcourez la liste avec une boucle et affichez une ligne par élément, de la forme :
@@ -422,7 +422,7 @@ Le dernier élément est une **liste** : la f-string l'affiche `[1, 2, 3]` sans
 
 </details>
 
-### Exercice 6 — Compréhension avec `else`
+### Exercice 32 — Compréhension avec `else`
 
 ```python
 # A l'aide d'une compréhension de liste, générez une nouvelle liste en appliquant les règles suivantes :
@@ -454,7 +454,7 @@ Un seul nombre de la liste est multiple de 5 : `90`, qui devient `180`. Les aut
 
 </details>
 
-### Exercice 7 — Tous les palindromes sont-ils là ?
+### Exercice 33 — Tous les palindromes sont-ils là ?
 
 ```python
 # A l'aide d'une boucle, parcourez la liste et affichez une seule fois True si toutes les chaînes sont des palindromes, False sinon.
@@ -489,7 +489,7 @@ Ici, `"coloc"` retourné donne `"coloc"` ✓, `"kayak"`, `"malayalam"`, `"pop"`,
 
 </details>
 
-### Exercice 8 — Aplatir et trier (facultatif)
+### Exercice 34 — Aplatir et trier (facultatif)
 
 ```python
 # A l'aide de boucles imbriquées, déclarez une nouvelle liste "flat" : une version aplatie de "liste", dont les éléments sont triés dans l'ordre décroissant, soit [7, 6, 5, 4, 3, 2, 1]

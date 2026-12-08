@@ -224,7 +224,7 @@ for coord in coords:
             print("Coordonnées en 3 dimensions à des endroits aléatoires")
 ```
 
-**L'ordre des cas est décisif** : comme dans une suite de `elif`, le premier motif qui matche gagne et les suivants ne sont plus essayés. Écrivez donc le cas **gardé** avant le cas général — dans l'autre sens, `(0, 0)` serait attrapé par `case [x, y]` et votre garde ne servirait jamais. Vous reverrez exactement ce point dans l'exercice 3.
+**L'ordre des cas est décisif** : comme dans une suite de `elif`, le premier motif qui matche gagne et les suivants ne sont plus essayés. Écrivez donc le cas **gardé** avant le cas général — dans l'autre sens, `(0, 0)` serait attrapé par `case [x, y]` et votre garde ne servirait jamais. Vous reverrez exactement ce point dans l'exercice 20.
 
 > 📌 **Syntaxe du match case.** On remarquera que, contrairement aux autres
 > langages dans lesquels le match case est implémenté, ici le mot `break` n'est
@@ -233,7 +233,7 @@ for coord in coords:
 
 ## Exercices
 
-### Exercice 1 — Pair, impair, ou n'importe quoi
+### Exercice 18 — Pair, impair, ou n'importe quoi
 
 ```python
 # Demandez à l'utilisateur de saisir un nombre au clavier avec input()
@@ -263,7 +263,7 @@ Deux points à voir :
 
 </details>
 
-### Exercice 2 — Le OU exclusif
+### Exercice 19 — Le OU exclusif
 
 ```python
 # Demandez à l'utilisateur de saisir un mot
@@ -303,7 +303,7 @@ Un mot contenant les deux lettres (`"chat"` n'a que `a`, `"cheval"` a les deux) 
 
 </details>
 
-### Exercice 3 — Couleurs en match case (facultatif)
+### Exercice 20 — Couleurs en match case (facultatif)
 
 ```python
 # À l'aide d'un match case et d'une boucle, parcourez la liste suivante et affichez "RGB" lorsque la couleur est au format RGB (Red Green Blue), "RGBA" lorsqu'elle est au format RGBA (Red Green Blue Alpha).

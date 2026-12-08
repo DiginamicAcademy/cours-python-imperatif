@@ -57,7 +57,7 @@ arrondi = math.floor(3.7) # arrondi a l'inférieur
 print(arrondi) # 3
 ```
 
-`math.floor()` arrondit à l'entier inférieur ; `math.ceil()` arrondit à l'entier supérieur — vous en aurez besoin dans l'exercice 2.
+`math.floor()` arrondit à l'entier inférieur ; `math.ceil()` arrondit à l'entier supérieur — vous en aurez besoin dans l'exercice 13.
 
 📚 [Fonctions proposées par la bibliothèque `math`](https://docs.python.org/3/library/math.html)
 
@@ -129,7 +129,7 @@ Sur une chaîne de caractères, `in` cherche donc une **sous-chaîne** : `"trop
 
 ## Exercices
 
-### Exercice 1 — Calculs de base
+### Exercice 12 — Calculs de base
 
 ```python
 # 1. Calculez la somme de 15 et 23
@@ -184,7 +184,7 @@ print("2 à la puissance de 10 est :", puissance)
 
 </details>
 
-### Exercice 2 — Fonctions de la bibliothèque `math`
+### Exercice 13 — Fonctions de la bibliothèque `math`
 
 ```python
 import math
@@ -219,7 +219,7 @@ Notez la syntaxe `math.sqrt()` : le point signifie « la fonction `sqrt` **du 
 
 </details>
 
-### Exercice 3 — Assignations composées
+### Exercice 14 — Assignations composées
 
 ```python
 # 1. Déclarez la variable a et affectez-lui la valeur 10, puis ajoutez 5 à a
@@ -265,7 +265,7 @@ print("e après calcul du reste de la division par 4 :", e)
 
 </details>
 
-### Exercice 4 — Opérateurs de comparaison
+### Exercice 15 — Opérateurs de comparaison
 
 ```python
 # 1. Testez si 15 est supérieur à 10
@@ -303,7 +303,7 @@ Pour la question 5, `is` teste l'identité (même objet en mémoire), pas l'éga
 
 </details>
 
-### Exercice 5 — Opérateur d'appartenance
+### Exercice 16 — Opérateur d'appartenance
 
 ```python
 # 1. Testez si le caractère 'a' appartient à la chaîne "programmation"
