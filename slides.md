@@ -215,8 +215,11 @@ print(ma_variable + 3) # 7
 ```
 
 - Le nom `ma_variable` désigne la valeur `4`.
+- **Déclarer** : donner un nom et une valeur, `ma_variable = 4`. C'est la première fois que ce nom apparaît.
+- **Affecter** : donner une nouvelle valeur à un nom déjà déclaré, `ma_variable = 7`.
+- **Lire** : se servir de la valeur sans la changer, `print(ma_variable)`.
+- Python **supprime** seul une variable dont plus personne ne se sert : c'est le **ramasse-miettes**.
 - Elle devient indispensable dès que la valeur arrive d'un calcul, d'un fichier ou du clavier.
-- Cycle de vie : déclaration, affectation, lecture, suppression automatique (**ramasse-miettes**).
 
 ---
 
@@ -250,21 +253,12 @@ Et l'usage impose le **snake_case** : `nombre_de_commandes`, pas `nombreDeComma
 ---
 <!-- _class: exercise -->
 
-## Les deux exercices du chapitre
+## Les exercices du chapitre
 
-- **1.** Noms invalides : supprimer les noms que Python refuse, parmi `break`, `_var`, `123var_`, `%coucou%`, `var_2`.
-- **2.** Premières variables : poser `prenom`, `age`, `majeur` et `voie` (9.75), puis les afficher.
+- **Exercice 1**
+- **Exercice 2**
 
----
-
-<!-- _class: correction -->
-
-## Les corrections, la clé de chacune
-
-- **1.** Trois noms tombent : `break` réservé, `123var_` en chiffre, `%coucou%` non alphanumérique
-- **2.** `prenom: str = "Victor"`, `majeur: bool = True`, `voie: float = 9.75` : un point, pas une virgule
-
-Le code complet de chaque correction est au chapitre 01 du support.
+[Énoncés et corrections, chapitre 01](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/01-les-variables.md)
 
 ---
 
@@ -288,8 +282,9 @@ mot = "Python"
 print(mot[0], mot[-1])   # P n
 ```
 
-- Chaque caractère a sa **place**, numérotée à partir de 0 : on y accède comme dans une liste.
-- On la parcourt de la même façon : `for lettre in mot`.
+- Chaque caractère a une **place**, numérotée à partir de 0.
+- On y accède par son indice : `mot[0]` donne `P`, `mot[-1]` donne `n`.
+- Cette idée d'un tableau de caractères indexé vient du **C** : en Python, une chaîne n'est pas un objet opaque, c'est une suite de caractères.
 - Cette idée d'un tableau de caractères indexé vient du **C** : en Python, une chaîne n'est pas un objet opaque, c'est une suite de caractères.
 
 
@@ -406,21 +401,12 @@ Une seule ligne, trois découpes différentes, trois variables : personne ne pou
 ---
 <!-- _class: exercise -->
 
-## Les deux exercices du chapitre
+## Les exercices du chapitre
 
-- **3.** Même valeur, puis messages : `a = b = c` à 0, `message1` et `message2` posés puis échangés en une ligne.
-- **4.** Échange sans temporaire : `message1 = "Hello"` et `message2 = "World"` posés en une ligne, puis échangés.
+- **Exercice 3**
+- **Exercice 4**
 
----
-
-<!-- _class: correction -->
-
-## Les corrections, la clé de chacune
-
-- **3.** `a = b = c = 0`, puis `message1, message2 = "Hello", "World"`
-- **4.** `message1, message2 = message2, message1` : le côté droit se construit avant l'affectation
-
-Le code complet de chaque correction est au chapitre 05 du support.
+[Énoncés et corrections, chapitre 05](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/05-les-affectations.md)
 
 ---
 
@@ -493,10 +479,9 @@ error = int("Python") # lève une erreur
 
 ## L'exercice du chapitre
 
-- **5.** Types et conversions : compléter les trois `print()` vides, sur `boolean = True` et `nombre_entier = 12`.
-- Clé : `issubclass(bool, int)`, puis `str(nombre_entier)` et `type(nombre_entier)`
+- **Exercice 5**
 
-Le code complet de la correction est au chapitre 06 du support.
+[Énoncés et corrections, chapitre 06](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/06-les-constructeurs-de-types.md)
 
 ---
 
@@ -523,21 +508,12 @@ input(prompt='') -> str
 ---
 <!-- _class: exercise -->
 
-## Les deux exercices du chapitre
+## Les exercices du chapitre
 
-- **6.** Recueillir une fiche : trois `input()` pour le nom, le prénom et l'âge, puis tout afficher.
-- **7.** Saisie calculée : demander un nombre entier, puis afficher ce nombre auquel on ajoute `3.14`.
+- **Exercice 6**
+- **Exercice 7**
 
----
-
-<!-- _class: correction -->
-
-## Les corrections, la clé de chacune
-
-- **6.** `nom = input("Insérez votre nom : ")`, trois fois, et `age` reste une chaîne
-- **7.** `print(int(nombre) + 3.14)`, le `int()` fait toute la différence
-
-Le code complet de chaque correction est au chapitre 07 du support.
+[Énoncés et corrections, chapitre 07](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/07-interaction-avec-lutilisateur.md)
 
 ---
 
@@ -648,25 +624,14 @@ help('str.join')
 ---
 <!-- _class: exercise -->
 
-## Les quatre exercices du chapitre
+## Les exercices du chapitre
 
-- **8.** Compter une lettre : combien de `e` dans `phrase`, puis afficher le total.
-- **9.** Nettoyer une chaîne : rendre `phrase` exactement égale à `Python c'est trop cool`, en une seule ligne.
-- **10.** Compter des phrases : combien de phrases dans `texte_super_interessant`, puis afficher le total.
-- **11.** Chaîner les remplacements : faire passer `base` de `Au clair de la lune` à `Au clair du soleil`.
+- **Exercice 8**
+- **Exercice 9**
+- **Exercice 10**
+- **Exercice 11**
 
----
-
-<!-- _class: correction -->
-
-## Les corrections, la clé de chacune
-
-- **8.** `phrase.count('e')`
-- **9.** `phrase.replace("\t", " ").replace("\n", " ").replace("xx", "").strip().capitalize()`
-- **10.** `texte_super_interessant.count('.')`
-- **11.** `base.replace("lune", "soleil").replace("de", "du").replace(" la", "")`
-
-Le code complet de chaque correction est au chapitre 08 du support.
+[Énoncés et corrections, chapitre 08](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/08-les-methodes-de-chaines-de-caracteres.md)
 
 ---
 
@@ -709,27 +674,15 @@ Le code complet de chaque correction est au chapitre 08 du support.
 ---
 <!-- _class: exercise -->
 
-## Les cinq exercices du chapitre
+## Les exercices du chapitre
 
-- **12.** Fonctions de `math` : la racine carrée de 81, 7.8 arrondi à l'entier inférieur, 7.2 à l'entier supérieur.
-- **13.** Assignations composées : `a` 10 `+= 5`, `b` 20 `-= 7`, `c` 3 `*= 4`, `d` 50 `/= 2`, `e` 9 `%= 4`.
-- **14.** Opérateurs de comparaison : `15` et `10`, `8` et `8`, `20` et `25`, `30` et `30`, `Bonjour` et `bonjour`.
-- **15.** Opérateur d'appartenance : `'a'` dans `programmation`, `5` dans `[1, 2, 3, 4, 6]`, `'z'` absent d'`éducation`.
-- **16.** Calculs de base : les sept opérateurs sur 15 et 23, 57 et 42, 6 et 9, 100 et 25, 29 et 5, puis `2 ** 10`.
+- **Exercice 12**
+- **Exercice 13**
+- **Exercice 14**
+- **Exercice 15**
+- **Exercice 16**
 
----
-
-<!-- _class: correction -->
-
-## Les corrections, la clé de chacune
-
-- **12.** `math.sqrt(81)`, `math.floor(7.8)`, `math.ceil(7.2)`
-- **13.** `a += 5`, `b -= 7`, `c *= 4`, `d /= 2`, `e %= 4`
-- **14.** `15 > 10`, `8 <= 8`, `20 == 25`, `30 != 30`, puis `"Bonjour" is "bonjour"`
-- **15.** `'a' in "programmation"`, et `'z' not in "éducation"` pour une absence
-- **16.** `29 % 5` pour le reste, `29 // 5` pour la division entière, `2 ** 10` pour la puissance
-
-Le code complet de chaque correction est au chapitre 09 du support.
+[Énoncés et corrections, chapitre 09](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/09-les-operateurs-mathematiques.md)
 
 ---
 
@@ -798,10 +751,9 @@ print(modele.format(x, y, x + y))
 
 ## L'exercice du chapitre
 
-- **17.** Bulletin de naissance : `prenom`, `age` et `date_naissance` formatés en `Bobby`, `0030 ans`, `May 26 1992`.
-- Clé : `{prenom.capitalize()}`, `{age:04d}` et `{date_naissance:%b %d %Y}` dans une seule f-string.
+- **Exercice 17**
 
-Le code complet de la correction est au chapitre 10 du support.
+[Énoncés et corrections, chapitre 10](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/10-formatter-les-chaines-de-caracteres.md)
 
 ---
 
@@ -910,23 +862,13 @@ Depuis Python 3.10. Au-delà de l'égalité de valeur : l'**égalité de motif*
 ---
 <!-- _class: exercise -->
 
-## Les trois exercices du chapitre
+## Les exercices du chapitre
 
-- **18.** Le OU exclusif : sur un mot saisi, `Boop` si une seule des lettres `a` ou `e`, `Beep` si les deux.
-- **19.** Couleurs en `match case` (facultatif) : les sept tuples de `colors` en `RGB`, `RGBA`, noir ou blanc.
-- **20.** Pair, impair, ou n'importe quoi : un nombre saisi, pair ou impair, et le refus si ce n'est pas un nombre.
+- **Exercice 18**
+- **Exercice 19**
+- **Exercice 20**
 
----
-
-<!-- _class: correction -->
-
-## Les corrections, la clé de chacune
-
-- **18.** `("a" in mot) ^ ("e" in mot)` donne `Boop`, le `and` des deux donne `Beep`
-- **19.** La longueur du motif trie : `[r, g, b]` ou `[r, g, b, a]`, les gardes `if` avant le cas général
-- **20.** `if not nombre.isdigit():` d'abord, puis `int(nombre) % 2 == 0`
-
-Le code complet de chaque correction est au chapitre 11 du support.
+[Énoncés et corrections, chapitre 11](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/11-les-structures-conditionnelles.md)
 
 ---
 
@@ -973,23 +915,13 @@ print(randint(0, 5))
 ---
 <!-- _class: exercise -->
 
-## Les trois exercices du chapitre
+## Les exercices du chapitre
 
-- **21.** Un âge avec `datetime` : à partir de `"1998-04-23"`, l'âge en années.
-- **22.** Trieur de fichiers (facultatif) : extraire `sources.zip`, ranger chaque fichier par extension.
-- **23.** Cinq nombres dans un fichier : cinq entiers tirés au hasard, écrits puis relus dans un `.txt`.
+- **Exercice 21**
+- **Exercice 22**
+- **Exercice 23**
 
----
-
-<!-- _class: correction -->
-
-## Les corrections, la clé de chacune
-
-- **21.** `(datetime.datetime.now() - datetime.datetime.fromisoformat(date_naissance)).days // 365`
-- **22.** `match file.suffix:` avec l'alternative `|` par famille, et `case _:` pour `Divers`
-- **23.** `path.write_text(...)`, `path.read_text()` puis `path.unlink()`, sur `Path.home() / "Documents"`
-
-Le code complet de chaque correction est au chapitre 12 du support.
+[Énoncés et corrections, chapitre 12](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/12-les-modules-standards-de-python.md)
 
 ---
 
@@ -1165,23 +1097,13 @@ Même convention que les slices : la borne de fin est exclue. Sans `list()`, on
 ---
 <!-- _class: exercise -->
 
-## Les trois exercices du chapitre
+## Les exercices du chapitre
 
-- **24.** Plonger dans une liste : afficher `5` depuis `[1, 2, [3, 4, [5, 6, 7]]]`, puis `[3, 4]` par une slice.
-- **25.** Un texte, des phrases : découper `texte` en phrases, inverser l'ordre par slice, joindre avec un antislash.
-- **26.** Insérer et filtrer : sur `li`, ajouter `2` en fin, `31` en tête, `100` au milieu, puis filtrer à `<= 30`.
+- **Exercice 24**
+- **Exercice 25**
+- **Exercice 26**
 
----
-
-<!-- _class: correction -->
-
-## Les corrections, la clé de chacune
-
-- **24.** `liste[2][2][0]` pour descendre d'un niveau par crochet, puis `liste[2][:2]` pour la slice
-- **25.** `texte.split('. ')`, puis `phrases[::-1]` et `"\\".join(...)` pour recoller les morceaux
-- **26.** `append(2)`, `insert(0, 31)`, `insert(len(li) // 2, 100)`, puis `filter(lambda x: x <= 30, li)`
-
-Le code complet de chaque correction est au chapitre 14 du support.
+[Énoncés et corrections, chapitre 14](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/14-les-listes.md)
 
 ---
 
@@ -1315,33 +1237,18 @@ Compact ne rime pas avec qualité.
 ---
 <!-- _class: exercise -->
 
-## Les huit exercices du chapitre
+## Les exercices du chapitre
 
-- **27.** La somme, sans `sum()` : additionner `liste_somme` avec une boucle.
-- **28.** Le factoriel de 10 : une boucle et un `range`, résultat 3 628 800.
-- **29.** Oui, ou non : redemander `Taper oui, ou non.` tant que la réponse n'est pas `non`, et signaler une saisie invalide.
-- **30.** Index et valeurs : afficher `L'élément à l'index 0 est a` pour chaque élément de la liste.
-- **31.** Compréhension avec `else` : multiple de 5 multiplié par 2, sinon division entière par 3, en une seule compréhension.
-- **32.** Aplatir et trier (facultatif) : aplatir `[1, 3, 7, [4, 6, [5, 2]]]` par boucles imbriquées, puis trier à l'envers.
-- **33.** L'intrus : trouver `"intrus"` dans la liste, l'annoncer et quitter la boucle.
-- **34.** Tous les palindromes : afficher une seule fois `True` si toutes les chaînes en sont, `False` sinon.
+- **Exercice 27**
+- **Exercice 28**
+- **Exercice 29**
+- **Exercice 30**
+- **Exercice 31**
+- **Exercice 32**
+- **Exercice 33**
+- **Exercice 34**
 
----
-
-<!-- _class: correction -->
-
-## Les corrections, la clé de chacune
-
-- **27.** `total = 0`, puis `for nombre in liste_somme: total += nombre`
-- **28.** `resultat = 1`, puis `for i in range(1, 11): resultat *= i`
-- **29.** `while saisie != "non":`, avec un `if saisie not in ("oui", "non")` qui affiche l'erreur
-- **30.** `for index, valeur in enumerate(ma_liste): print(f"L'élément à l'index {index} est {valeur}")`
-- **31.** `[n * 2 if n % 5 == 0 else n // 3 for n in liste_de_base]`
-- **32.** Deux boucles imbriquées, `append()` puis `extend()`, et `flat.sort(reverse=True)`
-- **33.** `for nom in liste:` puis `if nom == "intrus":` afficher et `break`
-- **34.** Comparer chaque mot à `mot[::-1]`, et sortir dès qu'un seul échoue
-
-Le code complet de chaque correction est au chapitre 15 du support.
+[Énoncés et corrections, chapitre 15](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/15-les-boucles.md)
 
 ---
 
@@ -1459,25 +1366,14 @@ print(dict(sorted_dict))
 ---
 <!-- _class: exercise -->
 
-## Les quatre exercices du chapitre
+## Les exercices du chapitre
 
-- **35.** Ajouter un utilisateur : dans "Mon super site", un nom, un prénom, une naissance, des abonnés, puis `pprint`.
-- **36.** Supprimer une abonnée : retirer Patricia Kaas des utilisateurs et afficher le dictionnaire avec `pprint`.
-- **37.** Moyenne d'âge : calculer la moyenne des âges en années depuis `date_naissance`, autour de `32.5`.
-- **38.** Somme des abonnés : additionner `nombre_abonnes` de chaque utilisateur de chaque site, résultat `16583728`.
+- **Exercice 35**
+- **Exercice 36**
+- **Exercice 37**
+- **Exercice 38**
 
----
-
-<!-- _class: correction -->
-
-## Les corrections, la clé de chacune
-
-- **35.** `mes_sites[0]["utilisateurs"].append({...})`, puis `pprint(mes_sites)`
-- **36.** `del mes_sites[0]["utilisateurs"][1]`, puis `pprint(mes_sites)`
-- **37.** `datetime.fromisoformat(...)` puis `(now - naissance).days // 365.25`, et `total / compteur` pour la moyenne
-- **38.** Deux boucles : `mes_sites.values()` puis `site["utilisateurs"]`, et `total += utilisateur["nombre_abonnes"]`
-
-Le code complet de chaque correction est au chapitre 16 du support.
+[Énoncés et corrections, chapitre 16](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/16-les-dictionnaires.md)
 
 ---
 
@@ -1523,23 +1419,13 @@ Le tuple garantit ses **références**, pas le contenu des objets muables qu'il 
 ---
 <!-- _class: exercise -->
 
-## Les trois exercices du chapitre
+## Les exercices du chapitre
 
-- **39.** Créer, convertir, reconvertir : `(10, 20, 30, 40)` en liste, le premier élément à 15, puis un nouveau tuple.
-- **40.** Modifier sans modifier : sur `("bonjour", 100, [1, 2, 3])`, le 1 de la liste à 10, puis tenter `[1] = 200`.
-- **41.** Tuple ou liste (facultatif) : `tuple(range(1, 1001))`, puis comparer les temps de création avec `time`.
+- **Exercice 39**
+- **Exercice 40**
+- **Exercice 41**
 
----
-
-<!-- _class: correction -->
-
-## Les corrections, la clé de chacune
-
-- **39.** `ma_liste = list(mon_tuple)`, puis `ma_liste[0] = 15` et `nouveau_tuple = tuple(ma_liste)`
-- **40.** `mon_tuple_mix[2][0] = 10` passe, `mon_tuple_mix[1] = 200` lève une `TypeError`
-- **41.** `time.time()` avant et après chaque création, puis `fin - debut` : une mesure pour la liste, une pour le tuple
-
-Le code complet de chaque correction est au chapitre 17 du support.
+[Énoncés et corrections, chapitre 17](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/17-les-tuples.md)
 
 ---
 
@@ -1583,10 +1469,9 @@ Le code complet de chaque correction est au chapitre 17 du support.
 
 ## L'exercice du chapitre
 
-- **42.** Union, éléments communs, distincts : sur `set_1` et `set_2`, trois opérations de set, une par question.
-- Clé : `set_1.union(set_2)`, puis `set_1.intersection(set_2)`, puis `set_1.symmetric_difference(set_2)`
+- **Exercice 42**
 
-Le code complet de la correction est au chapitre 18 du support.
+[Énoncés et corrections, chapitre 18](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/18-les-sets.md)
 
 ---
 
@@ -1655,25 +1540,14 @@ Tous obligatoires, tous par défaut, ou un mélange des deux : trois formes, à
 ---
 <!-- _class: exercise -->
 
-## Les quatre exercices du chapitre
+## Les exercices du chapitre
 
-- **43.** Une fonction qui ne retourne rien : `extendator()` étend `liste_depart = [1, 2, 3]` de `[4, 5, 6]`.
-- **44.** Composer deux fonctions : `add(a, b)` et `carre(x)`, puis la somme des carrés de 2 et de 3.
-- **45.** Le labyrinthe (facultatif) : une fonction récursive de `maze[0][0]` au 9, 0 pour un mur, 1 pour un chemin.
-- **46.** Une fonction racine carrée : `square_root(nombre)` retourne la racine carrée du nombre, avec le module `math`.
+- **Exercice 43**
+- **Exercice 44**
+- **Exercice 45**
+- **Exercice 46**
 
----
-
-<!-- _class: correction -->
-
-## Les corrections, la clé de chacune
-
-- **43.** `liste_depart.extend([4, 5, 6])` dans la fonction, sans `return` : la liste globale est modifiée par référence
-- **44.** `print(add(carre(2), carre(3)))` : les deux fonctions se composent dans l'appel
-- **45.** `m[y][x] = -1` sur chaque case visitée, avant les quatre appels récursifs bornés par `len()`
-- **46.** `return math.sqrt(number)` : la fonction retourne la valeur, elle ne l'imprime pas
-
-Le code complet de chaque correction est au chapitre 19 du support.
+[Énoncés et corrections, chapitre 19](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/19-les-fonctions.md)
 
 ---
 
@@ -1743,23 +1617,13 @@ Usages courants : des **wrappers**, des fonctions de **log**, des fonctions **u
 ---
 <!-- _class: exercise -->
 
-## Les trois exercices du chapitre
+## Les exercices du chapitre
 
-- **47.** `**kwargs` : `infos_personnelles` affiche les paires, `multiplication_kwargs(a=2, b="toto", c=4)` rend 8.
-- **48.** Tout combiner : `affiche_details("Principal", 1, 2, 3, nom="Alice", age=30)`.
-- **49.** Somme et affichage : `addition(1, 2, 3)` rend 6, `liste_arguments("a", "b", "c")` affiche un par un.
+- **Exercice 47**
+- **Exercice 48**
+- **Exercice 49**
 
----
-
-<!-- _class: correction -->
-
-## Les corrections, la clé de chacune
-
-- **47.** `for cle, valeur in kwargs.items():` et `isinstance(valeur, (int, float))`, qui écarte `"toto"`
-- **48.** `def affiche_details(arg1, *args, **kwargs):`, un `print` par famille d'arguments
-- **49.** `def addition(*args): return sum(args)`, et `for arg in args: print(arg)` pour l'affichage
-
-Le code complet de chaque correction est au chapitre 20 du support.
+[Énoncés et corrections, chapitre 20](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/20-les-arguments-flexibles.md)
 
 ---
 
@@ -1959,10 +1823,9 @@ Sous Linux, c'est parfois `pip3` : certaines distributions réservent encore `pi
 
 ## L'exercice du chapitre
 
-- **50.** Module de calcul : `calcul.py` avec quatre opérations annotées et documentées, puis `main.py` qui l'importe.
-- Clé : `def addition(a: int, b: int) -> int:` avec sa docstring, puis `from calcul import addition` dans `main.py`
+- **Exercice 50**
 
-Le code complet de la correction est au chapitre 23 du support.
+[Énoncés et corrections, chapitre 23](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/23-les-modules.md)
 
 ---
 
@@ -2017,23 +1880,13 @@ deactivate
 ---
 <!-- _class: exercise -->
 
-## Les trois exercices du chapitre
+## Les exercices du chapitre
 
-- **51.** Installer dans `myenv` : `pip install requests flask`, puis `pip list` pour vérifier.
-- **52.** Désactiver : `deactivate`, puis `pip list` de nouveau, les deux packages ont disparu.
-- **53.** Créer et activer : `py -3.11 -m venv myenv`, l'activer, puis afficher le chemin de l'interpréteur.
+- **Exercice 51**
+- **Exercice 52**
+- **Exercice 53**
 
----
-
-<!-- _class: correction -->
-
-## Les corrections, la clé de chacune
-
-- **51.** `pip install requests flask`, puis `pip list` : les deux packages y figurent
-- **52.** `deactivate`, puis `pip list` : `requests` et `flask` ne sont plus là
-- **53.** `py -3.11 -m venv myenv`, puis `myenv\Scripts\activate` ou `source myenv/bin/activate`
-
-Le code complet de chaque correction est au chapitre 24 du support.
+[Énoncés et corrections, chapitre 24](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/24-les-environnements-virtuels.md)
 
 ---
 
