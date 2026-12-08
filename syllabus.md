@@ -13,7 +13,7 @@
 | Durée | 2 jours, soit 14 heures |
 | Mode de déroulement | Présentiel, distanciel ou mixte |
 | Encadrement | Formateur ou formatrice |
-| Version du cours | v0.6.13 |
+| Version du cours | v1.0.2 |
 | Mise à jour | 8 décembre 2026 |
 
 ## 2. Public visé
@@ -71,7 +71,7 @@ Le parcours est organisé sur deux journées de 7 heures, de 9h00 à 12h30 et de
 | 10h55 à 11h05 | 04, Les booléens | 10 min |
 | 11h05 à 11h30 | 05, Les affectations multiples et parallèles | 25 min |
 | 11h30 à 11h45 | 06, Les constructeurs de types | 15 min |
-| 11h45 à 11h55 | 07, Intéragir avec l'utilisateur | 10 min |
+| 11h45 à 11h55 | 07, Interagir avec l'utilisateur | 10 min |
 | 11h55 à 12h30 | 08, Les méthodes de chaînes de caractères | 35 min |
 | 12h30 à 13h30 | Pause déjeuner | 1 h |
 | 13h30 à 14h00 | 09, Les opérateurs mathématiques | 30 min |
@@ -151,20 +151,20 @@ La formation peut se dérouler en présentiel, en distanciel ou en mode mixte. �
 
 ## 10. Ressources
 
-Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy/cours-python-imperatif](https://github.com/DiginamicAcademy/cours-python-imperatif), version v0.6.13. Chaque chapitre est résumé ci-dessous avec les objectifs pédagogiques qu'il sert.
+Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy/cours-python-imperatif](https://github.com/DiginamicAcademy/cours-python-imperatif), version v1.0.2. Chaque chapitre est résumé ci-dessous avec les objectifs pédagogiques qu'il sert.
 
 ### Journée 1
 
 - **00.1, Deux paradigmes : impératif et objet.** Compare la programmation impérative à la programmation orientée objet et explique pourquoi Python traite presque tout comme un objet ; le chapitre présente aussi les standards de code. Portée : O1 et O3, en situant l'approche impérative suivie par le cours et en posant la notion d'objet reprise au chapitre 13.
 - **00.2, Introduction à Python.** Explique ce qu'est un langage interprété, cite les atouts de Python et situe ses domaines d'utilisation. Portée : O1, en donnant le cadre du langage et les repères nécessaires avant d'écrire un premier script.
-- **00.3, Installation du poste de travail.** Installe Python, Git, VS Code et un espace de notes exécutables, puis fait tourner un premier script. Portée : O1 et O7, en préparant un environnement de travail capable d'exécuter, de versionner et d'isoler le code.
+- **00.3, Installation du poste de travail.** Installe Python, Git et VS Code, configure l'éditeur et un espace de notes, puis fait tourner un premier script. Portée : O1 et O7, en préparant un environnement de travail capable d'exécuter, de versionner et d'isoler le code.
 - **01, Les variables.** Montre comment créer une variable, la réutiliser, la nommer validement et vérifier les mots réservés ; il décrit son cycle de vie et sa nature d'objet. Portée : O1 et O3, en installant l'affectation et la référence d'objet.
 - **02, Les chaînes de caractères.** Explique comment délimiter une chaîne, l'écrire sur plusieurs lignes et échapper les caractères spéciaux. Portée : O1 et O2, en fournissant le type de base du texte.
 - **03, Les nombres.** Distingue les entiers des nombres à virgule et signale les limites du calcul flottant. Portée : O1 et O2, en précisant le choix et le comportement des types numériques.
 - **04, Les booléens.** Présente les deux valeurs booléennes, leur lien avec les entiers et la conversion d'une valeur en vrai ou faux avec `bool()`. Portée : O2 et O5, en préparant les tests qui commandent les conditions.
 - **05, Les affectations multiples et parallèles.** Montre comment affecter la même valeur à plusieurs variables en une ligne, puis comment apparier plusieurs valeurs à plusieurs noms, y compris pour échanger deux variables sans variable temporaire ; il signale les écritures compactes illisibles. Portée : O1 et O2, en outillant l'affectation et en montrant que les valeurs déballées d'un tuple ou d'un dictionnaire gardent leur type.
 - **06, Les constructeurs de types.** Montre qu'un type est une classe et comment convertir une valeur d'un type à un autre. Portée : O2, en donnant les conversions qui permettent de choisir le type adapté.
-- **07, Intéragir avec l'utilisateur.** Apprend à lire une saisie avec `input()`, dont la signature `input(prompt='') -> str` annonce une invite facultative et un résultat toujours de type chaîne, puis à convertir ce texte vers le type attendu. Portée : O1 et O2, en reliant lecture, conversion et affichage.
+- **07, Interagir avec l'utilisateur.** Apprend à lire une saisie avec `input()`, dont la signature `input(prompt='') -> str` annonce une invite facultative et un résultat toujours de type chaîne, puis à convertir ce texte vers le type attendu. Portée : O1 et O2, en reliant lecture, conversion et affichage.
 - **08, Les méthodes de chaînes de caractères.** Parcourt les méthodes de casse, de remplacement, de découpage, de contrôle, de comptage et de recherche, et montre `help()`. Portée : O4 et O1, en outillant la transformation et l'affichage du texte.
 - **09, Les opérateurs mathématiques.** Présente les opérateurs arithmétiques, la bibliothèque `math`, les assignations composées, les comparaisons et l'opérateur `in`. Portée : O1 et O5, en fournissant les calculs et les tests dont les conditions ont besoin.
 - **10, Formatter les chaînes de caractères.** Compare les f-strings, `format()`, les options de formatage, l'opérateur `%` et la concaténation avec `+`. Portée : O4, en montrant comment écrire un texte lisible à partir de valeurs.
@@ -174,11 +174,11 @@ Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy
 
 ### Journée 2
 
-- **14, Les listes.** Couvre la création d'une liste, l'ajout et le retrait avec `append()`, `extend()`, `insert()`, `remove()` et `pop()`, l'accès par index, les slices avec pas, les fonctions et méthodes `len()`, `index()`, `count()`, `sort()` et `filter()`, ainsi que `range()`. Portée : O2, O5 et O8, en fournissant la collection ordonnée et les parcours qui servent aux traitements de données.
+- **14, Les listes.** Couvre la création d'une liste, l'ajout et le retrait avec `append()`, `extend()`, `insert()`, `remove()` et `pop()`, l'accès par index, les slices avec pas, les fonctions et méthodes `len()`, `index()`, `count()`, `sort()`, `filter()`, `join()` et `split()`, ainsi que `range()`. Portée : O2, O5 et O8, en fournissant la collection ordonnée et les parcours qui servent aux traitements de données.
 - **15, Les boucles.** Présente `for` et `enumerate()`, la clause `else` de `for`, `while`, `continue`, `break`, les compréhensions de listes, `any()` et `all()`. Portée : O5 et O8, en donnant les répétitions et les filtres d'un traitement de données.
 - **16, Les dictionnaires.** Montre la création, l'accès avec `dict[clé]` ou `get()`, la modification, le parcours et le tri d'un dictionnaire. Portée : O2 et O8, en introduisant la structure qui range des valeurs derrière des noms.
 - **17, Les tuples.** Chapitre facultatif. Définit les tuples, leur conversion avec les listes, leur immuabilité et leur intérêt. Portée : O2 et O3, en montrant une collection non modifiable et les effets de cette contrainte.
-- **18, Les sets.** Chapitre facultatif. Définit les sets, l'unicité des valeurs et les opérations entre ensembles avec `difference()`, `intersection()` et `union()`. Portée : O2 et O8, en fournissant les comparaisons et les dédoublonnages.
+- **18, Les sets.** Chapitre facultatif. Définit les sets, l'unicité des valeurs et les opérations entre ensembles avec `difference()`, `intersection()` et `union()`, et montre `symmetric_difference()` sur un exemple. Portée : O2 et O8, en fournissant les comparaisons et les dédoublonnages.
 - **19, Les fonctions.** Traite la définition et l'appel, `return`, les paramètres obligatoires et par défaut, les espaces global et local, les fonctions `lambda`, le passage par référence et la récursivité, avec la recherche dichotomique et le parcours d'arborescence. Portée : O6 et O3, en apprenant à découper un programme et à suivre ce que deviennent les arguments.
 - **20, Les arguments flexibles.** Chapitre facultatif. Explique `*args`, `**kwargs`, leur combinaison et leurs usages courants. Portée : O6, en rendant les fonctions adaptables au nombre et à la forme des arguments.
 - **21, Les annotations de type.** Montre comment annoter paramètres et retours, y compris l'union de types avec `|` depuis Python 3.10. Portée : O6, en documentant la signature des fonctions.
@@ -194,10 +194,10 @@ Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy
 - **Glossaire et ressources.** Rassemble les sigles, les termes techniques et la documentation officielle, avec un renvoi au chapitre où chaque terme est manipulé. Portée : O7, en fournissant les références pour lire la documentation.
 - **Travaux pratiques : mode d'emploi.** Explique comment travailler depuis le dossier du TP, les livrables attendus et l'environnement virtuel conseillé. Portée : O8 et O7, en cadrant le rendu du TP.
 - **Repli hors-ligne des citations.** Fournit un corpus de citations et un module de remplacement pour travailler sans réseau. Portée : O7 et O8, en permettant de poursuivre le TP quand l'accès réseau manque.
-- **Diaporama du cours.** Réunit les diapositives des deux journées, ouvertes par le programme des 24 chapitres, avec les exercices des chapitres et une diapositive de clôture. Portée : appui d'animation pour O1 à O8, en projetant les notions et les exercices des deux journées.
+- **Diaporama du cours.** Réunit les diapositives des deux journées : une ouverture par chapitre, les énoncés et les clés de correction des exercices, et une diapositive de clôture. Portée : appui d'animation pour O1 à O8, en projetant les notions et les exercices des deux journées.
 - **QCM évaluatif Python impératif.** Propose 15 questions à choix unique sur les chapitres 01 à 24. Portée : évalue O1 à O7, en vérifiant les notions du programme.
 - **Corrigé du TP impératif.** Document réservé au formateur ou à la formatrice, il accompagne la correction du TP. Portée : appuie O8, en guidant la correction du TP.
 
 ## 11. Mise à jour
 
-Syllabus mis à jour le 8 décembre 2026. Il correspond à la version v0.6.13 du cours. Le référentiel RNCP a été consulté le 8 décembre 2026 : fiche RNCP37873, [https://www.francecompetences.fr/recherche/rncp/37873/](https://www.francecompetences.fr/recherche/rncp/37873/).
+Syllabus mis à jour le 8 décembre 2026. Il correspond à la version v1.0.2 du cours. Le référentiel RNCP a été consulté le 8 décembre 2026 : fiche RNCP37873, [https://www.francecompetences.fr/recherche/rncp/37873/](https://www.francecompetences.fr/recherche/rncp/37873/).
