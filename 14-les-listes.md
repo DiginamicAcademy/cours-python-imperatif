@@ -277,7 +277,7 @@ liste = [1, 2, [3, 4, [5, 6, 7]]]
 # A l'aide d'une slice, extrayez une tranche qui contient 3 et 4
 ```
 
-<a id="corrections"></a>
+### Corrections
 
 <details>
 <summary>Corrigé</summary>

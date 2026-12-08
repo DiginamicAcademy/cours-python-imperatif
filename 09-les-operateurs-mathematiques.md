@@ -147,7 +147,7 @@ Sur une chaîne de caractères, `in` cherche donc une **sous-chaîne** : `"trop
 # 7. Calculez 2 à la puissance de 10
 ```
 
-<a id="corrections"></a>
+### Corrections
 
 <details>
 <summary>Corrigé</summary>

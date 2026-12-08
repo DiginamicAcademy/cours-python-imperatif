@@ -107,7 +107,7 @@ Dans cet exemple, `arg1` est un argument positionnel, `*args` reçoit les argume
 # 2. Définissez une fonction `liste_arguments` qui prend un nombre variable d'arguments et les affiche, puis appelez-la pour la tester.
 ```
 
-<a id="corrections"></a>
+### Corrections
 
 <details>
 <summary>Voir la correction</summary>

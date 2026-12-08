@@ -101,7 +101,7 @@ print()
 print()
 ```
 
-<a id="corrections"></a>
+### Corrections
 
 <details>
 <summary>Corrigé</summary>
