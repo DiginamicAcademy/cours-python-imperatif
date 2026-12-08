@@ -180,6 +180,7 @@ print("Je concatene " + str(x) + " et " + str(y) + " avec +, quel plaisir.")
 
 Chaque valeur qui n'est pas déjà une chaîne doit passer par `str()`, faute de quoi Python refuse d'additionner du texte et un nombre. C'est précisément ce travail que les quatre écritures précédentes font à votre place.
 
+Python 3.14 ajoute les **template strings** (`t"..."`), hors programme : trop récentes pour être partout installées.
 ## Exercices
 
 ### Exercice 17 — Le bulletin de naissance

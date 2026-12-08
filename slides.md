@@ -26,16 +26,15 @@ style: |
     letter-spacing: 0.22em;
     color: #8393f0;
   }
-  section pre code {color: #e8e8f2 !important}
-  .hljs-string, .hljs-regexp {color: #9ae6a0 !important}
-  .hljs-subst, .hljs-literal {color: #ffd479 !important}
-  .hljs-built_in, .hljs-builtin-name {color: #8fd9e8 !important}
-  .hljs-keyword, .hljs-selector-tag {color: #a3b4ff !important}
-  .hljs-title, .hljs-title.function_, .hljs-title.class_ {color: #f3cf7a !important}
-  .hljs-number {color: #ffb0a0 !important}
-  .hljs-variable, .hljs-params, .hljs-attr, .hljs-meta {color: #e8e8f2 !important}
-  .hljs-comment {color: #a0a0b2 !important; font-style: italic}
-  .hljs-punctuation, .hljs-operator {color: #cfcfe0 !important}
+  section pre code {color: inherit !important}
+  .hljs-string, .hljs-regexp {color: #26814c !important}
+  .hljs-number, .hljs-literal {color: #c44840 !important}
+  .hljs-built_in, .hljs-builtin-name {color: #0f7d8c !important}
+  .hljs-keyword, .hljs-selector-tag {color: #795ae0 !important}
+  .hljs-title, .hljs-title.function_, .hljs-title.class_ {color: #9f650d !important}
+  .hljs-comment {color: #6a737e !important; font-style: italic}
+  .hljs-subst, .hljs-variable, .hljs-params, .hljs-attr, .hljs-meta,
+  .hljs-punctuation, .hljs-operator {color: inherit !important}
 paginate: true
 header: "Python impératif — les fondamentaux"
 footer: "![height:20px](assets/Logo-diginamic-color-blk.png)"
@@ -754,7 +753,6 @@ print(modele.format(x, y, x + y))
 
 ![Codes de formatage d'un objet date w:240](assets/formatage_date.png)
 
-- Python 3.14 ajoute les **template strings** (`t"..."`), hors programme : trop récentes pour être partout installées.
 
 ---
 <!-- _class: exercise -->
