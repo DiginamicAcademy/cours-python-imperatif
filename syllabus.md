@@ -13,7 +13,7 @@
 | Durée | 2 jours, soit 14 heures |
 | Mode de déroulement | Présentiel, distanciel ou mixte |
 | Encadrement | Formateur ou formatrice |
-| Version du cours | v0.6.12 |
+| Version du cours | v0.6.13 |
 | Mise à jour | 8 décembre 2026 |
 
 ## 2. Public visé
@@ -151,7 +151,7 @@ La formation peut se dérouler en présentiel, en distanciel ou en mode mixte. �
 
 ## 10. Ressources
 
-Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy/cours-python-imperatif](https://github.com/DiginamicAcademy/cours-python-imperatif), version v0.6.12. Chaque chapitre est résumé ci-dessous avec les objectifs pédagogiques qu'il sert.
+Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy/cours-python-imperatif](https://github.com/DiginamicAcademy/cours-python-imperatif), version v0.6.13. Chaque chapitre est résumé ci-dessous avec les objectifs pédagogiques qu'il sert.
 
 ### Journée 1
 
@@ -174,7 +174,7 @@ Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy
 
 ### Journée 2
 
-- **14, Les listes.** Couvre la création d'une liste, l'ajout et le retrait avec `append()`, `extend()`, `insert()`, `remove()` et `pop()`, l'accès par index, les slices avec pas, les méthodes `len()`, `index()`, `count()`, `sort()` et `filter()`, ainsi que `range()`. Portée : O2, O5 et O8, en fournissant la collection ordonnée et les parcours qui servent aux traitements de données.
+- **14, Les listes.** Couvre la création d'une liste, l'ajout et le retrait avec `append()`, `extend()`, `insert()`, `remove()` et `pop()`, l'accès par index, les slices avec pas, les fonctions et méthodes `len()`, `index()`, `count()`, `sort()` et `filter()`, ainsi que `range()`. Portée : O2, O5 et O8, en fournissant la collection ordonnée et les parcours qui servent aux traitements de données.
 - **15, Les boucles.** Présente `for` et `enumerate()`, la clause `else` de `for`, `while`, `continue`, `break`, les compréhensions de listes, `any()` et `all()`. Portée : O5 et O8, en donnant les répétitions et les filtres d'un traitement de données.
 - **16, Les dictionnaires.** Montre la création, l'accès avec `dict[clé]` ou `get()`, la modification, le parcours et le tri d'un dictionnaire. Portée : O2 et O8, en introduisant la structure qui range des valeurs derrière des noms.
 - **17, Les tuples.** Chapitre facultatif. Définit les tuples, leur conversion avec les listes, leur immuabilité et leur intérêt. Portée : O2 et O3, en montrant une collection non modifiable et les effets de cette contrainte.
@@ -200,4 +200,4 @@ Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy
 
 ## 11. Mise à jour
 
-Syllabus mis à jour le 8 décembre 2026. Il correspond à la version v0.6.12 du cours. Le référentiel RNCP a été consulté le 8 décembre 2026 : fiche RNCP37873, [https://www.francecompetences.fr/recherche/rncp/37873/](https://www.francecompetences.fr/recherche/rncp/37873/).
+Syllabus mis à jour le 8 décembre 2026. Il correspond à la version v0.6.13 du cours. Le référentiel RNCP a été consulté le 8 décembre 2026 : fiche RNCP37873, [https://www.francecompetences.fr/recherche/rncp/37873/](https://www.francecompetences.fr/recherche/rncp/37873/).
