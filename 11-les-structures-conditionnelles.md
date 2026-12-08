@@ -236,10 +236,10 @@ for coord in coords:
 ### Exercice 1 — Pair, impair, ou n'importe quoi
 
 ```python
-# Demander à l'utilisateur de taper un nombre
-# Si celui-ci est pair, printer "Vous avez entré un nombre pair."
-# Si celui-ci est impair, printer "Vous avez entré un nombre impair."
-# Si l'information entrée n'est pas un nombre printer "Vous devez entrer un nombre!"
+# Demandez à l'utilisateur de saisir un nombre au clavier avec input()
+# Si la valeur saisie est paire, affichez "Vous avez entré un nombre pair."
+# Si la valeur saisie est impaire, affichez "Vous avez entré un nombre impair."
+# Testez si la saisie est bien un nombre : si ce n'est pas le cas, affichez "Vous devez entrer un nombre!"
 ```
 
 <details>
@@ -266,9 +266,9 @@ Deux points à voir :
 ### Exercice 2 — Le OU exclusif
 
 ```python
-# Demander à un utilisateur de taper un mot
-# Si celui-ci possède la lettre e OU la lettre a printer "Beep"
-# Si celui-ci possède la lettre e OU la lettre a, mais sans que les deux conditions soient vraies en même temps, printer "Boop"
+# Demandez à l'utilisateur de saisir un mot
+# Si ce mot contient la lettre e ou la lettre a, affichez "Beep"
+# Si ce mot contient la lettre e ou la lettre a, mais sans que les deux conditions soient vraies en même temps, affichez "Boop"
 ```
 
 <details>
@@ -306,19 +306,19 @@ Un mot contenant les deux lettres (`"chat"` n'a que `a`, `"cheval"` a les deux) 
 ### Exercice 3 — Couleurs en match case (facultatif)
 
 ```python
-# A l'aide d'un match case et d'une boucle, printer "RGB" lorsque la couleur présente dans la liste suivante est une couleur au format RGB (Red Green Blue), et printer "RGBA" lorsque la couleur est au format RGBA (Red Green Blue Alpha).
+# À l'aide d'un match case et d'une boucle, parcourez la liste suivante et affichez "RGB" lorsque la couleur est au format RGB (Red Green Blue), "RGBA" lorsqu'elle est au format RGBA (Red Green Blue Alpha).
 
-# Si r, g, et b sont égaux à 0 (quel que soit le format de la couleur), alors il faudra printer "Couleur noire" en priorité seulement si la valeur d'alpha (si elle existe) est supérieure à 0
+# Si r, g et b valent 0 (quel que soit le format de la couleur), affichez "Couleur noire" en priorité, à condition que la valeur d'alpha (si elle existe) soit supérieure à 0
 
-# Si r, g, et b sont égaux à 255 (quel que soit le format de la couleur), alors il faudra printer "Couleur blanche" en priorité seulement si la valeur d'alpha (si elle existe) est supérieure à 0
+# Si r, g et b valent 255 (quel que soit le format de la couleur), affichez "Couleur blanche" en priorité, à condition que la valeur d'alpha (si elle existe) soit supérieure à 0
 
-# Résultat attendu: RGB RGBA RGB de couleur noire RGBA RGBA RGBA de couleur blanche RGBA
+# Résultat attendu : RGB RGBA RGB de couleur noire RGBA RGBA RGBA de couleur blanche RGBA
 
 colors = [(12, 72, 89), (23, 77, 200, 1), (0, 0, 0), (123, 123, 67, 1), (255, 255, 255, 0), (255, 255, 255, 1), (0, 0, 0, 0)]
 
 for color in colors:
 	match color:
-		# Ecrire le code ici
+		# Écrivez le code ici
 ```
 
 > ⚠️ Le gabarit ci-dessus est indenté avec des **tabulations**, comme dans le

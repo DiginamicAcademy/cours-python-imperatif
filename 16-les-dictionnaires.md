@@ -272,14 +272,14 @@ mes_sites = {
 ### Exercice 1 — Ajouter un utilisateur
 
 ```python
-# Ajouter un nouvel utilisateur à "Mon super site" avec le nom, prénom, date de naissance et nombre d'abonnés de votre choix et printer le dictionnaire obtenu avec pprint pour obtenir un résultat plus lisible
+# Ajoutez un nouvel utilisateur au dictionnaire de "Mon super site", avec le nom, le prénom, la date de naissance et le nombre d'abonnés de votre choix, puis affichez le dictionnaire obtenu avec pprint pour un résultat plus lisible
 ```
 
 <details>
 <summary>Voir la correction</summary>
 
 ```python
-# Ajouter un nouvel utilisateur à "Mon super site" avec le nom, prénom, date de naissance et nombre d'abonnés de votre choix et printer le dictionnaire obtenu avec pprint pour obtenir un résultat plus lisible
+# Ajoutez un nouvel utilisateur au dictionnaire de "Mon super site", avec le nom, le prénom, la date de naissance et le nombre d'abonnés de votre choix, puis affichez le dictionnaire obtenu avec pprint pour un résultat plus lisible
 
 mes_sites[0]["utilisateurs"].append(
     {
@@ -298,14 +298,14 @@ pprint(mes_sites)
 ### Exercice 2 — Supprimer une abonnée
 
 ```python
-# Supprimer l'abonnée Patricia Kaas et printer le dictionnaire obtenu avec pprint
+# Supprimez l'abonnée Patricia Kaas de la liste des utilisateurs, puis affichez le dictionnaire obtenu avec pprint
 ```
 
 <details>
 <summary>Voir la correction</summary>
 
 ```python
-# Supprimer l'abonnée Patricia Kaas et printer le dictionnaire obtenu avec pprint
+# Supprimez l'abonnée Patricia Kaas de la liste des utilisateurs, puis affichez le dictionnaire obtenu avec pprint
 
 del mes_sites[0]["utilisateurs"][1]
 
@@ -317,16 +317,16 @@ pprint(mes_sites)
 ### Exercice 3 — Somme des abonnés de tous les sites
 
 ```python
-# Retourner la somme du nombre d'abonnés de tous les utilisateurs de tous les sites à l'aide d'une boucle
-# Printer le résultat (16583728 sans votre utilisateur créé)
+# Calculez la somme du nombre d'abonnés de tous les utilisateurs de tous les sites : parcourez les paires clé-valeur du dictionnaire avec une boucle
+# Affichez le résultat (16583728 sans votre utilisateur créé)
 ```
 
 <details>
 <summary>Voir la correction</summary>
 
 ```python
-# Retourner la somme du nombre d'abonnés de tous les utilisateurs de tous les sites à l'aide d'une boucle
-# Printer le résultat
+# Calculez la somme du nombre d'abonnés de tous les utilisateurs de tous les sites : parcourez les paires clé-valeur du dictionnaire avec une boucle
+# Affichez le résultat
 
 total = 0
 for site in mes_sites.values():
@@ -341,16 +341,16 @@ print("nombre total d'abonné de tous les utilisateurs:", total)
 ### Exercice 4 — Moyenne d'âge des utilisateurs
 
 ```python
-# Retourner la moyenne des âges en années des utilisateurs
-# Printer le résultat (~32.5 sans votre utilisateur créé)
+# Calculez la moyenne d'âge, en années, des utilisateurs de tous les sites
+# Affichez le résultat (~32.5 sans votre utilisateur créé)
 ```
 
 <details>
 <summary>Voir la correction</summary>
 
 ```python
-# Retourner la moyenne des âges en années des utilisateurs
-# Printer le résultat
+# Calculez la moyenne d'âge, en années, des utilisateurs de tous les sites
+# Affichez le résultat
 
 from datetime import datetime
 

@@ -102,16 +102,16 @@ Dans cet exemple, `arg1` est un argument positionnel, `*args` reçoit les argume
 ### Exercice 1 — Somme et affichage avec `*args`
 
 ```python
-# 1. Créez une fonction `addition` qui prend un nombre variable d'arguments et retourne leur somme. Testez la fonction.
+# 1. Définissez une fonction `addition` qui prend un nombre variable d'arguments et retourne leur somme, puis appelez-la pour la tester.
 
-# 2. Créez une fonction `liste_arguments` qui prend un nombre variable d'arguments et les affiche. Testez la fonction.
+# 2. Définissez une fonction `liste_arguments` qui prend un nombre variable d'arguments et les affiche, puis appelez-la pour la tester.
 ```
 
 <details>
 <summary>Voir la correction</summary>
 
 ```python
-# 1. Créez une fonction `addition` qui prend un nombre variable d'arguments et retourne leur somme.
+# 1. Définissez une fonction `addition` qui prend un nombre variable d'arguments et retourne leur somme.
 def addition(*args):
     somme = sum(args)
     return somme
@@ -121,7 +121,7 @@ print(addition(1, 2, 3))           # Devrait afficher 6
 print(addition(4, 5))              # Devrait afficher 9
 print(addition(1, 2, 3, 4, 5, 6))  # Devrait afficher 21
 
-# 2. Créez une fonction `liste_arguments` qui prend un nombre variable d'arguments et les affiche.
+# 2. Définissez une fonction `liste_arguments` qui prend un nombre variable d'arguments et les affiche.
 def liste_arguments(*args):
     for arg in args:
         print(arg)
@@ -136,9 +136,9 @@ liste_arguments(1, 2, 3, 4)     # Devrait afficher chaque nombre sur une nouvell
 ### Exercice 2 — Informations et produit avec `**kwargs`
 
 ```python
-# 1. Créez une fonction `infos_personnelles` qui prend un nombre variable d'arguments par mot-clé et affiche ces informations. Testez la fonction.
+# 1. Définissez une fonction `infos_personnelles` qui prend un nombre variable d'arguments par mot-clé et affiche ces informations, puis appelez-la pour la tester.
 
-# 2. Créez une fonction `multiplication_kwargs` qui multiplie les valeurs des arguments par mot-clé qui sont des nombres. Testez la fonction.
+# 2. Définissez une fonction `multiplication_kwargs` qui multiplie les valeurs des arguments par mot-clé qui sont des nombres, puis appelez-la pour la tester.
 
 # Exemple :
 print(multiplication_kwargs(a=2, b=3, c=4)) # 2 * 3 * 4 => 24
@@ -149,7 +149,7 @@ print(multiplication_kwargs(a=2, b="toto", c=4)) # 2 * 4 => 8
 <summary>Voir la correction</summary>
 
 ```python
-# 1. Créez une fonction `infos_personnelles` qui prend un nombre variable d'arguments par mot-clé et affiche ces informations.
+# 1. Définissez une fonction `infos_personnelles` qui prend un nombre variable d'arguments par mot-clé et affiche ces informations.
 def infos_personnelles(**kwargs):
     for cle, valeur in kwargs.items():
         print(f"{cle}: {valeur}")
@@ -166,7 +166,7 @@ infos_personnelles(prenom="Bob", profession="Ingénieur")
 # prenom: Bob
 # profession: Ingénieur
 
-# 2. Créez une fonction `multiplication_kwargs` qui multiplie les valeurs des arguments par mot-clé qui sont des nombres.
+# 2. Définissez une fonction `multiplication_kwargs` qui multiplie les valeurs des arguments par mot-clé qui sont des nombres.
 def multiplication_kwargs(**kwargs):
     resultat = 1
     for cle, valeur in kwargs.items():
@@ -186,14 +186,14 @@ print(multiplication_kwargs(x=1, y=10, z=0.5))  # Devrait afficher 5.0
 ### Exercice 3 — Tout combiner
 
 ```python
-# 1. Créez une fonction `affiche_details` qui accepte un argument positionnel, un nombre variable d'arguments positionnels et un nombre variable d'arguments par mot-clé. Testez la fonction.
+# 1. Définissez une fonction `affiche_details` qui accepte un argument positionnel, un nombre variable d'arguments positionnels et un nombre variable d'arguments par mot-clé, puis appelez-la pour la tester.
 ```
 
 <details>
 <summary>Voir la correction</summary>
 
 ```python
-# 1. Créez une fonction `affiche_details` qui accepte un argument positionnel, un nombre variable d'arguments positionnels et un nombre variable d'arguments par mot-clé.
+# 1. Définissez une fonction `affiche_details` qui accepte un argument positionnel, un nombre variable d'arguments positionnels et un nombre variable d'arguments par mot-clé.
 def affiche_details(arg1, *args, **kwargs):
     print(f"arg1: {arg1}")
     for argument in args:

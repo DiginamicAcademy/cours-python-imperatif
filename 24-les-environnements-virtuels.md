@@ -108,7 +108,7 @@ python -c "import sys; print(sys.executable)"
 
 1. Assurez-vous que l'environnement virtuel `myenv` est activé.
 2. Installez les packages `requests` et `flask`.
-3. Vérifiez que les packages sont installés en listant les packages de l'environnement.
+3. Vérifiez que les packages sont installés en affichant la liste des packages de cet environnement.
 
 <details>
 <summary>Voir la correction</summary>
@@ -126,7 +126,7 @@ pip list
 ### Exercice 3 — Désactivation de l'environnement virtuel
 
 1. Avec l'environnement virtuel `myenv` activé, désactivez l'environnement.
-2. Vérifiez que l'environnement virtuel est désactivé et afficher de nouveau la liste des packages qui sont installés.
+2. Vérifiez que l'environnement virtuel est désactivé, puis affichez de nouveau la liste des packages installés.
 
 <details>
 <summary>Voir la correction</summary>

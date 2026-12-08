@@ -271,22 +271,22 @@ Retrouvez la convention des slices : la borne de fin est exclue. `range(1, 10)`
 ### Exercice 1 — Plonger dans une liste
 
 ```python
-# Printer le nombre 5 à partir de la liste suivante
+# Affichez le nombre 5 en lisant la liste suivante par ses indices
 liste = [1, 2, [3, 4, [5, 6, 7]]]
 
-# A l'aide d'une slice, extrayez une liste contenant 3 et 4
+# A l'aide d'une slice, extrayez une tranche qui contient 3 et 4
 ```
 
 <details>
 <summary>Corrigé</summary>
 
 ```python
-# Printer le nombre 5 à partir de la liste suivante
+# Affichez le nombre 5 en lisant la liste suivante par ses indices
 
 liste = [1, 2, [3, 4, [5, 6, 7]]]
 print(liste[2][2][0])
 
-# A l'aide d'une slice, extrayez une liste contenant 3 et 4
+# A l'aide d'une slice, extrayez une tranche qui contient 3 et 4
 
 print(liste[2][:2])
 ```
@@ -298,9 +298,9 @@ print(liste[2][:2])
 ### Exercice 2 — Un texte, des phrases, un ordre inverse
 
 ```python
-# A partir du texte suivant, créer une liste contenant chacune des phrases
-# Créer une slice regroupant les phrases du texte en inversant leur ordre d'apparition
-# Joindre la slice avec un antislash pour séparateur et printer le résultat
+# A partir du texte suivant, découpez la chaîne en une liste qui contient chacune des phrases
+# Extrayez une slice de cette liste en inversant l'ordre d'apparition des phrases
+# Joignez la slice avec un antislash pour séparateur et affichez le résultat
 
 texte = "Les Cucurbitaceae (Cucurbitacées) sont une famille de plantes dicotylédones de l'ordre des Cucurbitales, originaires pour la plupart des régions tropicales et subtropicales, qui comprend environ 800 espèces réparties en 180 genres. Ce sont généralement des plantes herbacées, annuelles ou vivaces, à port rampant ou grimpant, aux tiges munies de vrilles, et plus rarement des arbustes. Ces plantes sont sensibles au gel. Les fleurs sont unisexuées, portées parfois par les mêmes plantes (monoïques), parfois par des plantes différentes (dioïques). Les fruits sont le plus souvent des baies modifiées appelées péponides, plus rarement des fruits secs (capsules, samares). De nombreuses espèces sont cultivées pour leur fruits comestibles (courges, courgettes, concombres, cornichons, doubeurres, melons, pastèques, chayotes, etc.) et parfois pour leurs graines (courge à huile, pistache africaine). Leur domestication est très ancienne et remonte à plusieurs milliers d'années, tant dans le Nouveau Monde (Cucurbita, Sechium) que dans l'Ancien (Citrullus, Cucumis, Lagenaria, Luffa, Albanus Quénetus)."
 ```
@@ -333,12 +333,12 @@ Dernier détail : la **dernière** phrase du texte se termine par `."` sans esp
 ### Exercice 3 — Insérer, trier… et filtrer
 
 ```python
-# Ajouter/insérer 2 en dernier élément de la liste
-# Ajouter/insérer 31 en premier élément de la liste
-# Ajouter/insérer 100 au milieu de la liste (doit fonctionner quelle que soit la longueur de la liste)
-# Printer la liste obtenue
-# Créer un objet filter, qui ne retient de la liste que les éléments inférieurs ou égaux à 30
-# Printer l'objet sous forme d'une liste
+# Ajoutez l'élément 2 en dernière position de la liste
+# Insérez l'élément 31 en première position de la liste
+# Insérez l'élément 100 au milieu de la liste (doit fonctionner quelle que soit la longueur de la liste)
+# Affichez la liste obtenue
+# Construisez un objet filter qui ne retient de la liste que les éléments inférieurs ou égaux à 30
+# Affichez cet objet converti en liste
 
 li = [23, 12, 7, 38, 90, 9, 1, 0]
 ```

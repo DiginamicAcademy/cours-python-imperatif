@@ -185,10 +185,10 @@ Chaque valeur qui n'est pas déjà une chaîne doit passer par `str()`, faute de
 ### Exercice 1 — Le bulletin de naissance
 
 ```python
-# À partir des variables suivantes, et sans les modifier, formater la chaîne suivante pour obtenir le résultat suivant :
+# Sans modifier les variables déclarées plus bas, formatez cette chaîne pour obtenir exactement le résultat suivant :
 # "Bonjour, je m'appelle Bobby, j'ai 0030 ans, je suis né le May 26 1992."
 
-# Printer la phrase
+# Affichez la chaîne obtenue avec print()
 
 from datetime import date 
 
@@ -203,9 +203,9 @@ date_naissance = date(1992, 5, 26)
 <summary>Corrigé</summary>
 
 ```python
-# À partir des variables suivantes, et sans les modifier, formater la chaîne suivante pour obtenir le résultat suivant :
+# Sans modifier les variables déclarées plus bas, formatez cette chaîne pour obtenir exactement le résultat suivant :
 # "Bonjour, je m'appelle Bobby, j'ai 0030 ans, je suis né le May 26 1992."
-# Printer la phrase
+# Affichez la chaîne obtenue avec print()
 
 from datetime import date 
 

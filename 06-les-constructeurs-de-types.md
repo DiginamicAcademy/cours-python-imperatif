@@ -84,17 +84,17 @@ utilisateur arrive sous forme de chaîne, et se convertit donc **explicitement**
 
 ### Exercice 1 — Types et conversions
 
-Complétez les trois `print()` du script ci-dessous, sans modifier les variables déjà
-déclarées.
+Complétez les trois appels à `print()` du script ci-dessous, sans modifier les
+variables déjà déclarées.
 
 ```python
 boolean = True
 nombre_entier = 12
 
-# Vérifier si le type bool est bien une sous-classe du type int, et afficher le résultat
+# Tester si le type bool est bien une sous-classe du type int, et afficher le résultat
 print()
 
-# Converter nombre_entier en string sans le stocker, et afficher le résultat
+# Convertir nombre_entier en chaîne sans le stocker, et afficher le résultat
 print()
 
 # Afficher le type de nombre_entier dans la console

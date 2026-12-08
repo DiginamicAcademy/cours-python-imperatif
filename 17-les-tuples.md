@@ -84,11 +84,11 @@ Le réflexe inverse est tout aussi simple : dès qu'il faut ajouter, retirer ou
 ### Exercice 1 — Créer, convertir, reconvertir
 
 ```python
-# 1. Créez un tuple avec les éléments suivants : 10, 20, 30, 40. Affichez ce tuple.
+# 1. Déclarez un tuple qui contient les valeurs 10, 20, 30, 40. Affichez ce tuple.
 
-# 2. Convertissez ce tuple en une liste, puis affichez cette liste.
+# 2. Convertissez ce tuple en liste, puis affichez cette liste.
 
-# 3. Modifiez le premier élément de la liste pour qu'il soit égal à 15, puis affichez la liste.
+# 3. Affectez 15 au premier élément de la liste, puis affichez la liste.
 
 # 4. Convertissez la liste modifiée en un nouveau tuple, puis affichez ce nouveau tuple.
 ```
@@ -97,15 +97,15 @@ Le réflexe inverse est tout aussi simple : dès qu'il faut ajouter, retirer ou
 <summary>Corrigé</summary>
 
 ```python
-# 1. Créez un tuple avec les éléments suivants : 10, 20, 30, 40. Affichez ce tuple.
+# 1. Déclarez un tuple qui contient les valeurs 10, 20, 30, 40. Affichez ce tuple.
 mon_tuple = (10, 20, 30, 40)
 print("Tuple d'origine :", mon_tuple)
 
-# 2. Convertissez ce tuple en une liste, puis affichez cette liste.
+# 2. Convertissez ce tuple en liste, puis affichez cette liste.
 ma_liste = list(mon_tuple)
 print("Liste convertie :", ma_liste)
 
-# 3. Modifiez le premier élément de la liste pour qu'il soit égal à 15, puis affichez la liste.
+# 3. Affectez 15 au premier élément de la liste, puis affichez la liste.
 ma_liste[0] = 15
 print("Liste modifiée :", ma_liste)
 
@@ -121,26 +121,26 @@ Essayez, pour voir, d'écrire `mon_tuple[0] = 15` à la place de l'étape 2 : P
 ### Exercice 2 — Modifier sans modifier
 
 ```python
-# 1. Créez un tuple contenant une chaîne de caractères, un nombre, et une liste. Affichez ce tuple.
+# 1. Déclarez un tuple qui contient une chaîne de caractères, un nombre et une liste. Affichez ce tuple.
 
-# 2. Accédez au troisième élément du tuple (la liste) et modifiez son premier élément pour qu'il soit égal à 10. Affichez le tuple.
+# 2. Lisez le troisième élément du tuple, qui est la liste, et affectez 10 à son premier élément. Affichez le tuple.
 
-# 3. Essayez de modifier le deuxième élément du tuple directement pour qu'il soit égal à 200. Que se passe-t-il ?
+# 3. Essayez d'affecter 200 directement au deuxième élément du tuple. Que se passe-t-il ?
 ```
 
 <details>
 <summary>Corrigé</summary>
 
 ```python
-# 1. Créez un tuple contenant une chaîne de caractères, un nombre, et une liste. Affichez ce tuple.
+# 1. Déclarez un tuple qui contient une chaîne de caractères, un nombre et une liste. Affichez ce tuple.
 mon_tuple_mix = ("bonjour", 100, [1, 2, 3])
 print("Tuple d'origine :", mon_tuple_mix)
 
-# 2. Accédez au troisième élément du tuple (la liste) et modifiez son premier élément pour qu'il soit égal à 10. Affichez le tuple.
+# 2. Lisez le troisième élément du tuple, qui est la liste, et affectez 10 à son premier élément. Affichez le tuple.
 mon_tuple_mix[2][0] = 10
 print("Tuple après modification indirecte :", mon_tuple_mix)
 
-# 3. Essayez de modifier le deuxième élément du tuple directement pour qu'il soit égal à 200. Que se passe-t-il ?
+# 3. Essayez d'affecter 200 directement au deuxième élément du tuple. Que se passe-t-il ?
 # mon_tuple_mix[1] = 200  # Cette ligne doit être commentée pour éviter une erreur
 # La ligne ci-dessus lève une erreur car les tuples sont immuables
 ```
@@ -152,9 +152,9 @@ print("Tuple après modification indirecte :", mon_tuple_mix)
 ### Exercice 3 — Tuple ou liste, la course (facultatif)
 
 ```python
-# 1. Créez un tuple contenant les nombres de 1 à 1000. Utilisez la fonction range() pour vous aider.
+# 1. Déclarez un tuple qui contient les nombres de 1 à 1000 : appelez la fonction range() pour le construire.
 
-# 2. DEFI : Comparez le temps de création d'un tuple et d'une liste contenant les mêmes éléments en utilisant la fonction time de la bibliothèque time.
+# 2. DEFI : Comparez le temps de création d'un tuple et d'une liste qui contiennent les mêmes éléments, en important le module time et en appelant sa fonction time().
 # Note: Les résultats de temps peuvent varier en fonction de l'environnement d'exécution
 import time
 ```
@@ -167,12 +167,12 @@ import time
 <summary>Corrigé</summary>
 
 ```python
-# 1. Créez un tuple contenant les nombres de 1 à 1000. Utilisez la fonction range() pour vous aider.
+# 1. Déclarez un tuple qui contient les nombres de 1 à 1000 : appelez la fonction range() pour le construire.
 grand_tuple = tuple(range(1, 1001))
 print("Premier élément du grand tuple :", grand_tuple[0])
 print("Dernier élément du grand tuple :", grand_tuple[-1])
 
-# 2. DEFI : Comparez le temps de création d'un tuple et d'une liste contenant les mêmes éléments en utilisant la fonction time de la bibliothèque time.
+# 2. DEFI : Comparez le temps de création d'un tuple et d'une liste qui contiennent les mêmes éléments, en important le module time et en appelant sa fonction time().
 # Note: Les résultats de temps peuvent varier en fonction de l'environnement d'exécution
 import time
 

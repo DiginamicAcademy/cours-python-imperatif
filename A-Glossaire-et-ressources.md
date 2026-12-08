@@ -35,6 +35,7 @@ c'est là qu'il est manipulé, pas ici.
 
 - **Affectation** — l'opération `nom = valeur`, qui associe un nom à un objet ; elle se lit de droite à gauche (chap. 01).
 - **Annotation de type** — l'écriture `def aire(longueur: float) -> float:`, qui annonce les types attendus : elle documente le code et se laisse lire par les outils, sans changer l'exécution (chap. 21).
+- **Appel** : l'instruction qui exécute une fonction, `aire(4)`, en lui transmettant ses arguments ; le corps de la fonction s'exécute alors une fois (chap. 19).
 - **Argument** — la valeur effectivement transmise au moment de l'appel d'une fonction (chap. 19).
 - **Bloc** — l'ensemble des instructions regroupées sous une même indentation, sous un `if`, une boucle ou une fonction (chap. 11).
 - **Booléen** — la valeur `True` ou `False`, sur laquelle repose toute condition (chap. 04).
@@ -45,6 +46,7 @@ c'est là qu'il est manipulé, pas ici.
 - **Condition** — le test `if` / `elif` / `else`, qui choisit quelle branche s'exécute (chap. 11).
 - **Constructeur de type** — l'appel `int()`, `float()`, `str()`, `bool()`, `list()`, qui fabrique un objet de ce type ou convertit une valeur dans ce type (chap. 06).
 - **Débogage** — l'exécution pas à pas, arrêtée sur un point d'arrêt, pour regarder l'état du programme pendant qu'il vit (chap. 00.3).
+- **Déclaration** : la première affectation d'un nom, celle qui le fait exister ; les affectations suivantes ne font que changer sa valeur, pas le nom (chap. 01).
 - **Docstring** — la chaîne placée en tête d'un module ou d'une fonction : la documentation lisible par `help()` et par l'éditeur, à la différence du commentaire (chap. 22).
 - **Ensemble (set)** — une collection non ordonnée qui refuse les doublons (chap. 18).
 - **Environnement virtuel** — un interpréteur et ses paquets, isolés dans un dossier, propres à un projet (chap. 24).

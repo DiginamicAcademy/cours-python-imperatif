@@ -65,10 +65,10 @@ et c'est acceptable à ce stade.
 ### Exercice 1 — Recueillir une fiche
 
 Complétez le script : demandez le nom, le prénom et l'âge de l'utilisateur, puis
-affichez toutes les informations à la fin du script.
+affectez chaque réponse à une variable, puis affichez toutes les informations à la fin du script.
 
 ```python
-# Utiliser la fonction input pour recueillir le nom, le prénom et l'âge
+# Appeler la fonction input pour recueillir le nom, le prénom et l'âge
 
 # Afficher toutes les informations à la fin du script
 ```
@@ -98,9 +98,9 @@ Complétez le script : demandez à l'utilisateur un nombre entier, puis affiche
 nombre auquel vous aurez préalablement ajouté `3.14`.
 
 ```python
-# Utiliser la fonction input pour demander à l'utilisateur de donner un nombre entier
+# Appeler la fonction input pour demander à l'utilisateur de donner un nombre entier
 
-# Afficher le nombre donné auquel on a préalablement ajouté 3.14
+# Afficher la valeur obtenue à laquelle on a préalablement ajouté 3.14
 ```
 
 <details>

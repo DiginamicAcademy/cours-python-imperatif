@@ -100,11 +100,11 @@ print(union) # {'rhubarbe', 'kaki', 'orange', 'banane', 'poire', 'pomme'}
 ### Exercice 1 — Union, éléments communs, éléments distincts
 
 ```python
-# A l'aide d'une méthode de set
-# Extraire une union des 2 sets
-# Extraire les éléments communs aux 2 sets
-# Extraire les éléments qui ne sont pas en commun entre les 2 sets
-# Printer les résultats au fur et à mesure
+# En appelant une méthode de set :
+# Calculer l'union des deux sets
+# Calculer les éléments communs aux deux sets
+# Calculer les éléments qui ne sont pas en commun entre les deux sets
+# Afficher chaque résultat au fur et à mesure
 
 set_1 = {"coucou", True, 2, 't', 76, False, "test"}
 set_2 = {"python", 2.2, 'x', False, "test", 76, "la réponse D"}
@@ -114,11 +114,11 @@ set_2 = {"python", 2.2, 'x', False, "test", 76, "la réponse D"}
 <summary>Voir la correction</summary>
 
 ```python
-# A l'aide d'une méthode de set
-# Extraire une union des 2 sets
-# Extraire les éléments communs aux 2 sets
-# Extraire les éléments qui ne sont pas en commun entre les 2 sets
-# Printer les résultats au fur et à mesure
+# En appelant une méthode de set :
+# Calculer l'union des deux sets
+# Calculer les éléments communs aux deux sets
+# Calculer les éléments qui ne sont pas en commun entre les deux sets
+# Afficher chaque résultat au fur et à mesure
 
 set_1 = {"coucou", True, 2, 't', 76, False, "test"}
 set_2 = {"python", 2.2, 'x', False, "test", 76, "la réponse D"}

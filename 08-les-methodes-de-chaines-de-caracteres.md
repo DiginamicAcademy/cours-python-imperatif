@@ -271,7 +271,7 @@ La liste complète des méthodes de chaîne est rappelée dans l'annexe
 
 ### Exercice 1 — Chaîner les remplacements
 
-En chaînant la méthode `replace()`, transformez la phrase suivante en
+En chaînant la méthode `replace()`, remplacez les morceaux de la phrase suivante pour obtenir
 `Au clair du soleil`, puis affichez le résultat.
 
 ```python
@@ -298,7 +298,7 @@ vos chaînages dans l'ordre où les opérations ont du sens, et vérifiez le ré
 
 ### Exercice 2 — Compter une lettre
 
-Comptez le nombre de `e` dans la phrase suivante, puis affichez le résultat.
+Comptez les occurrences de la lettre `e` dans la phrase suivante, puis affichez le résultat.
 
 ```python
 phrase = "J'aime bien le python même si le snake case, ça fait bizarre au début"
@@ -321,8 +321,8 @@ d'abord : `phrase.lower().count('e')`.
 
 ### Exercice 3 — Nettoyer une chaîne
 
-Transformez la phrase suivante pour qu'elle devienne exactement `Python c'est trop
-cool`. **Une seule ligne de code** est autorisée pour la transformation, puis affichez
+Nettoyez la chaîne suivante pour qu'elle devienne exactement `Python c'est trop
+cool`. **Une seule ligne de code** est autorisée pour ce nettoyage, puis affichez
 le résultat.
 
 ```python

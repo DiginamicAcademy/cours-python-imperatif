@@ -141,12 +141,12 @@ Concrètement : vous écrivez vos fonctions dans `outils.py`, et n'importe quel
 ### Exercice 1 — Cinq nombres dans un fichier
 
 ```python
-# Créer un script python écrivant 5 entiers aléatoires entre 0 et 100 dans un fichier .txt dans votre dossier 'Documents'
-# Le résultat doit apparaître comme ceci: "Voici mes 5 nombres aléatoires: X, X, X, X et X"
+# Écrivez un script Python qui déclare cinq variables et affecte à chacune un entier aléatoire entre 0 et 100, puis écrit ces valeurs dans un fichier .txt de votre dossier "Documents"
+# Le fichier doit contenir exactement cette ligne : "Voici mes 5 nombres aléatoires: X, X, X, X et X"
 
-# Afficher le contenu du document
+# Lisez le fichier et affichez son contenu avec print()
 
-# Supprimer le fichier
+# Supprimez le fichier
 ```
 
 📌 [Documentation pathlib](https://docs.python.org/fr/3/library/pathlib.html)
@@ -167,10 +167,10 @@ random_5 = random.randint(0, 100)
 path = pathlib.Path.home() / "Documents" / "doc.txt"
 path.write_text(f"Voici mes 5 nombres aléatoires: {random_1}, {random_2}, {random_3}, {random_4} et {random_5}")
 
-# Afficher le contenu du document
+# Lisez le fichier et affichez son contenu avec print()
 print(path.read_text())
 
-# Supprimer le fichier
+# Supprimez le fichier
 path.unlink()
 ```
 
@@ -187,7 +187,7 @@ Trois remarques :
 ### Exercice 2 — Un âge avec `datetime`
 
 ```python
-# Avec l'aide du module datetime, afficher l'âge de la personne possédant la date de naissance suivante
+# Avec le module datetime, convertissez la chaîne de date de naissance ci-dessous en date, puis affichez l'âge de cette personne
 
 date_naissance = "1998-04-23"
 ```
@@ -217,8 +217,8 @@ Le résultat arrondit l'année bissextile au plus juste sur de longues périodes
 ### Exercice 3 — Un trieur de fichiers (facultatif)
 
 ```python
-# A l'aide du module zipfile, extraire l'archive sources.zip
-# A l'aide du module pathlib, ou os, et d'une boucle, créer un trieur de fichier qui va répartir les fichiers extraits en 5 dossiers (Musique, Videos, Images, Documents, Divers) selon les règles suivantes
+# Importez le module zipfile et extrayez l'archive sources.zip
+# Avec le module pathlib (ou os) et une boucle, parcourez les fichiers extraits et rangez-les en 5 dossiers (Musique, Videos, Images, Documents, Divers) selon les règles suivantes
 # 1.  mp3, wav, flac : Musique
 # 2.  avi, mp4, gif : Videos
 # 3.  bmp, png, jpg : Images

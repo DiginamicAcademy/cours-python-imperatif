@@ -272,8 +272,8 @@ if any([x < 10 for x in notes]):
 ### Exercice 1 — L'intrus
 
 ```python
-# A l'aide d'une boucle, parcourir la liste suivante à la recherche de l'intrus
-# Une fois l'intrus trouvé, printer "intrus trouvé!" et sortir de la boucle
+# A l'aide d'une boucle, parcourez la liste suivante à la recherche de l'intrus
+# Une fois l'intrus trouvé, affichez "intrus trouvé!" et sortez de la boucle
 
 liste = ["bernard", "gérard", "gontran", "jacqueline", "intrus", "nadia", "jack"]
 ```
@@ -282,8 +282,8 @@ liste = ["bernard", "gérard", "gontran", "jacqueline", "intrus", "nadia", "jack
 <summary>Corrigé</summary>
 
 ```python
-# A l'aide d'une boucle, parcourir la liste suivante à la recherche de l'intrus
-# Une fois l'intrus trouvé, printer "intrus trouvé!" et sortir de la boucle
+# A l'aide d'une boucle, parcourez la liste suivante à la recherche de l'intrus
+# Une fois l'intrus trouvé, affichez "intrus trouvé!" et sortez de la boucle
 
 liste = ["bernard", "gérard", "gontran", "jacqueline", "intrus", "nadia", "jack"]
 
@@ -302,7 +302,7 @@ for name in liste:
 ### Exercice 2 — La somme, sans `sum()`
 
 ```python
-# Sans utiliser la fonction sum(), retourner la somme de la liste suivante à l'aide d'une boucle
+# Sans appeler la fonction sum(), calculez la somme de la liste suivante en parcourant ses éléments avec une boucle
 
 liste_somme = [12.3, 34, 1, 0.4, 23, -17, 76, -300.2]
 ```
@@ -311,7 +311,7 @@ liste_somme = [12.3, 34, 1, 0.4, 23, -17, 76, -300.2]
 <summary>Corrigé</summary>
 
 ```python
-# Sans utiliser la fonction sum(), retourner la somme de la liste suivante à l'aide d'une boucle
+# Sans appeler la fonction sum(), calculez la somme de la liste suivante en parcourant ses éléments avec une boucle
 
 liste_somme = [12.3, 34, 1, 0.4, 23, -17, 76, -300.2]
 
@@ -331,18 +331,18 @@ Attention tout de même au résultat affiché : le calcul fait intervenir des n
 ### Exercice 3 — Le factoriel de 10
 
 ```python
-# A l'aide d'une boucle et d'une range, calculer le factoriel de 10 (Résultat: 3 628 800) (1*2*3*4*5*6*7*8*9*10)
+# A l'aide d'une boucle et d'un appel à range(), calculez le factoriel de 10 (Résultat: 3 628 800) (1*2*3*4*5*6*7*8*9*10)
 # Le factoriel d'un entier n est le produit des nombres entiers strictement positifs inférieurs ou égaux à n
-# Printer le résultat
+# Affichez le résultat
 ```
 
 <details>
 <summary>Corrigé</summary>
 
 ```python
-# A l'aide d'une boucle et d'une range, calculer le factoriel de 10 (3628800)
+# A l'aide d'une boucle et d'un appel à range(), calculez le factoriel de 10 (3628800)
 # Le factoriel d'un entier n est le produit des nombres entiers strictement positifs inférieurs ou égaux à n
-# Printer le résultat
+# Affichez le résultat
 
 total = 1
 for x in range(1, 11):
@@ -360,16 +360,16 @@ Le `range(1, 11)` mérite un arrêt sur image : la borne de fin est **exclue**,
 ### Exercice 4 — Oui, ou non
 
 ```python
-# A l'aide d'une boucle while, demander à l'utilisateur de "Taper oui, ou non.", et tant que ce dernier n'a pas tapé "non", continuer de lui demander "Taper oui, ou non."
-# Si l'utilisateur ne tape ni "oui", ni "non", continuer la boucle en lui mettant un message d'erreur car l'input est invalide
+# A l'aide d'une boucle while, demandez à l'utilisateur de "Taper oui, ou non." et, tant qu'il n'a pas tapé "non", continuez de lui poser la question
+# Si la saisie n'est ni "oui" ni "non", affichez un message d'erreur pour signaler qu'elle est invalide et passez au tour suivant de la boucle
 ```
 
 <details>
 <summary>Corrigé</summary>
 
 ```python
-# A l'aide d'une boucle while, demander à l'utilisateur de "Taper oui, ou non.", et tant que ce dernier n'a pas tapé "non", continuer de lui demander "Taper oui, ou non."
-# Si l'utilisateur ne tape ni "oui", ni "non", continuer de lui demander "Taper oui, ou non."
+# A l'aide d'une boucle while, demandez à l'utilisateur de "Taper oui, ou non." et, tant qu'il n'a pas tapé "non", continuez de lui poser la question
+# Si la saisie n'est ni "oui" ni "non", affichez un message d'erreur pour signaler qu'elle est invalide et passez au tour suivant de la boucle
 
 question = input("Taper oui, ou non.")
 
@@ -391,7 +391,7 @@ Deux détails à repérer :
 ### Exercice 5 — Index et valeurs
 
 ```python
-# A partir de la liste suivante printer le résultat suivant à l'aide d'une boucle :
+# A partir de la liste suivante, parcourez la liste avec une boucle et affichez une ligne par élément, de la forme :
 # "L'élément à l'index 0 est a"
 # "L'élément à l'index 1 est 3"
 # "L'élément à l'index 2 est True"
@@ -404,7 +404,7 @@ ma_liste = ['a', 3, True, "coucou", 'r', 3.14, [1, 2, 3]]
 <summary>Corrigé</summary>
 
 ```python
-# A partir de la liste suivante printer le résultat suivant à l'aide d'une boucle :
+# A partir de la liste suivante, parcourez la liste avec une boucle et affichez une ligne par élément, de la forme :
 # "L'élément à l'index 0 est a"
 # "L'élément à l'index 1 est 3"
 # "L'élément à l'index 2 est True"
@@ -425,10 +425,10 @@ Le dernier élément est une **liste** : la f-string l'affiche `[1, 2, 3]` sans
 ### Exercice 6 — Compréhension avec `else`
 
 ```python
-# A l'aide d'une compréhension de liste générer une nouvelle liste suivant les règles suivante :
-# Si le chiffre est un multiple de 5, le multiplier par 2
-# Sinon, retourner sa division entière par 3
-# Printer la nouvelle liste obtenue
+# A l'aide d'une compréhension de liste, générez une nouvelle liste en appliquant les règles suivantes :
+# Si le nombre est un multiple de 5, multipliez-le par 2
+# Sinon, calculez sa division entière par 3
+# Affichez la nouvelle liste obtenue
 
 liste_de_base = [23, 1, 27, 28, 3, 4, 763, 12, 90]
 ```
@@ -437,10 +437,10 @@ liste_de_base = [23, 1, 27, 28, 3, 4, 763, 12, 90]
 <summary>Corrigé</summary>
 
 ```python
-# A l'aide d'une compréhension de liste générer une nouvelle liste suivant les règles suivante :
-# Si le chiffre est un multiple de 5, le multiplier par 2
-# Sinon, retourner sa division entière par 3
-# Printer la nouvelle liste obtenue
+# A l'aide d'une compréhension de liste, générez une nouvelle liste en appliquant les règles suivantes :
+# Si le nombre est un multiple de 5, multipliez-le par 2
+# Sinon, calculez sa division entière par 3
+# Affichez la nouvelle liste obtenue
 
 liste_de_base = [23, 1, 27, 28, 3, 4, 763, 12, 90]
 comp_liste = [x*2 if x%5 == 0 else x//3 for x in liste_de_base]
@@ -457,7 +457,7 @@ Un seul nombre de la liste est multiple de 5 : `90`, qui devient `180`. Les aut
 ### Exercice 7 — Tous les palindromes sont-ils là ?
 
 ```python
-# A l'aide d'une boucle, printer une seule fois True si toutes les chaînes de la liste sont des palindromes, False sinon.
+# A l'aide d'une boucle, parcourez la liste et affichez une seule fois True si toutes les chaînes sont des palindromes, False sinon.
 
 palindromes = ["kayak", "coloc", "malayalam", "pop", "erre"]
 ```
@@ -469,7 +469,7 @@ palindromes = ["kayak", "coloc", "malayalam", "pop", "erre"]
 <summary>Corrigé</summary>
 
 ```python
-# A l'aide d'une boucle, printer une seule fois True si toutes les chaînes de la liste sont des palindromes, False sinon.
+# A l'aide d'une boucle, parcourez la liste et affichez une seule fois True si toutes les chaînes sont des palindromes, False sinon.
 
 palindromes = ["kayak", "coloc", "malayalam", "pop", "erre"]
 all_condition = all([mot[:] == mot[::-1] for mot in palindromes])
@@ -492,7 +492,7 @@ Ici, `"coloc"` retourné donne `"coloc"` ✓, `"kayak"`, `"malayalam"`, `"pop"`,
 ### Exercice 8 — Aplatir et trier (facultatif)
 
 ```python
-# A l'aide de boucles imbriquées, créer une nouvelle liste "flat", qui sera une liste aplatie de "liste", ayant les éléments classés dans l'ordre décroissant : [7, 6, 5, 4, 3, 2, 1]
+# A l'aide de boucles imbriquées, déclarez une nouvelle liste "flat" : une version aplatie de "liste", dont les éléments sont triés dans l'ordre décroissant, soit [7, 6, 5, 4, 3, 2, 1]
 
 liste = [1, 3, 7, [4, 6, [5, 2]]]
 ```
@@ -501,7 +501,7 @@ liste = [1, 3, 7, [4, 6, [5, 2]]]
 <summary>Corrigé</summary>
 
 ```python
-# A l'aide de boucles imbriquées, créer une nouvelle liste "flat", qui sera une liste aplatie de "liste", ayant les éléments classés dans l'ordre décroissant : [7, 6, 5, 4, 3, 2, 1]
+# A l'aide de boucles imbriquées, déclarez une nouvelle liste "flat" : une version aplatie de "liste", dont les éléments sont triés dans l'ordre décroissant, soit [7, 6, 5, 4, 3, 2, 1]
 
 liste = [1, 3, 7, [4, 6, [5, 2]]]
 flat = []

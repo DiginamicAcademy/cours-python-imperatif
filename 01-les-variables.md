@@ -126,34 +126,34 @@ vous écrivez `ma_chaine.upper()`, vous utilisez exactement le même mécanisme.
 Complétez le script suivant, puis exécutez-le.
 
 ```python
-# Créer une variable prenom contenant votre prénom
+# Déclarer la variable prenom et lui affecter votre prénom
 
-# Créer une variable age contenant votre âge
+# Déclarer la variable age et lui affecter votre âge
 
-# Créer une variable majeur contenant un booléen pour déterminer si oui ou non, vous êtes majeur(e)
+# Déclarer la variable majeur et lui affecter un booléen, selon que vous êtes majeur(e) ou non
 
-# Créer une variable voie contenant le nombre à virgule (float) 9.75
+# Déclarer la variable voie et lui affecter le nombre à virgule (float) 9.75
 
-# Afficher les variables
+# Afficher la valeur de chaque variable
 ```
 
 <details>
 <summary>Corrigé</summary>
 
 ```python
-# Créer une variable prenom contenant votre prénom
+# Déclarer la variable prenom et lui affecter votre prénom
 prenom = "Victor"
 
-# Créer une variable age contenant votre âge
+# Déclarer la variable age et lui affecter votre âge
 age = 30
 
-# Créer une variable majeur contenant un booléen pour déterminer si oui ou non, vous êtes majeur(e)
+# Déclarer la variable majeur et lui affecter un booléen, selon que vous êtes majeur(e) ou non
 majeur = True
 
-# Créer une variable voie contenant le nombre à virgule (float) 9.75
+# Déclarer la variable voie et lui affecter le nombre à virgule (float) 9.75
 voie = 9.75
 
-# Afficher les variables
+# Afficher la valeur de chaque variable
 print(prenom, age, majeur, voie)
 ```
 
@@ -165,8 +165,8 @@ autres langages lèverait une erreur), et le nombre à virgule s'écrit avec un 
 
 ### Exercice 2 — Repérer les noms invalides
 
-Le script ci-dessous ne s'exécute pas. Supprimez les variables dont le nom est
-invalide, jusqu'à ce qu'il s'exécute sans erreur.
+Le script ci-dessous ne s'exécute pas : certaines déclarations portent un nom de
+variable invalide. Supprimez-les, jusqu'à ce que le script s'exécute sans erreur.
 
 ```python
 break    = 3

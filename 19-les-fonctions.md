@@ -290,16 +290,16 @@ show_tree()
 ### Exercice 1 — Une fonction racine carrée
 
 ```python
-# Créer une fonction square_root prenant un nombre en paramètre, et retournant la racine carrée de ce nombre (vous pouvez utiliser le module math)
-# Printer l'appel de la fonction avec un nombre donné
+# Définir une fonction square_root qui prend un paramètre et retourne la racine carrée de ce nombre (vous pouvez importer le module math)
+# Appeler la fonction avec un nombre donné et afficher sa valeur de retour
 ```
 
 <details>
 <summary>Voir la correction</summary>
 
 ```python
-# Créer une fonction square_root prenant un nombre en paramètre, et retournant la racine carrée de ce nombre (vous pouvez utiliser le module math)
-# Printer l'appel de la fonction avec un nombre donné
+# Définir une fonction square_root qui prend un paramètre et retourne la racine carrée de ce nombre (vous pouvez importer le module math)
+# Appeler la fonction avec un nombre donné et afficher sa valeur de retour
 
 import math
 def square_root(number):
@@ -313,8 +313,8 @@ print(square_root(4))
 ### Exercice 2 — Une fonction qui ne retourne rien
 
 ```python
-# Créer une fonction extendator ne prenant aucun paramètre, et qui ne retourne rien.
-# Faire en sorte qu'elle modifie la liste suivante définie dans l'espace global en l'étendant de la liste suivante [4, 5, 6]
+# Définir une fonction extendator qui ne prend aucun paramètre et qui ne retourne rien.
+# Faire en sorte qu'elle modifie la liste déclarée dans l'espace global, en l'étendant de la liste [4, 5, 6]
 
 liste_depart = [1, 2, 3]
 ```
@@ -323,8 +323,8 @@ liste_depart = [1, 2, 3]
 <summary>Voir la correction</summary>
 
 ```python
-# Créer une fonction extendator ne prenant aucun paramètre, et qui ne retourne rien.
-# Faire en sorte qu'elle modifie la liste suivante définie dans l'espace global en l'étendant de la liste suivante [4, 5, 6]
+# Définir une fonction extendator qui ne prend aucun paramètre et qui ne retourne rien.
+# Faire en sorte qu'elle modifie la liste déclarée dans l'espace global, en l'étendant de la liste [4, 5, 6]
 
 liste_depart = [1, 2, 3]
 
@@ -343,20 +343,20 @@ C'est le cas d'école vu plus haut : la liste est un objet muable de l'espace g
 ### Exercice 3 — Composer deux fonctions
 
 ```python
-# Créer une fonction add prenant en paramètres deux nombres et qui retourne l'addition de ses deux nombres
-# Créer une fonction carre qui prend un nombre en paramètre et retourne ce dernier élevé au carré
-# A l'aide de ses deux fonction, retourner la somme des carrés de 2 et 3 (2² + 3²)
-# Printer le résultat
+# Définir une fonction add qui prend deux nombres en paramètres et retourne la somme de ces deux nombres
+# Définir une fonction carre qui prend un nombre en paramètre et retourne ce nombre élevé au carré
+# À l'aide de ces deux fonctions, calculer la somme des carrés de 2 et 3 (2² + 3²)
+# Appeler les deux fonctions et afficher le résultat
 ```
 
 <details>
 <summary>Voir la correction</summary>
 
 ```python
-# Créer une fonction add prenant en paramètres deux nombres et qui retourne l'addition de ses deux nombres
-# Créer une fonction carre qui prend un nombre en paramètre et retourne ce dernier élevé au carré
-# A l'aide de ses deux fonction, retourner la somme des carrés de 2 et 3 (2² + 3²)
-# Printer le résultat
+# Définir une fonction add qui prend deux nombres en paramètres et retourne la somme de ces deux nombres
+# Définir une fonction carre qui prend un nombre en paramètre et retourne ce nombre élevé au carré
+# À l'aide de ces deux fonctions, calculer la somme des carrés de 2 et 3 (2² + 3²)
+# Appeler les deux fonctions et afficher le résultat
 
 def add(x, y):
     return x + y
@@ -373,13 +373,13 @@ print(add(carre(2), carre(3)))
 
 ```python
 # Le labyrinthe
-# Partant de maze[0][0] (8) dans le labyrinthe, créer une fonction récursive capable de trouver la sortie (9)
+# Partant de maze[0][0] (8) dans le labyrinthe, définir une fonction récursive capable de trouver la sortie (9)
 # Les 0 présents dans le labyrinthe sont les murs infranchissables
 # Les 1 sont des chemins possibles
-# Parcours en diagonale interdit
-# L'entrée du labyrinthe sera toujours à [0][0]
-# La fonction fonctionne quelque soit la longueur et la largeur du labyrinthe
-# La fonction ne prévoit pas le cas de figure suivant où quatre 1 sont côte à côte :
+# Le parcours en diagonale est interdit
+# L'entrée du labyrinthe se trouve toujours à l'indice [0][0]
+# La fonction fonctionne quelle que soit la longueur et la largeur du labyrinthe
+# La fonction ne prévoit pas le cas de figure suivant, où quatre 1 sont côte à côte :
 # [[8, 1, 1*, 1*]
 #  [0, 0, 1*, 1*] -> *quatre 1 en carré interdit boucle infinie probable
 #  [0, 0, 0, 9]]

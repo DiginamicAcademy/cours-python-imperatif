@@ -189,7 +189,7 @@ print("2 à la puissance de 10 est :", puissance)
 ```python
 import math
 
-# 1. Calculez la racine carrée de 81
+# 1. Calculez la racine carrée de 81 en appelant une fonction du module math
 
 # 2. Arrondissez 7.8 à l'entier inférieur
 
@@ -202,7 +202,7 @@ import math
 ```python
 import math
 
-# 1. Calculez la racine carrée de 81
+# 1. Calculez la racine carrée de 81 en appelant une fonction du module math
 racine_carree = math.sqrt(81)
 print("La racine carrée de 81 est :", racine_carree)
 
@@ -222,42 +222,42 @@ Notez la syntaxe `math.sqrt()` : le point signifie « la fonction `sqrt` **du 
 ### Exercice 3 — Assignations composées
 
 ```python
-# 1. Initialisez la variable a avec la valeur 10, puis ajoutez 5 à a
+# 1. Déclarez la variable a et affectez-lui la valeur 10, puis ajoutez 5 à a
 
-# 2. Initialisez la variable b avec la valeur 20, puis soustrayez 7 de b
+# 2. Déclarez la variable b et affectez-lui la valeur 20, puis soustrayez 7 de b
 
-# 3. Initialisez la variable c avec la valeur 3, puis multipliez c par 4
+# 3. Déclarez la variable c et affectez-lui la valeur 3, puis multipliez c par 4
 
-# 4. Initialisez la variable d avec la valeur 50, puis divisez d par 2
+# 4. Déclarez la variable d et affectez-lui la valeur 50, puis divisez d par 2
 
-# 5. Initialisez la variable e avec la valeur 9, puis calculez le reste de la division de e par 4
+# 5. Déclarez la variable e et affectez-lui la valeur 9, puis calculez le reste de la division de e par 4
 ```
 
 <details>
 <summary>Corrigé</summary>
 
 ```python
-# 1. Initialisez la variable a avec la valeur 10, puis ajoutez 5 à a
+# 1. Déclarez la variable a et affectez-lui la valeur 10, puis ajoutez 5 à a
 a = 10
 a += 5
 print("a après addition de 5 :", a)
 
-# 2. Initialisez la variable b avec la valeur 20, puis soustrayez 7 de b
+# 2. Déclarez la variable b et affectez-lui la valeur 20, puis soustrayez 7 de b
 b = 20
 b -= 7
 print("b après soustraction de 7 :", b)
 
-# 3. Initialisez la variable c avec la valeur 3, puis multipliez c par 4
+# 3. Déclarez la variable c et affectez-lui la valeur 3, puis multipliez c par 4
 c = 3
 c *= 4
 print("c après multiplication par 4 :", c)
 
-# 4. Initialisez la variable d avec la valeur 50, puis divisez d par 2
+# 4. Déclarez la variable d et affectez-lui la valeur 50, puis divisez d par 2
 d = 50
 d /= 2
 print("d après division par 2 :", d)
 
-# 5. Initialisez la variable e avec la valeur 9, puis calculez le reste de la division de e par 4
+# 5. Déclarez la variable e et affectez-lui la valeur 9, puis calculez le reste de la division de e par 4
 e = 9
 e %= 4
 print("e après calcul du reste de la division par 4 :", e)
@@ -268,34 +268,34 @@ print("e après calcul du reste de la division par 4 :", e)
 ### Exercice 4 — Opérateurs de comparaison
 
 ```python
-# 1. Vérifiez si 15 est supérieur à 10
+# 1. Testez si 15 est supérieur à 10
 
-# 2. Vérifiez si 8 est inférieur ou égal à 8
+# 2. Testez si 8 est inférieur ou égal à 8
 
-# 3. Vérifiez si 20 est égal à 25
+# 3. Testez si 20 est égal à 25
 
-# 4. Vérifiez si 30 est différent de 30
+# 4. Testez si 30 est différent de 30
 
-# 5. Vérifiez si "Bonjour" est identique à "bonjour"
+# 5. Testez si "Bonjour" est identique à "bonjour"
 ```
 
 <details>
 <summary>Corrigé</summary>
 
 ```python
-# 1. Vérifiez si 15 est supérieur à 10
+# 1. Testez si 15 est supérieur à 10
 print(15 > 10)  # True
 
-# 2. Vérifiez si 8 est inférieur ou égal à 8
+# 2. Testez si 8 est inférieur ou égal à 8
 print(8 <= 8)  # True
 
-# 3. Vérifiez si 20 est égal à 25
+# 3. Testez si 20 est égal à 25
 print(20 == 25)  # False
 
-# 4. Vérifiez si 30 est différent de 30
+# 4. Testez si 30 est différent de 30
 print(30 != 30)  # False
 
-# 5. Vérifiez si "Bonjour" est identique à "bonjour"
+# 5. Testez si "Bonjour" est identique à "bonjour"
 print("Bonjour" is "bonjour")  # False
 ```
 
@@ -306,34 +306,34 @@ Pour la question 5, `is` teste l'identité (même objet en mémoire), pas l'éga
 ### Exercice 5 — Opérateur d'appartenance
 
 ```python
-# 1. Vérifiez si le caractère 'a' est présent dans la chaîne "programmation"
+# 1. Testez si le caractère 'a' appartient à la chaîne "programmation"
 
-# 2. Vérifiez si le mot "Python" est présent dans la phrase "Le Python est un langage génial"
+# 2. Testez si le mot "Python" appartient à la phrase "Le Python est un langage génial"
 
-# 3. Vérifiez si le nombre 5 est présent dans la liste [1, 2, 3, 4, 6]
+# 3. Testez si le nombre 5 appartient à la liste [1, 2, 3, 4, 6]
 
-# 4. Vérifiez si la lettre 'z' est absente de la chaîne "éducation"
+# 4. Testez si la lettre 'z' n'appartient pas à la chaîne "éducation"
 
-# 5. Vérifiez si le nombre 10 n'est pas dans la liste [2, 4, 6, 8]
+# 5. Testez si le nombre 10 n'appartient pas à la liste [2, 4, 6, 8]
 ```
 
 <details>
 <summary>Corrigé</summary>
 
 ```python
-# 1. Vérifiez si le caractère 'a' est présent dans la chaîne "programmation"
+# 1. Testez si le caractère 'a' appartient à la chaîne "programmation"
 print('a' in "programmation")  # True
 
-# 2. Vérifiez si le mot "Python" est présent dans la phrase "Le Python est un langage génial"
+# 2. Testez si le mot "Python" appartient à la phrase "Le Python est un langage génial"
 print("Python" in "Le Python est un langage génial")  # True
 
-# 3. Vérifiez si le nombre 5 est présent dans la liste [1, 2, 3, 4, 6]
+# 3. Testez si le nombre 5 appartient à la liste [1, 2, 3, 4, 6]
 print(5 in [1, 2, 3, 4, 6])  # False
 
-# 4. Vérifiez si la lettre 'z' est absente de la chaîne "éducation"
+# 4. Testez si la lettre 'z' n'appartient pas à la chaîne "éducation"
 print('z' not in "éducation")  # True
 
-# 5. Vérifiez si le nombre 10 n'est pas dans la liste [2, 4, 6, 8]
+# 5. Testez si le nombre 10 n'appartient pas à la liste [2, 4, 6, 8]
 print(10 not in [2, 4, 6, 8])  # True
 ```
 

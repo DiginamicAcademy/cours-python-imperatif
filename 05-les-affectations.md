@@ -99,8 +99,8 @@ termes évidents, reprenez-la en lignes séparées.
 
 ### Exercice — Affectations multiple et parallèle
 
-- Initialisez trois variables à la même valeur, en une seule ligne.
-- Initialisez deux variables `message1` et `message2` avec des chaînes de caractères différentes en même temps.
+- Déclarez trois variables et affectez-leur la même valeur, en une seule ligne.
+- Déclarez deux variables `message1` et `message2` et affectez-leur deux chaînes de caractères différentes en même temps.
 - Utilisez l'affectation parallèle pour échanger les valeurs de `message1` et `message2`.
 - Affichez les valeurs de `message1` et `message2` pour vérifier l'échange.
 
