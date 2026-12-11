@@ -5,7 +5,7 @@
 ## 0. Introduction
 
 Vous savez écrire des fonctions. Un module, c'est le moment où vous acceptez
-qu'elles vivent dans un autre fichier que celui que vous avez sous les yeux —
+qu'elles vivent dans un autre fichier que celui que vous avez sous les yeux -
 et où vous découvrez que quelqu'un a déjà écrit la moitié de ce que vous alliez
 écrire.
 
@@ -186,7 +186,7 @@ Les expressions régulières utilisent des **métacaractères** pour définir de
 
 ## Exercices
 
-### Exercice 50 — Créer un module de calcul
+### Exercice 50 - Créer un module de calcul
 
 1. Créez un module `calcul.py` qui définit des fonctions de base pour les opérations mathématiques : addition, soustraction, multiplication, et division. Utilisez des annotations de type et des docstrings pour chaque fonction.
 

@@ -29,7 +29,7 @@ bool_false = False
 ```
 
 Attention à l'écriture : `True` et `False` prennent une majuscule initiale, et ce
-sont des mots réservés du langage — vous ne pouvez pas les utiliser comme noms de
+sont des mots réservés du langage - vous ne pouvez pas les utiliser comme noms de
 variables. `true`, `TRUE` ou `vrai` soulèveraient une erreur.
 
 <a id="04-ii-le-booléen-un-entier-qui-signore"></a>
@@ -50,8 +50,8 @@ print(true_or_false) # True
 
 ### B. On peut additionner un booléen et un entier
 
-Grâce aux fonctionnalités de **transtypage implicite** de Python — la conversion
-faite automatiquement par le langage, sans que vous l'écriviez — on peut additionner
+Grâce aux fonctionnalités de **transtypage implicite** de Python - la conversion
+faite automatiquement par le langage, sans que vous l'écriviez - on peut additionner
 des `bool` avec des `int` :
 
 ```python
@@ -59,7 +59,7 @@ print(True + 3) # 4
 ```
 
 Ce n'est pas une coquetterie : vous manipulerez cette propriété sans le savoir
-quand vous compterez des éléments valides — chaque valeur vraie comptant pour 1.
+quand vous compterez des éléments valides - chaque valeur vraie comptant pour 1.
 Le chapitre 11, sur les conditions, rendra ce réflexe utile.
 
 <a id="04-iii-la-fonction-bool -une-valeur-est-elle- vraie"></a>
@@ -88,7 +88,7 @@ print(bool({0:0}))    # True pour n'importe quel dictionnaire non vide
 
 Le motif se répète d'un type à l'autre : **le vide et le zéro sont faux, tout le
 reste est vrai**. Un point de détail qui a son importance : `[0]` est **vraie**,
-alors que `0` est fausse — c'est la liste qui est pleine, pas la valeur qu'elle
+alors que `0` est fausse - c'est la liste qui est pleine, pas la valeur qu'elle
 contient qui compte.
 
 Retenez cette table, car elle commande les conditions : une chaîne lue au clavier

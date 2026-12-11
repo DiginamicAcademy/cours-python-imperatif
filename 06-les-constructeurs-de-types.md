@@ -66,7 +66,7 @@ affichez `type(ma_variable)`.
 ### B. Une conversion peut échouer
 
 Ces fonctions de conversion sont évidemment à utiliser dans la limite du raisonnable
-— et elles ne conversionnent que ce qui est convertible :
+- et elles ne conversionnent que ce qui est convertible :
 
 ```python
 error = int("Python") # lève une erreur
@@ -82,7 +82,7 @@ utilisateur arrive sous forme de chaîne, et se convertit donc **explicitement**
 
 ## Exercices
 
-### Exercice 5 — Types et conversions
+### Exercice 5 - Types et conversions
 
 Complétez les trois appels à `print()` du script ci-dessous, sans modifier les
 variables déjà déclarées.

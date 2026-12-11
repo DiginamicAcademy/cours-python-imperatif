@@ -9,7 +9,7 @@
 
 Une liste qui refuse qu'on la modifie, cela paraît inutile. C'est au contraire
 la structure la plus sûre du langage : impossible d'ajouter, d'oublier, de
-trier de travers. Et Python la récompense — un tuple va plus vite qu'une liste à
+trier de travers. Et Python la récompense - un tuple va plus vite qu'une liste à
 contenu identique.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
@@ -63,7 +63,7 @@ mon_tuple_mix[3][0] = 42 # Pour rappel une liste est un objet muable
 print(mon_tuple_mix)     # ('coucou', True, 45, [42, 2, 3])
 ```
 
-Lisons la ligne de droite à gauche : `mon_tuple_mix[3]` désigne la liste `[1, 2, 3]` — le tuple, lui, ne bouge pas, on ne remplace aucun de ses éléments — puis `[0] = 42` modifie **cette liste**, qui est muable. Ce que le tuple garantit, c'est la stabilité de **ses références** : ni ajout, ni retrait, ni remplacement d'un élément (`mon_tuple_mix[1] = 200` lève une `TypeError`). Ce qu'il ne garantit pas, c'est le contenu des objets muables qu'il héberge.
+Lisons la ligne de droite à gauche : `mon_tuple_mix[3]` désigne la liste `[1, 2, 3]` - le tuple, lui, ne bouge pas, on ne remplace aucun de ses éléments - puis `[0] = 42` modifie **cette liste**, qui est muable. Ce que le tuple garantit, c'est la stabilité de **ses références** : ni ajout, ni retrait, ni remplacement d'un élément (`mon_tuple_mix[1] = 200` lève une `TypeError`). Ce qu'il ne garantit pas, c'est le contenu des objets muables qu'il héberge.
 
 <a id="17-iv-quel-intérêt"></a>
 
@@ -74,14 +74,14 @@ Les tuples proposent moins de fonctionnalités mais apportent de **meilleures pe
 Trois situations où le tuple est le bon choix :
 
 - une **collection à taille fixe** : les coordonnées d'un point, un couple `(clé, valeur)`, les composantes RGB d'une couleur ;
-- une donnée que l'on veut **protéger contre la modification** — y compris par son propre code plus bas dans le fichier ;
+- une donnée que l'on veut **protéger contre la modification** - y compris par son propre code plus bas dans le fichier ;
 - un **retour multiple** depuis une fonction, comme le renvoie `enumerate()` vu au chapitre suivant.
 
 Le réflexe inverse est tout aussi simple : dès qu'il faut ajouter, retirer ou trier, on prend une liste.
 
 ## Exercices
 
-### Exercice 39 — Créer, convertir, reconvertir
+### Exercice 39 - Créer, convertir, reconvertir
 
 ```python
 # 1. Déclarez un tuple qui contient les valeurs 10, 20, 30, 40. Affichez ce tuple.
@@ -114,11 +114,11 @@ nouveau_tuple = tuple(ma_liste)
 print("Nouveau tuple :", nouveau_tuple)
 ```
 
-Essayez, pour voir, d'écrire `mon_tuple[0] = 15` à la place de l'étape 2 : Python répond `TypeError: 'tuple' object does not support item assignment`. C'est le message que vous chercherez un jour sans le comprendre — autant le croiser maintenant, dans un exercice où il n'a rien de grave.
+Essayez, pour voir, d'écrire `mon_tuple[0] = 15` à la place de l'étape 2 : Python répond `TypeError: 'tuple' object does not support item assignment`. C'est le message que vous chercherez un jour sans le comprendre - autant le croiser maintenant, dans un exercice où il n'a rien de grave.
 
 </details>
 
-### Exercice 40 — Modifier sans modifier
+### Exercice 40 - Modifier sans modifier
 
 ```python
 # 1. Déclarez un tuple qui contient une chaîne de caractères, un nombre et une liste. Affichez ce tuple.
@@ -145,11 +145,11 @@ print("Tuple après modification indirecte :", mon_tuple_mix)
 # La ligne ci-dessus lève une erreur car les tuples sont immuables
 ```
 
-**Réponse à la question 3.** La ligne décommentée lève une `TypeError`, exactement comme à l'exercice précédent. La nuance est là, et c'est tout l'enjeu de l'exercice : l'étape 2 **passe**, alors qu'elle change ce qui s'affiche. Le tuple n'a pas été touché — ses trois références sont les mêmes — c'est la liste qu'il désigne qui a changé de contenu. Immuable veut dire « ses éléments ne bougent pas », pas « rien de ce qu'il montre ne bouge ».
+**Réponse à la question 3.** La ligne décommentée lève une `TypeError`, exactement comme à l'exercice précédent. La nuance est là, et c'est tout l'enjeu de l'exercice : l'étape 2 **passe**, alors qu'elle change ce qui s'affiche. Le tuple n'a pas été touché - ses trois références sont les mêmes - c'est la liste qu'il désigne qui a changé de contenu. Immuable veut dire « ses éléments ne bougent pas », pas « rien de ce qu'il montre ne bouge ».
 
 </details>
 
-### Exercice 41 — Tuple ou liste, la course (facultatif)
+### Exercice 41 - Tuple ou liste, la course (facultatif)
 
 ```python
 # 1. Déclarez un tuple qui contient les nombres de 1 à 1000 : appelez la fonction range() pour le construire.
@@ -192,7 +192,7 @@ print("Temps de création du tuple :", temps_tuple)
 
 **Lisez le résultat avec honnêteté.** À 1000 éléments, les deux durées se chiffrent en millionièmes de seconde : le premier tour peut très bien donner la liste plus rapide, le second le tuple, sans que cela veuille dire quoi que ce soit. La machine est occupée, le premier appel prépare aussi le terrain. Ce n'est pas un échec de l'exercice, c'est une leçon sur les mesures : avant de conclure, montez à un million d'éléments et relancez plusieurs fois.
 
-Ce que l'on vérifie alors, et qui est stable, c'est l'affirmation du chapitre : à contenu égal, un tuple se crée plus vite et occupe moins de mémoire qu'une liste — Python n'a pas à prévoir de place pour des ajouts futurs.
+Ce que l'on vérifie alors, et qui est stable, c'est l'affirmation du chapitre : à contenu égal, un tuple se crée plus vite et occupe moins de mémoire qu'une liste - Python n'a pas à prévoir de place pour des ajouts futurs.
 
 </details>
 

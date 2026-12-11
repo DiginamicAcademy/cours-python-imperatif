@@ -91,7 +91,7 @@ print(union) # {'rhubarbe', 'kaki', 'orange', 'banane', 'poire', 'pomme'}
 
 ## Exercices
 
-### Exercice 42 — Union, éléments communs, éléments distincts
+### Exercice 42 - Union, éléments communs, éléments distincts
 
 ```python
 # En appelant une méthode de set :
@@ -122,7 +122,7 @@ print(set_1.intersection(set_2))
 print(set_1.symmetric_difference(set_2))
 ```
 
-Deux particularités de ce jeu de données méritent un arrêt : `True` et `1` d'une part, `False` et `0` d'autre part, se valent en Python — un set contenant `True` et `1` ne garderait qu'une de ces deux valeurs. Et `2` (entier) comme `2.2` (flottant) sont deux valeurs différentes, toutes deux conservées.
+Deux particularités de ce jeu de données méritent un arrêt : `True` et `1` d'une part, `False` et `0` d'autre part, se valent en Python - un set contenant `True` et `1` ne garderait qu'une de ces deux valeurs. Et `2` (entier) comme `2.2` (flottant) sont deux valeurs différentes, toutes deux conservées.
 
 </details>
 

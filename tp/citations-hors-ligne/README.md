@@ -8,10 +8,10 @@ Une seule ligne change dans vos programmes :
 
 | Votre code | Source des citations |
 | --- | --- |
-| `from quote import quote` | en ligne — `pip install quote certifi`, accès réseau requis |
-| `from quote_offline import quote` | ici — rien à installer, aucun réseau |
+| `from quote import quote` | en ligne - `pip install quote certifi`, accès réseau requis |
+| `from quote_offline import quote` | ici - rien à installer, aucun réseau |
 
-Copiez `quote_offline.py` à côté de votre programme (ou travaillez depuis ce dossier). La fonction rendue a la même forme que celle du paquet : `quote(auteur, limit=30)` renvoie une liste de dictionnaires à trois clés — `quote` (le texte), `book` (le livre d'origine, parfois vide), `author`. Tout le reste de votre code s'en moque : c'est tout l'intérêt du montage.
+Copiez `quote_offline.py` à côté de votre programme (ou travaillez depuis ce dossier). La fonction rendue a la même forme que celle du paquet : `quote(auteur, limit=30)` renvoie une liste de dictionnaires à trois clés - `quote` (le texte), `book` (le livre d'origine, parfois vide), `author`. Tout le reste de votre code s'en moque : c'est tout l'intérêt du montage.
 
 Deux différences à connaître, quand même :
 
@@ -20,7 +20,7 @@ Deux différences à connaître, quand même :
 
 ## Contenu attendu
 
-**Un fichier `.json` par auteur — seize fichiers**, un par auteur de l'approfondissement du TP :
+**Un fichier `.json` par auteur - seize fichiers**, un par auteur de l'approfondissement du TP :
 
 | | |
 | --- | --- |

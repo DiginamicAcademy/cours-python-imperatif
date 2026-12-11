@@ -113,7 +113,7 @@ hello = "Hello World"
 print(hello.__len__())
 ```
 
-On appelle une **méthode** — ici `__len__()`, qui renvoie la longueur de la chaîne —
+On appelle une **méthode** - ici `__len__()`, qui renvoie la longueur de la chaîne -
 directement sur la valeur. Vous avez rencontré ce vocabulaire au chapitre 00.1 :
 une variable Python possède des caractéristiques et sait faire des choses. Nous
 n'irons pas plus loin sur ce point dans ce cours, mais gardez-le en tête : quand
@@ -121,7 +121,7 @@ vous écrivez `ma_chaine.upper()`, vous utilisez exactement le même mécanisme.
 
 ## Exercices
 
-### Exercice 1 — Créer ses premières variables
+### Exercice 1 - Créer ses premières variables
 
 Complétez le script suivant, puis exécutez-le.
 
@@ -158,12 +158,12 @@ print(prenom, age, majeur, voie)
 ```
 
 Remarquez deux pièges : le booléen s'écrit `True` avec une majuscule (le `true` des
-autres langages lèverait une erreur), et le nombre à virgule s'écrit avec un point —
+autres langages lèverait une erreur), et le nombre à virgule s'écrit avec un point -
 `9,75` serait interprété comme deux valeurs séparées par une virgule.
 
 </details>
 
-### Exercice 2 — Repérer les noms invalides
+### Exercice 2 - Repérer les noms invalides
 
 Le script ci-dessous ne s'exécute pas : certaines déclarations portent un nom de
 variable invalide. Supprimez-les, jusqu'à ce que le script s'exécute sans erreur.

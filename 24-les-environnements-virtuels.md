@@ -70,7 +70,7 @@ deactivate
 
 ## Exercices
 
-### Exercice 51 — Création et activation d'un environnement virtuel
+### Exercice 51 - Création et activation d'un environnement virtuel
 
 1. Ouvrez un terminal.
 2. Créez un environnement virtuel nommé `myenv` en utilisant Python 3.11.
@@ -99,7 +99,7 @@ python -c "import sys; print(sys.executable)"
 
 </details>
 
-### Exercice 52 — Installation de packages dans l'environnement virtuel
+### Exercice 52 - Installation de packages dans l'environnement virtuel
 
 1. Assurez-vous que l'environnement virtuel `myenv` est activé.
 2. Installez les packages `requests` et `flask`.
@@ -118,7 +118,7 @@ pip list
 
 </details>
 
-### Exercice 53 — Désactivation de l'environnement virtuel
+### Exercice 53 - Désactivation de l'environnement virtuel
 
 1. Avec l'environnement virtuel `myenv` activé, désactivez l'environnement.
 2. Vérifiez que l'environnement virtuel est désactivé, puis affichez de nouveau la liste des packages installés.

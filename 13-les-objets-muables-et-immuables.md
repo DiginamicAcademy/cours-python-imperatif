@@ -31,7 +31,7 @@ Exemples d'objets muables :
 - dictionnaires
 - sets
 
-Concrètement : l'objet est modifié **là où il est**. Partout où il est déjà référencé, on voit le changement — inutile de réaffecter la variable.
+Concrètement : l'objet est modifié **là où il est**. Partout où il est déjà référencé, on voit le changement - inutile de réaffecter la variable.
 
 <a id="13-ii-les-objets-immuables"></a>
 
@@ -69,7 +69,7 @@ print(liste_muable) # La liste sera triée en mémoire et changée pour toujours
 
 La première ligne qui « n'a rien fait » est en réalité une ligne qui a **produit une nouvelle chaîne, puis l'a jetée** : personne n'a rangeé le résultat. Le `print()` affiche donc l'originale.
 
-Pour corriger notre `.upper()`, il va nous falloir stocker le résultat dans une variable — qui peut être la même.
+Pour corriger notre `.upper()`, il va nous falloir stocker le résultat dans une variable - qui peut être la même.
 
 ```python
 string_immuable = "coucou ca va ?"

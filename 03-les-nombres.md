@@ -12,16 +12,16 @@ sait pas faire.
 
 Au programme :
 
-- [I. Les nombres entiers — `int`](#03-i-les-nombres-entiers--int)
-- [II. Les nombres décimaux — `float`](#03-ii-les-nombres-décimaux--float)
+- [I. Les nombres entiers - `int`](#03-i-les-nombres-entiers--int)
+- [II. Les nombres décimaux - `float`](#03-ii-les-nombres-décimaux--float)
 
 <a id="03-i-les-nombres-entiers--int"></a>
 
-## I. Les nombres entiers — `int`
+## I. Les nombres entiers - `int`
 
 ### A. Écrire un entier
 
-Un **entier** — *integer*, type `int` — s'initialise simplement. Sa longueur ne se
+Un **entier** - *integer*, type `int` - s'initialise simplement. Sa longueur ne se
 limite pas à ce que peut contenir un registre du processeur : elle dépend de la
 mémoire disponible sur votre machine. Vous pouvez écrire des entiers **positifs**
 comme **négatifs**, aussi grands que nécessaire.
@@ -45,7 +45,7 @@ Il s'agit bien de la **même valeur** : les underscores sont ignorés par
 l'interpréteur, ils n'apparaissent pas à l'affichage. C'est un commentaire écrit
 dans le nombre.
 
-Les négatifs se comportent identiquement — y compris avec des séparateurs absurdes,
+Les négatifs se comportent identiquement - y compris avec des séparateurs absurdes,
 que l'on évite en pratique :
 
 ```python
@@ -56,7 +56,7 @@ print(nombre_entier_negatif, nombre_entier_negatif_simplifie)
 
 <a id="03-ii-les-nombres-décimaux--float"></a>
 
-## II. Les nombres décimaux — `float`
+## II. Les nombres décimaux - `float`
 
 ### A. Écrire un flottant
 
@@ -85,7 +85,7 @@ print(flottant_negatif, flottant_negatif_simplifie)
 ```
 
 Notez l'écriture `-23.0` : un `.` suivi d'un `0` suffit à faire de `-23` un
-flottant et non un entier. C'est le type, pas la valeur, qui change — et le type
+flottant et non un entier. C'est le type, pas la valeur, qui change - et le type
 déterminera ce que vous pourrez faire du nombre.
 
 > ⚠️ **Un flottant n'est pas une décimale exacte**

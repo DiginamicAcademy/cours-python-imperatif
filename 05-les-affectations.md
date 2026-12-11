@@ -97,7 +97,7 @@ termes évidents, reprenez-la en lignes séparées.
 
 ## Exercices
 
-### Exercice 3 — Affectations multiple et parallèle
+### Exercice 3 - Affectations multiple et parallèle
 
 - Déclarez trois variables et affectez-leur la même valeur, en une seule ligne.
 - Déclarez deux variables `message1` et `message2` et affectez-leur deux chaînes de caractères différentes en même temps.
@@ -121,7 +121,7 @@ langage, il faudrait une troisième variable.
 
 </details>
 
-### Exercice 4 — Échanger deux variables
+### Exercice 4 - Échanger deux variables
 
 Échangez les valeurs des deux variables ci-dessous, d'abord à l'aide d'une
 troisième variable, puis sans variable supplémentaire.

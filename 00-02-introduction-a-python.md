@@ -31,11 +31,11 @@ Concrètement, cela change deux choses dans votre quotidien de débutant :
 - vous écrivez un fichier `.py` et vous le lancez directement, sans étape de
   compilation ;
 - l'interpréteur s'arrête au moment où il rencontre le problème et affiche un
-  message d'erreur — souvent bavard, toujours lisible — qui dit où chercher.
+  message d'erreur - souvent bavard, toujours lisible - qui dit où chercher.
 
 Le prix de ce confort : un programme interprété s'exécute généralement moins vite
 qu'un programme compilé. Pour l'immense majorité des scripts d'entreprise, la
-différence est imperceptible — et le temps gagné à écrire le code est bien
+différence est imperceptible - et le temps gagné à écrire le code est bien
 supérieur au temps perdu à l'exécuter.
 
 <a id="0002-ii-ce-qui-fait-la-force-de-python"></a>

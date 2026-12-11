@@ -1,6 +1,6 @@
-# Travaux pratiques — mode d'emploi
+# Travaux pratiques - mode d'emploi
 
-Les exercices du cours **se trouvent dans les chapitres**, à l'endroit du cours qui enseigne la notion qu'ils pratiquent. Chacun porte un titre de la forme « Exercice N — … », et sa correction se déplie sous l'énoncé avec « Voir la correction ». Il n'y a donc rien à ouvrir ici pour travailler : on suit le chapitre.
+Les exercices du cours **se trouvent dans les chapitres**, à l'endroit du cours qui enseigne la notion qu'ils pratiquent. Chacun porte un titre de la forme « Exercice N - … », et sa correction se déplie sous l'énoncé avec « Voir la correction ». Il n'y a donc rien à ouvrir ici pour travailler : on suit le chapitre.
 
 Ce dossier garde le **TP de fin de cours**, qui porte sur l'ensemble du programme. Il est **noté**, et sa correction n'est pas publiée.
 
@@ -21,4 +21,4 @@ Ce dossier garde le **TP de fin de cours**, qui porte sur l'ensemble du programm
 
 ## Où puiser dans le cours
 
-Les rappels de chapitres utiles sont renvoyés un par un en pied d'énoncé. Les deux gestes que ce cours n'a pas enseignés — ouvrir un fichier, lire un CSV (Comma-Separated Values) — sont expliqués dans l'énoncé lui-même, en une demi-page.
+Les rappels de chapitres utiles sont renvoyés un par un en pied d'énoncé. Les deux gestes que ce cours n'a pas enseignés - ouvrir un fichier, lire un CSV (Comma-Separated Values) - sont expliqués dans l'énoncé lui-même, en une demi-page.

@@ -6,7 +6,7 @@
 
 Une chaîne sait faire beaucoup plus que se laisser afficher : elle se met en casse,
 se découpe, se cherche, se compte. C'est votre premier contact avec les méthodes
-portées par un objet — et l'atelier qui suit va vous le faire prendre aux doigts.
+portées par un objet - et l'atelier qui suit va vous le faire prendre aux doigts.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
 
@@ -24,7 +24,7 @@ Au programme :
 
 ## I. Les méthodes liées à la casse
 
-La **casse** — *case* en anglais — décrit ce qui a trait aux lettres majuscules et
+La **casse** - *case* en anglais - décrit ce qui a trait aux lettres majuscules et
 minuscules. Python propose plusieurs méthodes pour transformer une chaîne et modifier
 sa casse.
 
@@ -248,7 +248,7 @@ Le premier résultat est attendu : la chaîne commence par un `J` majuscule, et
 comparaison respecte la casse.
 
 > 💡 **Usage concret** : déterminer si un fichier reçu est bien une image, c'est-à-dire
-> si son nom se termine par `.png`, `.jpg` ou `.gif` — avec `endswith()`.
+> si son nom se termine par `.png`, `.jpg` ou `.gif` - avec `endswith()`.
 
 <a id="08-vii-la-fonction-help"></a>
 
@@ -269,7 +269,7 @@ La liste complète des méthodes de chaîne est rappelée dans l'annexe
 
 ## Exercices
 
-### Exercice 8 — Chaîner les remplacements
+### Exercice 8 - Chaîner les remplacements
 
 En chaînant la méthode `replace()`, remplacez les morceaux de la phrase suivante pour obtenir
 `Au clair du soleil`, puis affichez le résultat.
@@ -296,7 +296,7 @@ vos chaînages dans l'ordre où les opérations ont du sens, et vérifiez le ré
 
 </details>
 
-### Exercice 9 — Compter une lettre
+### Exercice 9 - Compter une lettre
 
 Comptez les occurrences de la lettre `e` dans la phrase suivante, puis affichez le résultat.
 
@@ -319,7 +319,7 @@ d'abord : `phrase.lower().count('e')`.
 
 </details>
 
-### Exercice 10 — Nettoyer une chaîne
+### Exercice 10 - Nettoyer une chaîne
 
 Nettoyez la chaîne suivante pour qu'elle devienne exactement `Python c'est trop
 cool`. **Une seule ligne de code** est autorisée pour ce nettoyage, puis affichez
@@ -347,13 +347,13 @@ Quatre opérations, dans cet ordre :
 3. `strip()` : les espaces devenus superflus aux deux extrémités sont retirés ;
 4. `capitalize()` : la majuscule initiale, et rien d'autre.
 
-Sans le `strip()` final, le résultat garderait des espaces de fin — invisibles à
+Sans le `strip()` final, le résultat garderait des espaces de fin - invisibles à
 l'écran, bien présents dans une comparaison. C'est le piège classique de tout nettoyage
 de saisie.
 
 </details>
 
-### Exercice 11 — Compter des phrases
+### Exercice 11 - Compter des phrases
 
 Comptez le nombre de phrases dans ce texte, puis affichez le résultat.
 
@@ -372,7 +372,7 @@ print(texte_super_interessant.count('.'))
 ```
 
 C'est la réponse attendue à ce stade du cours : compter les points. Mais regardez ce
-que compte vraiment cette ligne — elle ne compte pas des phrases, elle compte des
+que compte vraiment cette ligne - elle ne compte pas des phrases, elle compte des
 points. Un texte contenant des abréviations (`M. Dupont`, `etc.`), des initiales ou des
 nombres décimaux fausserait le résultat.
 

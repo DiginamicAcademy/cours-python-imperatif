@@ -36,14 +36,14 @@ style: |
   .hljs-subst, .hljs-variable, .hljs-params, .hljs-attr, .hljs-meta,
   .hljs-punctuation, .hljs-operator {color: inherit !important}
 paginate: true
-header: "Python impératif — les fondamentaux"
+header: "Python impératif - les fondamentaux"
 footer: "![height:20px](assets/Logo-diginamic-color-blk.png)"
 
 ---
 
 <!-- _class: lead -->
 
-# Python impératif — les fondamentaux
+# Python impératif - les fondamentaux
 
 ## De la variable à l'environnement virtuel
 
@@ -51,7 +51,7 @@ footer: "![height:20px](assets/Logo-diginamic-color-blk.png)"
 
 <!-- _class: statement -->
 
-> On n'apprend pas Python. On apprend à décrire des étapes, et Python exécute ce qu'on écrit — littéralement.
+> On n'apprend pas Python. On apprend à décrire des étapes, et Python exécute ce qu'on écrit - littéralement.
 
 ---
 
@@ -317,7 +317,7 @@ print(simple_quote)
 
 - **Triples quotes** `"""…"""` ou `'''…'''` : chaîne multilignes qui conserve la mise en forme.
 - `\n`, `\t`, `\b` : le `\` **échappe** le caractère suivant.
-- `r"…"` : chaîne **brute**, les anti-slashs restent littéraux — précieux pour les chemins Windows.
+- `r"…"` : chaîne **brute**, les anti-slashs restent littéraux - précieux pour les chemins Windows.
 - Pour écrire un anti-slash dans une chaîne normale, on écrit `\\`.
 
 ---
@@ -391,7 +391,7 @@ print(True + 3)
 
 - **Affectation simple** : `a = 2`.
 - **Multiple** : une seule valeur pour plusieurs noms.
-- **Parallèle** : plusieurs valeurs, plusieurs noms, sur la même ligne — avec des entiers, un tuple, ou un dictionnaire.
+- **Parallèle** : plusieurs valeurs, plusieurs noms, sur la même ligne - avec des entiers, un tuple, ou un dictionnaire.
 
 ```python
 a = b = c = 0    # multiple : une valeur pour trois noms
@@ -612,9 +612,9 @@ print(join) # "1, 2, 3, 4, 5"
 ## 4. Contrôler, compter, chercher
 
 - Contrôler : `islower()`, `isupper()`, `isdigit()`, `startswith()`, `endswith()`.
-- Compter : `count()` — respecte la casse, recherche littérale.
+- Compter : `count()` - respecte la casse, recherche littérale.
 - Chercher : `find()` et `rfind()` renvoient l'**index**, ou `-1` ; `index()` **lève une erreur**.
-- `isdigit()` est le contrôle réflexe avant une conversion — le chapitre 11 l'utilisera.
+- `isdigit()` est le contrôle réflexe avant une conversion - le chapitre 11 l'utilisera.
 
 La règle du parcours : une méthode qui peut échouer a souvent une variante tolérante.
 
@@ -998,7 +998,7 @@ Un collègue écrit `notes.sort()` puis `print(sorted(notes))` et s'étonne du r
 | Retirer par index (et récupérer) | `pop()` |
 | Connaître la longueur | `len()` |
 | Chercher une valeur | `index()`, `count()` |
-| Trier sur place | `sort()` — et `sorted()` pour une copie |
+| Trier sur place | `sort()` - et `sorted()` pour une copie |
 | Filtrer | `filter()` |
 | Passer de la chaîne à la liste | `split()` / `join()` |
 | Produire une suite de nombres | `range()` |
@@ -1046,7 +1046,7 @@ print(ma_liste[:2])    # [1, 2] - depuis le début jusqu'à l'index 2 exclu
 print(ma_liste[2:-1])  # [3, 4, 5] - depuis l'index 2 jusqu'au dernier élément exclu (-1 représente le dernier élément)
 ```
 
-**Début inclus, fin exclue** — la convention de Python partout où l'on découpe.
+**Début inclus, fin exclue** - la convention de Python partout où l'on découpe.
 
 ---
 
@@ -1274,8 +1274,8 @@ Compact ne rime pas avec qualité.
 
 | Ce qu'on veut faire | Comment |
 |---|---|
-| Créer | `{ "clé": valeur }` — ordonné et muable, clés uniques |
-| Lire | `dict[clé]` — erreur si la clé manque |
+| Créer | `{ "clé": valeur }` - ordonné et muable, clés uniques |
+| Lire | `dict[clé]` - erreur si la clé manque |
 | Lire prudemment | `dict.get(clé, message)` |
 | Modifier | `dict[clé] = valeur` |
 | Ajouter | `dict["nouvelle"] = valeur` (créée à la volée) |
@@ -1405,8 +1405,8 @@ mon_tuple: tuple[int, int, int] = (1, 2, 3)   # tuple[type, type, type]
 mon_tuple_mix = ("coucou", True, 45, [1, 2, 3])
 ```
 
-- Comme une liste : types différents, collections imbriquées, **ordonné** — `mon_tuple[0]` vaut `1`, `mon_tuple[-1]` vaut `3`.
-- Ce qui change est ce que vous avez le droit de faire **après** : ni ajout, ni retrait, ni remplacement — `mon_tuple_mix[1] = 200` lève une `TypeError`.
+- Comme une liste : types différents, collections imbriquées, **ordonné** - `mon_tuple[0]` vaut `1`, `mon_tuple[-1]` vaut `3`.
+- Ce qui change est ce que vous avez le droit de faire **après** : ni ajout, ni retrait, ni remplacement - `mon_tuple_mix[1] = 200` lève une `TypeError`.
 
 ---
 
@@ -1453,7 +1453,7 @@ Le tuple garantit ses **références**, pas le contenu des objets muables qu'il 
 
 - Définition : `{1, 2, "coucou", "pomme"}` ; `set()` pour un set **vide**.
 - On le type `set[str]` : `tags: set[str] = {"a", "b"}`.
-- **Valeurs identiques interdites** — et pas d'index.
+- **Valeurs identiques interdites** - et pas d'index.
 - Un set ne peut contenir que des éléments **hachables** : pas de liste à l'intérieur.
 
 | Opération | Code |
@@ -1522,7 +1522,7 @@ print(increment(2))
 
 `-> int` annonce ce que la fonction rend. C'est une annotation, pas une contrainte.
 
-Une fonction retourne **toujours** quelque chose : sans `return`, elle retourne `None` — la valeur du rien en Python.
+Une fonction retourne **toujours** quelque chose : sans `return`, elle retourne `None` - la valeur du rien en Python.
 
 ---
 
@@ -1542,10 +1542,10 @@ Tous obligatoires, tous par défaut, ou un mélange des deux : trois formes, à
 (lambda x, y: x + y)(2, 4)
 ```
 
-- Une fonction **sans nom**, écrite en une expression — le `filter()` du chapitre 14 en exigeait une.
+- Une fonction **sans nom**, écrite en une expression - le `filter()` du chapitre 14 en exigeait une.
 - Un objet **muable** passé à une fonction peut être modifié à l'intérieur : le changement se voit dehors.
 - Une fonction **récursive** s'appelle elle-même : prévoir un cas d'arrêt, sinon Python s'arrête lui-même.
-- Réflexe : si une fonction modifie son argument, on l'écrit — dans son nom ou dans sa documentation.
+- Réflexe : si une fonction modifie son argument, on l'écrit - dans son nom ou dans sa documentation.
 
 ---
 <!-- _class: exercise -->
@@ -1693,7 +1693,7 @@ def addition(a: Nombre, b: Nombre) -> Nombre:
 | D | Booléens `bool`            | I | Paramètres optionnels             |
 | E | Listes                     | J | Objets personnalisés              |
 
-Un exemple par famille dans le chapitre — les annotations se lisent au-dessus du code qu'elles décrivent.
+Un exemple par famille dans le chapitre - les annotations se lisent au-dessus du code qu'elles décrivent.
 
 ---
 
@@ -1748,7 +1748,7 @@ def aire(longueur: float, largeur: float) -> float:
     return longueur * largeur
 ```
 
-Une **string documentation**, placée dans le bloc d'instructions — accessible par `help()`.
+Une **string documentation**, placée dans le bloc d'instructions - accessible par `help()`.
 
 ---
 
@@ -1762,7 +1762,7 @@ def diviser(a: int, b: int) -> float:
     return a / b
 ```
 
-La signature dit **qui** on appelle, elle ne dit pas **quand ça casse**. Une section `Raises:` dans la docstring le dit — et se lit par `help()`.
+La signature dit **qui** on appelle, elle ne dit pas **quand ça casse**. Une section `Raises:` dans la docstring le dit - et se lit par `help()`.
 
 Les quatre rubriques d'un fichier : **en-tête du module**, **docstring de chaque fonction publique**, **commentaires aux endroits non évidents** (le pourquoi), **annotations de type**. Et la règle qui les précède : on documente **après** que ça marche.
 
@@ -1902,7 +1902,7 @@ deactivate
 
 ## Le travail de fin de cours
 
-**TP-01 — Analyser deux jeux de données**
+**TP-01 - Analyser deux jeux de données**
 
 - Un premier exercice sur trente citations d'un auteur, un second sur le Titanic avec le seul module `csv`.
 - **En dehors des séances**, plus un approfondissement.
@@ -1913,7 +1913,7 @@ deactivate
 
 <!-- _class: lead -->
 
-# Python impératif — les fondamentaux
+# Python impératif - les fondamentaux
 
 ## De la variable à l'environnement virtuel
 

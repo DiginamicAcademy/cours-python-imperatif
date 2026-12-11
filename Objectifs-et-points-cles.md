@@ -174,7 +174,7 @@ Chaque chapitre du support n'en porte plus que le renvoi.
 - `12` et `int(12)` sont équivalents ; on écrit `12`, plus lisible.
 - Les noms de types servent aussi de **fonctions de conversion** : `str()`, `int()`,
   `float()`, `bool()`.
-- Une conversion impossible lève une **erreur explicite** — `int("Python")` — qu'il
+- Une conversion impossible lève une **erreur explicite** - `int("Python")` - qu'il
   faut lire, pas redouter.
 - `type(valeur)` est le réflexe de contrôle : dans le doute, affichez le type.
 
@@ -192,7 +192,7 @@ Chaque chapitre du support n'en porte plus que le renvoi.
 - `input()` **lit une ligne du terminal** et rend son contenu ; le texte en argument
   sert d'invite.
 - Le retour d'`input()` est **toujours une chaîne**, même pour `42`.
-- Une conversion explicite — `int()`, `float()` — précède tout calcul sur une saisie.
+- Une conversion explicite - `int()`, `float()` - précède tout calcul sur une saisie.
 - La forme courante est emboîtée : `int(input("... : "))`.
 - Sans conversion, une saisie non numérique fait échouer le programme : c'est le
   comportement attendu à ce stade, et le chapitre 11 permettra de s'en prémunir.
@@ -232,7 +232,7 @@ Chaque chapitre du support n'en porte plus que le renvoi.
 
 ### Points clés
 
-- Sept opérateurs arithmétiques : `+` `-` `/` `*` `%` `//` `**` — dont deux posent des questions différentes d'une simple division.
+- Sept opérateurs arithmétiques : `+` `-` `/` `*` `%` `//` `**` - dont deux posent des questions différentes d'une simple division.
 - Une bibliothèque standard comme `math` s'importe puis s'appelle avec un point : `math.sqrt()`.
 - Les assignations composées (`+=`, `-=`, `*=`, `/=`, `%=`) mettent une variable à jour à partir d'elle-même ; `x++` n'existe pas en Python.
 - Comparer s'écrit `==`, assigner s'écrit `=`, et `is` ne compare pas la valeur mais l'objet.
@@ -287,10 +287,10 @@ Chaque chapitre du support n'en porte plus que le renvoi.
 ### Points clés
 
 - Un module est un fichier Python contenant des fonctions ; la bibliothèque standard est installée avec Python, rien à télécharger.
-- `import random as rd` renomme, `from random import randint` isole une fonction — et expose à l'écraser par une variable du même nom. La forme explicite `random.randint()` reste la bonne pratique.
+- `import random as rd` renomme, `from random import randint` isole une fonction - et expose à l'écraser par une variable du même nom. La forme explicite `random.randint()` reste la bonne pratique.
 - `pathlib.Path` remplace avantageusement `os.path` : un chemin est un objet, pas une chaîne, et `/` construit les chemins sur tous les systèmes.
 - `dir()` liste ce qu'un module contient, `help()` documente une fonction précise.
-- Un simple `.py` devient un module importable — à condition de ne pas lui donner le nom d'un module standard.
+- Un simple `.py` devient un module importable - à condition de ne pas lui donner le nom d'un module standard.
 
 ## 13 - Les objets muables et immuables
 
@@ -303,8 +303,8 @@ Chaque chapitre du support n'en porte plus que le renvoi.
 
 ### Points clés
 
-- Muables : listes, dictionnaires, sets — modifiés **en mémoire**, visibles partout où l'objet circule.
-- Immuables : chaînes, nombres, tuples — l'original reste intact, le résultat **se récupère** dans une variable.
+- Muables : listes, dictionnaires, sets - modifiés **en mémoire**, visibles partout où l'objet circule.
+- Immuables : chaînes, nombres, tuples - l'original reste intact, le résultat **se récupère** dans une variable.
 - Une méthode appelée sans affectation sur un objet immuable n'est pas perdue : elle est exécutée, puis son résultat est jeté.
 - Réaffecter la même variable (`x = x.upper()`) est équivalent à créer `nouvelle_x` : c'est une question de lisibilité, pas de fonctionnement.
 - En cas de doute sur une méthode, on affiche l'objet après l'appel : la muabilité se vérifie en deux lignes.
@@ -322,7 +322,7 @@ Chaque chapitre du support n'en porte plus que le renvoi.
 
 - Une liste est **ordonnée** (index de `0` au dernier) et **muable** : les méthodes la modifient en place.
 - Ajouter : `append()` en fin, `extend()` plusieurs d'un coup, `insert(index, valeur)` à une position précise.
-- Retirer : `remove(valeur)` sur la première occurrence trouvée, `pop(index)` par position — et `pop()` retourne ce qu'il retire.
+- Retirer : `remove(valeur)` sur la première occurrence trouvée, `pop(index)` par position - et `pop()` retourne ce qu'il retire.
 - Une slice est `début inclus, fin exclue` ; les bornes peuvent être omises, négatives, et un troisième index donne le pas (`[::-1]` retourne).
 - `sort()` trie sur place et retourne `None` ; `sorted()` retourne une nouvelle liste.
 - `range()` et les slices partagent la même convention de borne exclue, et `range()` s'affiche avec `list()`.
@@ -339,7 +339,7 @@ Chaque chapitre du support n'en porte plus que le renvoi.
 ### Points clés
 
 - `for` parcourt une collection (liste, chaîne, tuple, `range`) sans compteur ; `while` répète tant qu'une condition tient.
-- `enumerate()` donne l'index et la valeur dans le même tour — c'est la bonne réponse à « j'ai besoin de la position ».
+- `enumerate()` donne l'index et la valeur dans le même tour - c'est la bonne réponse à « j'ai besoin de la position ».
 - Une boucle `while` doit **modifier** ce que teste sa condition, sinon elle ne s'arrête jamais.
 - `continue` saute la fin du tour en cours, `break` quitte la boucle ; le `else` d'une boucle s'exécute si aucun `break` n'a eu lieu.
 - Une compréhension de liste fabrique une **nouvelle** liste ; compacte n'est pas synonyme de lisible.
@@ -412,7 +412,7 @@ Chaque chapitre du support n'en porte plus que le renvoi.
 - `return` renvoie une valeur **et sort** de la fonction : le code placé après n'est jamais exécuté.
 - Sans `return`, une fonction retourne quand même quelque chose : `None`.
 - Les paramètres par défaut se déclarent **après** les paramètres obligatoires.
-- L'espace local voit l'espace global, l'inverse est faux — mais un objet muable de l'espace global reste modifiable depuis la fonction.
+- L'espace local voit l'espace global, l'inverse est faux - mais un objet muable de l'espace global reste modifiable depuis la fonction.
 - Une fonction récursive s'appelle elle-même et a besoin d'un cas d'arrêt, sinon elle tourne jusqu'à l'épuisement.
 
 ## 20 - Les arguments flexibles
@@ -430,13 +430,13 @@ Chaque chapitre du support n'en porte plus que le renvoi.
 - Dans une signature, l'ordre est figé : arguments normaux, puis `*args`, puis `**kwargs`.
 - Les deux peuvent rester vides : rien n'oblige l'appelant à fournir quelque chose.
 - `**kwargs` se parcourt avec `.items()`, comme n'importe quel dictionnaire.
-- Cette souplesse sert aux wrappers, aux fonctions de log et aux fonctions utilitaires — pas à masquer une signature mal pensée.
+- Cette souplesse sert aux wrappers, aux fonctions de log et aux fonctions utilitaires - pas à masquer une signature mal pensée.
 
 ## 21 - Les annotations de type
 
 À l'issue de ce chapitre, vous serez capable de :
 
-- **Expliquer** ce qu'une annotation de type change — et ce qu'elle ne change pas — à l'exécution d'un programme.
+- **Expliquer** ce qu'une annotation de type change - et ce qu'elle ne change pas - à l'exécution d'un programme.
 - **Annoter** une variable, un paramètre et une valeur de retour.
 - **Annoncer** plusieurs types possibles pour une même valeur.
 - **Annoter** des collections et des objets de classe.
@@ -446,7 +446,7 @@ Chaque chapitre du support n'en porte plus que le renvoi.
 - Une annotation de type est **facultative et sans effet à l'exécution** : elle documente et arme les outils, elle ne corrige rien par elle-même.
 - Elle se place sur les variables (`x: int = 4`), les paramètres (`a: int`) et la valeur de retour (`-> int`).
 - Depuis Python 3.10, `int | str` annonce « l'un ou l'autre », sans passer par `Union` ; on peut donner un nom à ce couple (`Nombre = int | float`).
-- Une collection annotée indique aussi son contenu : `List[int]`, `Tuple[float, float]`, `Dict[str, str]` — ou leurs équivalents en minuscules `list[int]`, `tuple[...]`, `dict[...]`.
+- Une collection annotée indique aussi son contenu : `List[int]`, `Tuple[float, float]`, `Dict[str, str]` - ou leurs équivalents en minuscules `list[int]`, `tuple[...]`, `dict[...]`.
 - `Optional[str]` annonce « une chaîne, ou `None` » ; `-> None` annonce une fonction qui ne retourne rien d'exploitable.
 
 ## 22 - Les différentes documentations
@@ -461,7 +461,7 @@ Chaque chapitre du support n'en porte plus que le renvoi.
 ### Points clés
 
 - Un commentaire s'adresse à qui **lit le code** ; il ne participe pas à la documentation générée automatiquement.
-- Une docstring est une **chaîne placée dans le code source** — en tête de module, sous la signature d'une fonction, sous l'en-tête d'une classe — et elle sert à la documentation automatique.
+- Une docstring est une **chaîne placée dans le code source** - en tête de module, sous la signature d'une fonction, sous l'en-tête d'une classe - et elle sert à la documentation automatique.
 - Une docstring de fonction complète annonce les `Args`, le `Returns` et les `Raises`.
 - Une variable peu évidente se documente d'un commentaire en fin de ligne, à côté de son annotation de type.
 - Les annotations de type documentent sans être de la documentation explicite : elles indiquent le type attendu, pas l'intention.
@@ -502,5 +502,5 @@ Chaque chapitre du support n'en porte plus que le renvoi.
 - Un environnement virtuel est un Python **indépendant** de celui du système, avec ses propres bibliothèques, choisies selon le projet.
 - `py -3.11 -m venv env` crée l'environnement ; la version est optionnelle, le nom peut être un chemin complet.
 - On l'active avec `env/Scripts/activate` sous Windows, `source env/bin/activate` sous Linux et macOS ; `deactivate` le quitte.
-- `sys.executable`, ou `which python`, disent quel interpréteur répond — donc si vous êtes bien dans l'environnement.
+- `sys.executable`, ou `which python`, disent quel interpréteur répond - donc si vous êtes bien dans l'environnement.
 - Sous Windows, un terminal qui refuse le script d'activation se débloque avec `Set-ExecutionPolicy Unrestricted -Scope CurrentUser -Force`.

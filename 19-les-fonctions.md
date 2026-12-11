@@ -6,7 +6,7 @@
 
 Jusqu'ici vous donniez vos instructions à l'ordinateur, ligne par ligne. Une
 fonction, c'est un morceau de code que vous nommez une fois pour l'appeler
-autant de fois que vous voulez — et que vous pouvez oublier une fois écrit.
+autant de fois que vous voulez - et que vous pouvez oublier une fois écrit.
 Tout le reste du cours, et tout programme un peu honnête, repose dessus.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
@@ -281,7 +281,7 @@ show_tree()
 
 ## Exercices
 
-### Exercice 43 — Une fonction racine carrée
+### Exercice 43 - Une fonction racine carrée
 
 ```python
 # Définir une fonction square_root qui prend un paramètre et retourne la racine carrée de ce nombre (vous pouvez importer le module math)
@@ -304,7 +304,7 @@ print(square_root(4))
 
 </details>
 
-### Exercice 44 — Une fonction qui ne retourne rien
+### Exercice 44 - Une fonction qui ne retourne rien
 
 ```python
 # Définir une fonction extendator qui ne prend aucun paramètre et qui ne retourne rien.
@@ -330,11 +330,11 @@ extendator()
 print(liste_depart)
 ```
 
-C'est le cas d'école vu plus haut : la liste est un objet muable de l'espace global, il est passé par référence, donc la fonction l'altère durablement — alors qu'aucune valeur n'est retournée.
+C'est le cas d'école vu plus haut : la liste est un objet muable de l'espace global, il est passé par référence, donc la fonction l'altère durablement - alors qu'aucune valeur n'est retournée.
 
 </details>
 
-### Exercice 45 — Composer deux fonctions
+### Exercice 45 - Composer deux fonctions
 
 ```python
 # Définir une fonction add qui prend deux nombres en paramètres et retourne la somme de ces deux nombres
@@ -363,7 +363,7 @@ print(add(carre(2), carre(3)))
 
 </details>
 
-### Exercice 46 — Le labyrinthe (facultatif)
+### Exercice 46 - Le labyrinthe (facultatif)
 
 ```python
 # Le labyrinthe

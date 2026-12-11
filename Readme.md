@@ -5,13 +5,13 @@
   </picture>
 </p>
 
-# Python impératif — les fondamentaux
+# Python impératif - les fondamentaux
 
 > Apprendre à programmer avec **Python**, dans l'approche impérative · **aucun prérequis** en programmation
 
 ## Pourquoi ce cours
 
-Programmer, c'est écrire à la machine une suite d'instructions assez claire pour qu'elle les exécute sans qu'on ait à la relire. Ce cours prend le temps de poser cette idée brique par brique : ranger des valeurs dans des variables, les transformer, décider, répéter, regrouper dans des fonctions — puis garder chaque projet dans son propre environnement Python.
+Programmer, c'est écrire à la machine une suite d'instructions assez claire pour qu'elle les exécute sans qu'on ait à la relire. Ce cours prend le temps de poser cette idée brique par brique : ranger des valeurs dans des variables, les transformer, décider, répéter, regrouper dans des fonctions - puis garder chaque projet dans son propre environnement Python.
 
 On commence par situer ce qu'on apprend ici : un programme peut s'organiser de plusieurs façons, appelées paradigmes. Ce cours prend l'approche impérative.
 
@@ -33,7 +33,7 @@ Vous serez capable de :
 - **Aucun prérequis en programmation.** Ni algorithme, ni autre langage, ni mathématiques au-delà du collège.
 - **Python 3.11 ou plus récent.** C'est le minimum que demande le TP de fin de cours (dictionnaires ordonnés, annotations `X | Y`). Le chapitre [00.3](00-03-installation-du-poste-de-travail.md) installe la bonne version.
 - **VS Code recommandé**, parce que les captures d'écran du cours le montrent ; n'importe quel éditeur de texte convient.
-- **Droits d'installation de logiciels** sur la machine, et un accès réseau pour le TP (`pip install quote certifi`) — à défaut, le repli hors-ligne est fourni dans le dossier `tp/`.
+- **Droits d'installation de logiciels** sur la machine, et un accès réseau pour le TP (`pip install quote certifi`) - à défaut, le repli hors-ligne est fourni dans le dossier `tp/`.
 
 ## Sommaire
 

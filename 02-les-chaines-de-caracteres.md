@@ -21,7 +21,7 @@ Au programme :
 
 ### A. Simple quote ou double quote
 
-Une **chaîne de caractères** — *string* — peut être initialisée avec des simples
+Une **chaîne de caractères** - *string* - peut être initialisée avec des simples
 guillemets `''` (simple quote) ou avec des doubles guillemets `""` (double quote).
 Les deux écrivent la même chose.
 
@@ -54,8 +54,8 @@ Autant prendre la bonne habitude dès le premier langage.
 ## II. Les chaînes multilignes
 
 Une chaîne ordinaire ne peut pas s'étendre sur plusieurs lignes du fichier source.
-Python propose pour cela les **triples quotes** — trois simples `'''` ou trois
-doubles `"""` — qui permettent d'initialiser de longues chaînes **en conservant la
+Python propose pour cela les **triples quotes** - trois simples `'''` ou trois
+doubles `"""` - qui permettent d'initialiser de longues chaînes **en conservant la
 mise en forme**, sauts de ligne et indentations compris.
 
 ```python

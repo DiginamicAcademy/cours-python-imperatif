@@ -7,7 +7,7 @@
 Vous avez déjà appelé `math.sqrt()` et `input()` sans jamais écrire ces
 fonctions. Elles vivent dans des **modules** : des fichiers Python que l'on
 importe au lieu de les réécrire. Ce chapitre ouvre la bibliothèque livrée avec
-Python — celle qu'on télécharge jamais, mais qu'on oublie souvent d'aller
+Python - celle qu'on télécharge jamais, mais qu'on oublie souvent d'aller
 regarder.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
@@ -138,7 +138,7 @@ Concrètement : vous écrivez vos fonctions dans `outils.py`, et n'importe quel
 
 ## Exercices
 
-### Exercice 21 — Cinq nombres dans un fichier
+### Exercice 21 - Cinq nombres dans un fichier
 
 ```python
 # Écrivez un script Python qui déclare cinq variables et affecte à chacune un entier aléatoire entre 0 et 100, puis écrit ces valeurs dans un fichier .txt de votre dossier "Documents"
@@ -180,11 +180,11 @@ Trois remarques :
 - `randint(a, b)` inclut **les deux** bornes : `randint(0, 100)` peut donc tomber sur 0 comme sur 100.
 - `unlink()` supprime le fichier. Sans argument, elle échoue si le fichier n'existe pas.
 
-*Cette version diffère volontairement de la correction d'origine*, qui écrivait un chemin Windows en dur (`C:\Users\Digivic\Documents\doc.txt`) et utilisait `randint(0, 101)` — soit un tirage possible jusqu'à 101, hors de l'intervalle demandé.
+*Cette version diffère volontairement de la correction d'origine*, qui écrivait un chemin Windows en dur (`C:\Users\Digivic\Documents\doc.txt`) et utilisait `randint(0, 101)` - soit un tirage possible jusqu'à 101, hors de l'intervalle demandé.
 
 </details>
 
-### Exercice 22 — Un âge avec `datetime`
+### Exercice 22 - Un âge avec `datetime`
 
 ```python
 # Avec le module datetime, convertissez la chaîne de date de naissance ci-dessous en date, puis affichez l'âge de cette personne
@@ -214,7 +214,7 @@ Le résultat arrondit l'année bissextile au plus juste sur de longues périodes
 
 </details>
 
-### Exercice 23 — Un trieur de fichiers (facultatif)
+### Exercice 23 - Un trieur de fichiers (facultatif)
 
 ```python
 # Importez le module zipfile et extrayez l'archive sources.zip
@@ -291,7 +291,7 @@ Ce corrigé réunit trois chapitres :
 
 - `match case` du chapitre précédent, avec l'alternative `|` qui regroupe plusieurs valeurs dans un seul cas, et `case _` qui joue le rôle du `default` ;
 - `Path.suffix` (vu plus haut) qui donne l'extension, avec le point ;
-- `iterdir()` qui parcourt le dossier, filtré par `is_file()` — sinon le trieur tenterait de déplacer les dossiers qu'il vient de créer.
+- `iterdir()` qui parcourt le dossier, filtré par `is_file()` - sinon le trieur tenterait de déplacer les dossiers qu'il vient de créer.
 
 Les fichiers de préparation portent l'extension `.xyz` pour l'un d'eux : il doit terminer dans `Divers`, ce qui prouve que le `case _` travaille.
 

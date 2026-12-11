@@ -53,7 +53,7 @@ Python 2 ou n'existe pas : d'où le `python3` de la colonne de droite.
 
 Une bonne pratique consiste à utiliser un **environnement virtuel** propre à chaque
 projet. Une fois cet environnement activé, tous les paquets que vous installez sont
-isolés des autres environnements — y compris de l'environnement global de
+isolés des autres environnements - y compris de l'environnement global de
 l'interpréteur. Cela évite la plupart des complications dues à des conflits de
 versions de paquets entre deux projets.
 

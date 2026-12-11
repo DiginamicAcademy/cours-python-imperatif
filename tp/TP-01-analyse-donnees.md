@@ -6,7 +6,7 @@
 
 | Rubrique | Détail |
 | --- | --- |
-| Nature | TP de fin de cours — tout le programme appliqué sur deux jeux de données réels |
+| Nature | TP de fin de cours - tout le programme appliqué sur deux jeux de données réels |
 | Travail | individuel |
 | Livrables | `citations.py`, `titanic.py`, et `auteurs.py` + `classement_the.csv` si vous faites l'approfondissement |
 | Notation | rendu pour notation, une note pour l'ensemble du TP ; l'approfondissement n'est pas exigé |
@@ -37,7 +37,7 @@ Deux formats différents, un seul métier : récupérer, découper, compter, tr
 | --- | --- |
 | L'énoncé que vous lisez | `tp/TP-01-analyse-donnees.md` |
 | Les données du Titanic | `tp/data/titanic_survival.csv` |
-| Le repli hors-ligne des citations | `tp/citations-hors-ligne/` — son [README](citations-hors-ligne/README.md) explique le mécanisme |
+| Le repli hors-ligne des citations | `tp/citations-hors-ligne/` - son [README](citations-hors-ligne/README.md) explique le mécanisme |
 
 Le reste s'installe.
 
@@ -80,7 +80,7 @@ Deux causes, deux remèdes.
 
 ## Aide-mémoire : deux choses que ce cours n'a pas faites
 
-Ce TP vous demande d'ouvrir un fichier et de lire du CSV. Vous ne l'avez pas fait en cours — le cours consacré à la programmation orientée objet y passe deux chapitres ; pour aujourd'hui, ces lignes suffisent.
+Ce TP vous demande d'ouvrir un fichier et de lire du CSV. Vous ne l'avez pas fait en cours - le cours consacré à la programmation orientée objet y passe deux chapitres ; pour aujourd'hui, ces lignes suffisent.
 
 ```python
 import csv
@@ -121,8 +121,8 @@ Le fichier `data/titanic_survival.csv` décrit les passagers. Colonnes utiles :
 | --- | --- |
 | `pclass` | classe du passager : `1`, `2` ou `3` |
 | `survived` | `1` s'il a survécu, `0` sinon |
-| `age` | âge en années — vide quand l'âge est inconnu |
-| `boat` | canot de sauvetage qui l'a recueilli — vide quand il n'y en a pas eu |
+| `age` | âge en années - vide quand l'âge est inconnu |
+| `boat` | canot de sauvetage qui l'a recueilli - vide quand il n'y en a pas eu |
 
 Les autres (`name`, `sex`, `sibsp`, `parch`, `ticket`, `fare`, `cabin`, `embarked`, `body`, `home.dest`) ne servent pas ici.
 
@@ -153,13 +153,13 @@ Les autres (`name`, `sex`, `sibsp`, `parch`, `ticket`, `fare`, `cabin`, `embarke
 | Frank Herbert | Isaac Asimov |
 | Tolkien | William Shakespeare |
 
-Récupérez **30 citations pour chacun de ces 16 auteurs**, puis répondez aux trois questions dans un fichier `auteurs.py`. Le seul paquet que vous utilisez reste le module de citations, en ligne ou hors-ligne : pour le reste, uniquement ce que le cours vous a donné — listes, dictionnaires, sets, boucles, fonctions.
+Récupérez **30 citations pour chacun de ces 16 auteurs**, puis répondez aux trois questions dans un fichier `auteurs.py`. Le seul paquet que vous utilisez reste le module de citations, en ligne ou hors-ligne : pour le reste, uniquement ce que le cours vous a donné - listes, dictionnaires, sets, boucles, fonctions.
 
 1. Générez l'**ensemble des mots communs à tous ces auteurs**. *Exemple : si « concombre » apparaît dans une citation de Victor Hugo, il ne figure dans ce set que s'il apparaît aussi chez TOUS les autres auteurs.*
 2. Établissez le **classement décroissant des auteurs** par le nombre de fois qu'ils utilisent le mot « the » dans leurs 30 citations, en affichant l'auteur et le nombre.
 3. Écrivez ce classement dans un fichier `classement_the.csv` portant exactement deux colonnes : `auteur` et `nombre d'occurrences du mot 'the'`.
 
-Un ensemble commun tout petit — parfois vide — est un résultat normal : 16 auteurs, 30 citations chacun, une seule intersection. Pour vous rassurer, refaites le calcul sur deux auteurs seulement, où le résultat se contrôle à l'œil.
+Un ensemble commun tout petit - parfois vide - est un résultat normal : 16 auteurs, 30 citations chacun, une seule intersection. Pour vous rassurer, refaites le calcul sur deux auteurs seulement, où le résultat se contrôle à l'œil.
 
 ## Livrables attendus
 

@@ -5,7 +5,7 @@
 ## 0. Introduction
 
 « Printer chaque élément d'une liste » ne s'écrit pas en huit `print()`. Une
-boucle, c'est un ordre qu'on donne une fois et que Python répète — et tout
+boucle, c'est un ordre qu'on donne une fois et que Python répète - et tout
 l'enjeu est de savoir **quand il s'arrête**. Vous verrez ici les deux formes de
 boucles, les deux mots-clés qui les commandent, et une écriture compacte qu'il
 faut savoir lire plus que produire.
@@ -59,7 +59,7 @@ for index, char in enumerate(ma_liste):
 > 📌 Vous remarquerez que la fonction `enumerate` permet à la fois d'obtenir la
 > valeur de chaque élément de la liste mais également son index.
 
-C'est l'`enumerate()` du chapitre sur les tuples, retrouvé ici dans une boucle : deux variables après le `for`, parce que `enumerate()` fournit un couple `(index, valeur)` à chaque tour — on le « déballle » directement.
+C'est l'`enumerate()` du chapitre sur les tuples, retrouvé ici dans une boucle : deux variables après le `for`, parce que `enumerate()` fournit un couple `(index, valeur)` à chaque tour - on le « déballle » directement.
 
 <a id="15-ii-la-boucle-for-else"></a>
 
@@ -97,7 +97,7 @@ while x < total:
     x += 1 # on n'oublie pas d'incrémenter x à chaque itération
 ```
 
-> 📌 La notation `x++` n'existe pas en Python — vous l'avez déjà vu au chapitre
+> 📌 La notation `x++` n'existe pas en Python - vous l'avez déjà vu au chapitre
 > des opérateurs.
 
 > ⚠️ **Boucle infinie.**
@@ -107,7 +107,7 @@ while x < total:
 > chaque itération, il sera toujours inférieur à `total` et on ne sortira jamais
 > de la boucle.
 
-Le choix entre les deux boucles se pose dès qu'on écrit : avec un **nombre d'éléments à parcourir**, prenez `for` ; avec une **condition à attendre** — une saisie valide, une valeur atteinte, un fichier à lire — prenez `while`. Si vous vous surprenez à écrire un compteur et à l'incrémenter vous-même dans un `while`, c'est généralement un `for` qui demande à sortir.
+Le choix entre les deux boucles se pose dès qu'on écrit : avec un **nombre d'éléments à parcourir**, prenez `for` ; avec une **condition à attendre** - une saisie valide, une valeur atteinte, un fichier à lire - prenez `while`. Si vous vous surprenez à écrire un compteur et à l'incrémenter vous-même dans un `while`, c'est généralement un `for` qui demande à sortir.
 
 <a id="15-iv-continue-et-break"></a>
 
@@ -145,7 +145,7 @@ for x in ma_liste:
     print(x)
 ```
 
-À comparer avec `continue` : ici le `4` et le `5` ne seront jamais traités, la boucle est terminée. `break` est le geste naturel dès qu'on a **trouvé ce qu'on cherchait** — continuer à chercher coûte du temps pour rien.
+À comparer avec `continue` : ici le `4` et le `5` ne seront jamais traités, la boucle est terminée. `break` est le geste naturel dès qu'on a **trouvé ce qu'on cherchait** - continuer à chercher coûte du temps pour rien.
 
 <a id="15-v-les-compréhensions-de-listes"></a>
 
@@ -198,7 +198,7 @@ Les deux blocs font la même chose. Pour lire une compréhension, retrouvez l'or
 >
 > Cette ligne est un cas d'école : elle fonctionne, et personne ne la relit sans
 > la dérouler dans sa tête. Un `for` explicite sur six lignes aurait été plus
-> clair — et c'est l'exemple à éviter, pas à copier.
+> clair - et c'est l'exemple à éviter, pas à copier.
 
 <a id="15-vi-any-et-all"></a>
 
@@ -265,11 +265,11 @@ if any([x < 10 for x in notes]):
     print("un cancre est parmi nous!") # Au moins une des notes est en dessous de 10
 ```
 
-**Une précision utile.** Le deuxième exemple de la version d'origine testait `x >= 10`, ce qui est vrai pour presque toutes les notes : le message s'affichait donc quoi qu'il arrive, pour une raison inverse de celle annoncée. Pour repérer une note sous 10, la condition est `x < 10` — c'est ce que montre le code ci-dessus, et c'est ce que vous écrirez à l'exercice 33.
+**Une précision utile.** Le deuxième exemple de la version d'origine testait `x >= 10`, ce qui est vrai pour presque toutes les notes : le message s'affichait donc quoi qu'il arrive, pour une raison inverse de celle annoncée. Pour repérer une note sous 10, la condition est `x < 10` - c'est ce que montre le code ci-dessus, et c'est ce que vous écrirez à l'exercice 33.
 
 ## Exercices
 
-### Exercice 27 — L'intrus
+### Exercice 27 - L'intrus
 
 ```python
 # A l'aide d'une boucle, parcourez la liste suivante à la recherche de l'intrus
@@ -293,13 +293,13 @@ for name in liste:
         break
 ```
 
-`nadia` et `jack` ne sont jamais regardés : le `break` quitte la boucle. On pourrait ajouter un `else` aligné sur le `for` pour signaler qu'aucun intrus n'a été trouvé — c'est exactement la structure vue en II.
+`nadia` et `jack` ne sont jamais regardés : le `break` quitte la boucle. On pourrait ajouter un `else` aligné sur le `for` pour signaler qu'aucun intrus n'a été trouvé - c'est exactement la structure vue en II.
 
 *Le corrigé d'origine oubliait les deux-points de la ligne `if`* : Python refuse alors le bloc entier avec une `SyntaxError`, et l'indentation par tabulations n'arrangeait rien.
 
 </details>
 
-### Exercice 28 — La somme, sans `sum()`
+### Exercice 28 - La somme, sans `sum()`
 
 ```python
 # Sans appeler la fonction sum(), calculez la somme de la liste suivante en parcourant ses éléments avec une boucle
@@ -324,11 +324,11 @@ print(total)
 
 Le patron à retenir est celui d'un **accumulateur** : une variable initialisée avant la boucle (`total = 0`), mise à jour à chaque tour (`total += nombre`), lue après la boucle. Le `+=` vient du chapitre des opérateurs.
 
-Attention tout de même au résultat affiché : le calcul fait intervenir des nombres à virgule, et l'addition de flottants n'est pas exacte comme celle des décimaux — le total peut s'afficher avec quelques décimales de bruit en plus de `-170.5`. Ce n'est pas votre boucle qui dérive, c'est la façon dont la machine range les virgules.
+Attention tout de même au résultat affiché : le calcul fait intervenir des nombres à virgule, et l'addition de flottants n'est pas exacte comme celle des décimaux - le total peut s'afficher avec quelques décimales de bruit en plus de `-170.5`. Ce n'est pas votre boucle qui dérive, c'est la façon dont la machine range les virgules.
 
 </details>
 
-### Exercice 29 — Le factoriel de 10
+### Exercice 29 - Le factoriel de 10
 
 ```python
 # A l'aide d'une boucle et d'un appel à range(), calculez le factoriel de 10 (Résultat: 3 628 800) (1*2*3*4*5*6*7*8*9*10)
@@ -351,13 +351,13 @@ for x in range(1, 11):
 print(total)
 ```
 
-Même patron que l'exercice 28, en multiplication cette fois — d'où `total = 1` et non `0` : partir de `0` donnerait `0` à chaque tour, et le factoriel de 10 vaudrait `0`.
+Même patron que l'exercice 28, en multiplication cette fois - d'où `total = 1` et non `0` : partir de `0` donnerait `0` à chaque tour, et le factoriel de 10 vaudrait `0`.
 
 Le `range(1, 11)` mérite un arrêt sur image : la borne de fin est **exclue**, donc s'arrêter à `11` est ce qui fait monter le produit jusqu'à `10`. Écrire `range(1, 10)` oublierait le dernier facteur et donnerait 362 880.
 
 </details>
 
-### Exercice 30 — Oui, ou non
+### Exercice 30 - Oui, ou non
 
 ```python
 # A l'aide d'une boucle while, demandez à l'utilisateur de "Taper oui, ou non." et, tant qu'il n'a pas tapé "non", continuez de lui poser la question
@@ -379,16 +379,16 @@ while(question != "non"):
         print("Erreur dans la requête, vous devez taper 'oui' ou 'non' !")
 ```
 
-Lisez le déroulé, c'est le cœur de l'exercice : la première saisie sert de **garde** — si l'utilisateur tape `non` immédiatement, la boucle ne tourne pas une seule fois. Ensuite, chaque tour repose la question **puis** valide la réponse : un mot invalide affiche le message d'erreur et le `while` repart, parce que la question a déjà été reposée en haut du bloc.
+Lisez le déroulé, c'est le cœur de l'exercice : la première saisie sert de **garde** - si l'utilisateur tape `non` immédiatement, la boucle ne tourne pas une seule fois. Ensuite, chaque tour repose la question **puis** valide la réponse : un mot invalide affiche le message d'erreur et le `while` repart, parce que la question a déjà été reposée en haut du bloc.
 
 Deux détails à repérer :
 
 - le message d'erreur n'interrompt pas la boucle : c'est ce que demande la consigne (« continuer de lui demander ») ;
-- la sortie est **garantie** parce que `question` est réaffectée dans le bloc. Sans cette réaffectation, la condition serait toujours la même et la boucle serait infinie — le piège signalé dans l'encadré de la III.
+- la sortie est **garantie** parce que `question` est réaffectée dans le bloc. Sans cette réaffectation, la condition serait toujours la même et la boucle serait infinie - le piège signalé dans l'encadré de la III.
 
 </details>
 
-### Exercice 31 — Index et valeurs
+### Exercice 31 - Index et valeurs
 
 ```python
 # A partir de la liste suivante, parcourez la liste avec une boucle et affichez une ligne par élément, de la forme :
@@ -416,13 +416,13 @@ for index, elem in enumerate(ma_liste):
     print(f"L'élément à l'index {index} est {elem}")
 ```
 
-`enumerate()` fait exactement ce que l'énoncé réclame — l'index **et** la valeur dans le même tour. L'alternative sans `enumerate()` (`for i in range(len(ma_liste))` puis `ma_liste[i]`) fonctionne, mais dit la même chose en plus compliqué.
+`enumerate()` fait exactement ce que l'énoncé réclame - l'index **et** la valeur dans le même tour. L'alternative sans `enumerate()` (`for i in range(len(ma_liste))` puis `ma_liste[i]`) fonctionne, mais dit la même chose en plus compliqué.
 
 Le dernier élément est une **liste** : la f-string l'affiche `[1, 2, 3]` sans conversion manuelle, comme au chapitre des f-strings.
 
 </details>
 
-### Exercice 32 — Compréhension avec `else`
+### Exercice 32 - Compréhension avec `else`
 
 ```python
 # A l'aide d'une compréhension de liste, générez une nouvelle liste en appliquant les règles suivantes :
@@ -448,13 +448,13 @@ comp_liste = [x*2 if x%5 == 0 else x//3 for x in liste_de_base]
 print(comp_liste)
 ```
 
-Le modèle de la V change un peu ici : `[<VALEUR SI VRAI> if <CONDITION> else <VALEUR SINON> for x in <LISTE>]`. Le `if` n'élimine plus d'éléments, il **choisit** la valeur produite — c'est l'opérateur ternaire du chapitre des conditions, glissé dans la compréhension.
+Le modèle de la V change un peu ici : `[<VALEUR SI VRAI> if <CONDITION> else <VALEUR SINON> for x in <LISTE>]`. Le `if` n'élimine plus d'éléments, il **choisit** la valeur produite - c'est l'opérateur ternaire du chapitre des conditions, glissé dans la compréhension.
 
 Un seul nombre de la liste est multiple de 5 : `90`, qui devient `180`. Les autres passent par la division entière par 3, ce qui donne `[7, 0, 9, 9, 1, 1, 254, 4, 180]`. Vérifiez-en deux ou trois à la main (`23 // 3` = 7, `1 // 3` = 0, `763 // 3` = 254) : c'est le meilleur contrôle à porter sur ce type d'exercice.
 
 </details>
 
-### Exercice 33 — Tous les palindromes sont-ils là ?
+### Exercice 33 - Tous les palindromes sont-ils là ?
 
 ```python
 # A l'aide d'une boucle, parcourez la liste et affichez une seule fois True si toutes les chaînes sont des palindromes, False sinon.
@@ -485,11 +485,11 @@ Trois pièces du cours s'empilent ici :
 
 Ici, `"coloc"` retourné donne `"coloc"` ✓, `"kayak"`, `"malayalam"`, `"pop"`, `"erre"` se lisent aussi à l'envers de la même façon : la liste est pleine de `True` et l'affichage est `True`.
 
-*Le `mot[:]` est une écriture redondante* — copier une chaîne slice complète ne sert à rien : `mot == mot[::-1]` compare la même chose, en plus clair. Gardez-la quand même en tête, vous la croiserez.
+*Le `mot[:]` est une écriture redondante* - copier une chaîne slice complète ne sert à rien : `mot == mot[::-1]` compare la même chose, en plus clair. Gardez-la quand même en tête, vous la croiserez.
 
 </details>
 
-### Exercice 34 — Aplatir et trier (facultatif)
+### Exercice 34 - Aplatir et trier (facultatif)
 
 ```python
 # A l'aide de boucles imbriquées, déclarez une nouvelle liste "flat" : une version aplatie de "liste", dont les éléments sont triés dans l'ordre décroissant, soit [7, 6, 5, 4, 3, 2, 1]
@@ -524,9 +524,9 @@ Deux nouveautés apparaissent ici, et l'exercice est facultatif pour cette raiso
 - `isinstance(objet, list)` demande « cet objet est-il une liste ? ». C'est le cousin de `type()` que vous manipulez depuis le premier jour, et c'est ce qui permet de séparer les nombres des sous-listes.
 - `sort(reverse=True)` trie **à l'envers**. `sort()` seul trie dans l'ordre croissant ; `reverse=True` inverse le résultat.
 
-Le reste est du déjà-vu : deux boucles **imbriquées** (une par niveau de profondeur), `append()` pour un élément, `extend()` pour une sous-liste entière — rappelez-vous la nuance du chapitre des listes, `append([5, 2])` aurait ajouté une sous-liste et le tri aurait échoué.
+Le reste est du déjà-vu : deux boucles **imbriquées** (une par niveau de profondeur), `append()` pour un élément, `extend()` pour une sous-liste entière - rappelez-vous la nuance du chapitre des listes, `append([5, 2])` aurait ajouté une sous-liste et le tri aurait échoué.
 
-**Limite assumée, et intéressante à nommer.** Ce code gère **deux** niveaux d'imbrication, pas trois : il est écrit pour la liste de l'énoncé. Une liste `[1, [2, [3, [4]]]]` lui rendrait une sous-liste dans `flat`. La version générale passe par une **fonction qui s'appelle elle-même** — la récursivité — et ce sera disponible après le chapitre [Les fonctions](19-les-fonctions.md).
+**Limite assumée, et intéressante à nommer.** Ce code gère **deux** niveaux d'imbrication, pas trois : il est écrit pour la liste de l'énoncé. Une liste `[1, [2, [3, [4]]]]` lui rendrait une sous-liste dans `flat`. La version générale passe par une **fonction qui s'appelle elle-même** - la récursivité - et ce sera disponible après le chapitre [Les fonctions](19-les-fonctions.md).
 
 </details>
 

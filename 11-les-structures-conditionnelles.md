@@ -7,7 +7,7 @@
 Jusqu'ici, vos scripts lisaient leurs instructions de haut en bas, sans jamais
 bifurquer. Une condition, c'est la première bifurcation : on teste quelque
 chose, et on n'exécute du code **que** si le test passe. Tout le reste du
-chapitre est une affaire de détails — l'ordre des branches, l'indentation, et
+chapitre est une affaire de détails - l'ordre des branches, l'indentation, et
 la place des gardes.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
@@ -98,7 +98,7 @@ print("majeur") # ce code soulèvera une erreur IndentationError
 
 > ⚠️ La règle vaut pour **tous** les blocs vus dans ce cours et pour tous ceux qui
 > viennent : boucles, fonctions, `match case`. Un bloc non indenté n'est pas un
-> bloc moins important, c'est une erreur — ou pire, un bloc qui fait autre chose
+> bloc moins important, c'est une erreur - ou pire, un bloc qui fait autre chose
 > que ce que vous vouliez.
 
 <a id="11-iii-lopérateur-ternaire"></a>
@@ -224,7 +224,7 @@ for coord in coords:
             print("Coordonnées en 3 dimensions à des endroits aléatoires")
 ```
 
-**L'ordre des cas est décisif** : comme dans une suite de `elif`, le premier motif qui matche gagne et les suivants ne sont plus essayés. Écrivez donc le cas **gardé** avant le cas général — dans l'autre sens, `(0, 0)` serait attrapé par `case [x, y]` et votre garde ne servirait jamais. Vous reverrez exactement ce point dans l'exercice 20.
+**L'ordre des cas est décisif** : comme dans une suite de `elif`, le premier motif qui matche gagne et les suivants ne sont plus essayés. Écrivez donc le cas **gardé** avant le cas général - dans l'autre sens, `(0, 0)` serait attrapé par `case [x, y]` et votre garde ne servirait jamais. Vous reverrez exactement ce point dans l'exercice 20.
 
 > 📌 **Syntaxe du match case.** On remarquera que, contrairement aux autres
 > langages dans lesquels le match case est implémenté, ici le mot `break` n'est
@@ -233,7 +233,7 @@ for coord in coords:
 
 ## Exercices
 
-### Exercice 18 — Pair, impair, ou n'importe quoi
+### Exercice 18 - Pair, impair, ou n'importe quoi
 
 ```python
 # Demandez à l'utilisateur de saisir un nombre au clavier avec input()
@@ -258,12 +258,12 @@ elif int(nombre) % 2 != 0:
 
 Deux points à voir :
 
-- La dernière branche pourrait s'écrire `else:` : après les deux premières, il ne reste que les impairs. Écrire `elif int(nombre) % 2 != 0` explicite le raisonnement, `else` rend le code plus court — les deux se défendent.
+- La dernière branche pourrait s'écrire `else:` : après les deux premières, il ne reste que les impairs. Écrire `elif int(nombre) % 2 != 0` explicite le raisonnement, `else` rend le code plus court - les deux se défendent.
 - `isdigit()` répond `False` pour `"−3"` ou `"2,5"` : la saisie part alors dans le message d'erreur. C'est le comportement attendu ici, mais cela veut dire que ce script ne traite pas les nombres négatifs.
 
 </details>
 
-### Exercice 19 — Le OU exclusif
+### Exercice 19 - Le OU exclusif
 
 ```python
 # Demandez à l'utilisateur de saisir un mot
@@ -283,7 +283,7 @@ else:
     print("Rien à signaler!")
 ```
 
-**Attention, le corrigé du cours d'origine est plus bavard que l'énoncé.** La correction distribuée affichait `"Opérateur OU exclusif"` au lieu de `"Boop"`, et ne traitait pas le premier message (« Beep ») : elle testait seulement le OU exclusif, puis imprimait « Rien à signaler! » dans tous les autres cas — y compris quand une seule des deux lettres était présente, ce qui est précisément le cas « Boop ».
+**Attention, le corrigé du cours d'origine est plus bavard que l'énoncé.** La correction distribuée affichait `"Opérateur OU exclusif"` au lieu de `"Boop"`, et ne traitait pas le premier message (« Beep ») : elle testait seulement le OU exclusif, puis imprimait « Rien à signaler! » dans tous les autres cas - y compris quand une seule des deux lettres était présente, ce qui est précisément le cas « Boop ».
 
 Voici donc la version qui respecte **les deux** consignes de l'énoncé, en profitant du fait que les branches sont évaluées dans l'ordre :
 
@@ -299,11 +299,11 @@ else:
     print("Rien à signaler!")
 ```
 
-Un mot contenant les deux lettres (`"chat"` n'a que `a`, `"cheval"` a les deux) entre dans le premier `if`, puis échoue au OU exclusif : il reçoit « Beep ». Un mot qui n'a qu'une des deux lettres reçoit « Boop ». Le sens de `^` est exactement « l'un ou l'autre, pas les deux » — voyez la matrice plus haut.
+Un mot contenant les deux lettres (`"chat"` n'a que `a`, `"cheval"` a les deux) entre dans le premier `if`, puis échoue au OU exclusif : il reçoit « Beep ». Un mot qui n'a qu'une des deux lettres reçoit « Boop ». Le sens de `^` est exactement « l'un ou l'autre, pas les deux » - voyez la matrice plus haut.
 
 </details>
 
-### Exercice 20 — Couleurs en match case (facultatif)
+### Exercice 20 - Couleurs en match case (facultatif)
 
 ```python
 # À l'aide d'un match case et d'une boucle, parcourez la liste suivante et affichez "RGB" lorsque la couleur est au format RGB (Red Green Blue), "RGBA" lorsqu'elle est au format RGBA (Red Green Blue Alpha).

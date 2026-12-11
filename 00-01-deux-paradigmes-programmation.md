@@ -6,7 +6,7 @@
 
 Ce cours enseigne la programmation impérative en Python. Et pourtant, il est
 question d'« objet » dès la première page. Pourquoi ? Parce qu'en Python, tout
-— ou presque — est objet. Pas de panique : on pose ici seulement les mots,
+- ou presque - est objet. Pas de panique : on pose ici seulement les mots,
 les concepts reviendront pas à pas.
 
 > 📖 Vocabulaire et acronymes : [glossaire du cours](A-Glossaire-et-ressources.md).
@@ -57,7 +57,7 @@ résultat attendu**.
 
 ### A. Une autre manière d'organiser le code
 
-La **programmation orientée objet** — **POO** — correspond à une autre manière
+La **programmation orientée objet** - **POO** - correspond à une autre manière
 d'imaginer, de construire et d'organiser son code. Elle repose sur le concept
 d'**objets** : des entités qui possèdent leurs propres variables et leurs propres
 fonctions.
@@ -107,7 +107,7 @@ surtout accepter que **votre variable est un objet**.
 ## III. Les standards de code
 
 Écrire du code qui fonctionne ne suffit pas : il faut écrire du code que quelqu'un
-d'autre — ou vous dans six mois — peut lire.
+d'autre - ou vous dans six mois - peut lire.
 
 La référence en la matière est la **PEP 8** (**Python Enhancement Proposal** n° 8,
 le document qui fixe les conventions d'écriture du code Python) :

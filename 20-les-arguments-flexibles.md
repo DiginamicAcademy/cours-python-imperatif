@@ -93,7 +93,7 @@ Dans cet exemple, `arg1` est un argument positionnel, `*args` reçoit les argume
 
 ## Exercices
 
-### Exercice 47 — Somme et affichage avec `*args`
+### Exercice 47 - Somme et affichage avec `*args`
 
 ```python
 # 1. Définissez une fonction `addition` qui prend un nombre variable d'arguments et retourne leur somme, puis appelez-la pour la tester.
@@ -127,7 +127,7 @@ liste_arguments(1, 2, 3, 4)     # Devrait afficher chaque nombre sur une nouvell
 
 </details>
 
-### Exercice 48 — Informations et produit avec `**kwargs`
+### Exercice 48 - Informations et produit avec `**kwargs`
 
 ```python
 # 1. Définissez une fonction `infos_personnelles` qui prend un nombre variable d'arguments par mot-clé et affiche ces informations, puis appelez-la pour la tester.
@@ -177,7 +177,7 @@ print(multiplication_kwargs(x=1, y=10, z=0.5))  # Devrait afficher 5.0
 
 </details>
 
-### Exercice 49 — Tout combiner
+### Exercice 49 - Tout combiner
 
 ```python
 # 1. Définissez une fonction `affiche_details` qui accepte un argument positionnel, un nombre variable d'arguments positionnels et un nombre variable d'arguments par mot-clé, puis appelez-la pour la tester.

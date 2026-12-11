@@ -6,7 +6,7 @@
 
 Une variable ne peut ranger qu'une valeur. Dès qu'un programme doit tenir une
 commande, une liste de notes ou un panier, il lui faut un contenant : la liste.
-Vous en avez déjà écrit sans le savoir — `"coucou".split()` en produit une. Ici,
+Vous en avez déjà écrit sans le savoir - `"coucou".split()` en produit une. Ici,
 on apprend à la remplir, la vider, la découper, sans se faire surprendre par
 les index.
 
@@ -98,7 +98,7 @@ liste.pop() # Suppression du dernier élément
 print(liste) # [1, 2, 4]
 ```
 
-`pop()` se distingue de `remove()` sur deux points : elle travaille par **index**, et elle **retourne** l'élément retiré — `x = liste.pop()` retire et récupère en même temps.
+`pop()` se distingue de `remove()` sur deux points : elle travaille par **index**, et elle **retourne** l'élément retiré - `x = liste.pop()` retire et récupère en même temps.
 
 <a id="14-iii-récupérer-les-éléments-dune-liste"></a>
 
@@ -134,7 +134,7 @@ ma_liste = [1, 2, 3, 4, 5, 6]
 print(ma_liste[3:5])   # [4, 5] - exclusion de l'index 5
 ```
 
-Retenez **« début inclus, fin exclue »** : `[3:5]` prend les cases 3 et 4. C'est la convention de Python partout où l'on découpe — chaînes incluses.
+Retenez **« début inclus, fin exclue »** : `[3:5]` prend les cases 3 et 4. C'est la convention de Python partout où l'on découpe - chaînes incluses.
 
 ### B. Omettre une borne
 
@@ -171,7 +171,7 @@ print(ma_liste[2:5:2]) # [3, 5] depuis l'index 2 jusqu'à l'index 5 avec un pas 
 print(ma_liste[::-1])  # [6, 5, 4, 3, 2, 1] - entièreté de la liste en sens inverse
 ```
 
-`[::-1]` — pas de -1, donc parcours à l'envers — est le réflexe le plus utile de toute cette section : il retourne une liste en trois caractères, sans tri et sans copie manuelle.
+`[::-1]` - pas de -1, donc parcours à l'envers - est le réflexe le plus utile de toute cette section : il retourne une liste en trois caractères, sans tri et sans copie manuelle.
 
 <a id="14-v-diverses-méthodes-de-liste"></a>
 
@@ -264,11 +264,11 @@ Retrouvez la convention des slices : la borne de fin est exclue. `range(1, 10)`
 
 > ⚠️ Il faut transformer le résultat de `range` en liste avec la fonction
 > `list()`, sinon l'affichage vous surprendra ! Sans conversion, on affiche
-> l'objet `range` lui-même, et son nom — pas les nombres qu'il contient.
+> l'objet `range` lui-même, et son nom - pas les nombres qu'il contient.
 
 ## Exercices
 
-### Exercice 24 — Plonger dans une liste
+### Exercice 24 - Plonger dans une liste
 
 ```python
 # Affichez le nombre 5 en lisant la liste suivante par ses indices
@@ -295,7 +295,7 @@ print(liste[2][:2])
 
 </details>
 
-### Exercice 25 — Un texte, des phrases, un ordre inverse
+### Exercice 25 - Un texte, des phrases, un ordre inverse
 
 ```python
 # A partir du texte suivant, découpez la chaîne en une liste qui contient chacune des phrases
@@ -323,14 +323,14 @@ print(join_list)
 Les trois gestes du chapitre, alignés :
 
 - `split('. ')` transforme la chaîne en liste (chapitre précédent) ;
-- `[::-1]` retourne la liste sans la trier — un tri aurait classé les phrases alphabétiquement, ce n'est pas la consigne ;
+- `[::-1]` retourne la liste sans la trier - un tri aurait classé les phrases alphabétiquement, ce n'est pas la consigne ;
 - `'\\'.join(...)` recolle les morceaux. Un antislash seul dans une chaîne d'échappe lui-même, d'où les deux.
 
 Dernier détail : la **dernière** phrase du texte se termine par `."` sans espace derrière, donc `split('. ')` ne la coupe pas et elle garde son point final. C'est visible à l'affichage, et ce n'est pas une erreur.
 
 </details>
 
-### Exercice 26 — Insérer, trier… et filtrer
+### Exercice 26 - Insérer, trier… et filtrer
 
 ```python
 # Ajoutez l'élément 2 en dernière position de la liste
@@ -362,7 +362,7 @@ Quatre méthodes du chapitre travaillent ici :
 - `len(li) // 2` pour le milieu : **division entière**, comme au chapitre des opérateurs. Écrire `len(li) / 2` donnerait un nombre à virgule et `insert()` refuserait l'index ;
 - `filter()` avec un `lambda`, puis `list()` pour rendre le résultat lisible.
 
-**Note sur le nom de la variable.** La correction d'origine écrivait `filter = filter(...)`. Cela fonctionne, mais **écrase** la fonction `filter()` pour tout le reste du script : un second filtrage plus bas échouerait sans raison apparente. C'est exactement le piège signalé au chapitre des modules à propos des imports — on nomme la variable `filtre`.
+**Note sur le nom de la variable.** La correction d'origine écrivait `filter = filter(...)`. Cela fonctionne, mais **écrase** la fonction `filter()` pour tout le reste du script : un second filtrage plus bas échouerait sans raison apparente. C'est exactement le piège signalé au chapitre des modules à propos des imports - on nomme la variable `filtre`.
 
 </details>
 

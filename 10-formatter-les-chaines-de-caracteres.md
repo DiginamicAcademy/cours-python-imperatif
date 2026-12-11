@@ -97,7 +97,7 @@ Avec les indices, un même argument peut servir plusieurs fois : c'est ce que `
 
 ## III. Les options de formatage
 
-Ces options fonctionnent avec les f-strings et avec la fonction `format()`. Elles suivent toutes la syntaxe suivante : `f"{valeur:formatage}"` — un deux-points, puis le code de formatage.
+Ces options fonctionnent avec les f-strings et avec la fonction `format()`. Elles suivent toutes la syntaxe suivante : `f"{valeur:formatage}"` - un deux-points, puis le code de formatage.
 
 ### A. « Padder » un nombre
 
@@ -183,7 +183,7 @@ Chaque valeur qui n'est pas déjà une chaîne doit passer par `str()`, faute de
 Python 3.14 ajoute les **template strings** (`t"..."`), hors programme : trop récentes pour être partout installées.
 ## Exercices
 
-### Exercice 17 — Le bulletin de naissance
+### Exercice 17 - Le bulletin de naissance
 
 ```python
 # Sans modifier les variables déclarées plus bas, formatez cette chaîne pour obtenir exactement le résultat suivant :
@@ -219,11 +219,11 @@ print(f"Bonjour, je m'appelle {prenom.capitalize()}, j'ai {age:04d}, je suis né
 
 Trois mécanismes du chapitre sont mobilisés d'un coup :
 
-- `prenom.capitalize()` remet la première lettre en majuscule (méthode de chaîne, vue au chapitre précédent — rappelez-vous qu'elle **retourne** une nouvelle chaîne) ;
+- `prenom.capitalize()` remet la première lettre en majuscule (méthode de chaîne, vue au chapitre précédent - rappelez-vous qu'elle **retourne** une nouvelle chaîne) ;
 - `{age:04d}` comble avec des zéros pour atteindre 4 chiffres ;
 - `{date_naissance:%b %d %Y}` applique les codes de `strftime` : mois abrégé, jour, année.
 
-**Sur le mois en anglais.** L'abréviation renvoyée par `%b` dépend de la locale configurée sur la machine. Par défaut, Python n'applique pas la locale système : le mois sort donc en anglais (`May`), ce qui est exactement ce que l'énoncé attend. Si vous localizez votre environnement, la sortie changera — ce n'est pas une erreur de votre code.
+**Sur le mois en anglais.** L'abréviation renvoyée par `%b` dépend de la locale configurée sur la machine. Par défaut, Python n'applique pas la locale système : le mois sort donc en anglais (`May`), ce qui est exactement ce que l'énoncé attend. Si vous localizez votre environnement, la sortie changera - ce n'est pas une erreur de votre code.
 
 </details>
 
