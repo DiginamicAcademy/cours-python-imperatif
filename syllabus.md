@@ -13,8 +13,8 @@
 | Durée | 2 jours, soit 14 heures |
 | Mode de déroulement | Présentiel, distanciel ou mixte |
 | Encadrement | Formateur ou formatrice |
-| Version du cours | v1.0.6 |
-| Mise à jour | 8 décembre 2026 |
+| Version du cours | v1.0.8 |
+| Mise à jour | 11 décembre 2026 |
 
 ## 2. Public visé
 
@@ -151,13 +151,13 @@ La formation peut se dérouler en présentiel, en distanciel ou en mode mixte. �
 
 ## 10. Ressources
 
-Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy/cours-python-imperatif](https://github.com/DiginamicAcademy/cours-python-imperatif), version v1.0.6. Chaque chapitre est résumé ci-dessous avec les objectifs pédagogiques qu'il sert.
+Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy/cours-python-imperatif](https://github.com/DiginamicAcademy/cours-python-imperatif), version v1.0.8. Chaque chapitre est résumé ci-dessous avec les objectifs pédagogiques qu'il sert.
 
 ### Journée 1
 
 - **00.1, Deux paradigmes : impératif et objet.** Compare la programmation impérative à la programmation orientée objet et explique pourquoi Python traite presque tout comme un objet ; le chapitre présente aussi les standards de code. Portée : O1 et O3, en situant l'approche impérative suivie par le cours et en posant la notion d'objet reprise au chapitre 13.
 - **00.2, Introduction à Python.** Explique ce qu'est un langage interprété, cite les atouts de Python et situe ses domaines d'utilisation. Portée : O1, en donnant le cadre du langage et les repères nécessaires avant d'écrire un premier script.
-- **00.3, Installation du poste de travail.** Installe Python, Git et VS Code, configure l'éditeur et un espace de notes, puis fait tourner un premier script. Portée : O1 et O7, en préparant un environnement de travail capable d'exécuter, de versionner et d'isoler le code.
+- **00.3, Installation du poste de travail.** Installe Python, Git et VS Code, configure l'éditeur et un espace de notes, puis fait tourner un premier script. Portée : O1 et O7, en préparant un environnement de travail capable d'exécuter et de versionner le code, et en posant les bases de l'isolation reprise au chapitre 24.
 - **01, Les variables.** Montre comment créer une variable, la réutiliser, la nommer validement et vérifier les mots réservés ; il décrit son cycle de vie et sa nature d'objet. Portée : O1 et O3, en installant l'affectation et la référence d'objet.
 - **02, Les chaînes de caractères.** Explique comment délimiter une chaîne, l'écrire sur plusieurs lignes et échapper les caractères spéciaux. Portée : O1 et O2, en fournissant le type de base du texte.
 - **03, Les nombres.** Distingue les entiers des nombres à virgule et signale les limites du calcul flottant. Portée : O1 et O2, en précisant le choix et le comportement des types numériques.
@@ -200,4 +200,4 @@ Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy
 
 ## 11. Mise à jour
 
-Syllabus mis à jour le 8 décembre 2026. Il correspond à la version v1.0.6 du cours. Le référentiel RNCP a été consulté le 8 décembre 2026 : fiche RNCP37873, [https://www.francecompetences.fr/recherche/rncp/37873/](https://www.francecompetences.fr/recherche/rncp/37873/).
+Syllabus mis à jour le 11 décembre 2026. Il correspond à la version v1.0.8 du cours. Le référentiel RNCP a été consulté le 11 décembre 2026 : fiche RNCP37873, [https://www.francecompetences.fr/recherche/rncp/37873/](https://www.francecompetences.fr/recherche/rncp/37873/).
