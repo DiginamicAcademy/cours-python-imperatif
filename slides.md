@@ -1969,3 +1969,25 @@ En Python, tous les objets vivent dans le tas : un nom de variable désigne l'un
 ## Stack et Heap en image
 
 ![La pile : les cadres de main, funcA et funcB empilés, la pile descend vers les adresses basses h:400](assets/stack-pile.jpg) ![Le tas : des objets alloués à des adresses arbitraires h:400](assets/heap-tas.jpg)
+
+---
+
+## Retirer les accents d'une chaîne
+
+`unicodedata.normalize('NFKD', texte)` sépare chaque lettre accentuée en deux caractères : la lettre, puis son signe.
+
+- NFKD (Normalization Form Compatibility Decomposition) : la forme décomposée.
+- `é` devient `e` + accent aigu ; `à` devient `a` + accent grave.
+- Les accents ne sont pas supprimés, seulement décomposés.
+- Pour les supprimer, on jette les signes : `encode('ASCII', 'ignore')`, puis `decode('ASCII')`. ASCII (American Standard Code for Information Interchange) ne connaît pas les accents.
+
+```python
+import unicodedata
+
+texte = "Éléphant"
+propre = unicodedata.normalize('NFKD', texte)
+propre = propre.encode('ASCII', 'ignore').decode('ASCII')
+print(propre)  # Elephant
+```
+
+
