@@ -1915,22 +1915,15 @@ deactivate
 
 <!-- _class: lead -->
 
-# Python impératif - les fondamentaux
+# Merci
 
-## De la variable à l'environnement virtuel
-
-Ce que vous emportez : nommer, décider, répéter, ranger, découper en fonctions.
-
-- Le TP de clôture vous attend : trente citations, puis le Titanic.
-- La suite du parcours : la programmation orientée objet.
+## Python impératif - les fondamentaux
 
 ---
 
 <!-- _class: lead -->
 
 # Annexes
-
-## Où vivent les variables : stack et heap
 
 ---
 
