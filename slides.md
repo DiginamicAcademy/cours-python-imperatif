@@ -139,6 +139,8 @@ class Chien:
 - **Syntaxe lisible** proche de l'anglais, **polyvalence** : web, données, automatisation, tests, administration système.
 - **Grande communauté**, **bibliothèques puissantes** (NumPy, Django, TensorFlow) et **multiplateforme**.
 
+Le détail, en annexe : [interprété et compilé](#interprété-et-compilé).
+
 ---
 
 <!-- _class: lead -->
@@ -227,7 +229,7 @@ print(ma_variable + 3) # 7
 - **Déclarer** : donner un nom et une valeur, `ma_variable = 4`. C'est la première fois que ce nom apparaît.
 - **Affecter** : donner une nouvelle valeur à un nom déjà déclaré, `ma_variable = 7`.
 - **Lire** : se servir de la valeur sans la changer, `print(ma_variable)`.
-- Python **supprime** seul une variable dont plus personne ne se sert : c'est le **ramasse-miettes**.
+- Python **supprime** seul une variable dont plus personne ne se sert : c'est le **ramasse-miettes** ([annexe : stack et heap](#stack-vs-heap)).
 - Elle devient indispensable dès que la valeur arrive d'un calcul, d'un fichier ou du clavier.
 
 ---
@@ -1921,3 +1923,56 @@ Ce que vous emportez : nommer, décider, répéter, ranger, découper en fonctio
 
 - Le TP de clôture vous attend : trente citations, puis le Titanic.
 - La suite du parcours : la programmation orientée objet.
+
+---
+
+<!-- _class: lead -->
+
+# Annexes
+
+## Où vivent les variables : stack et heap
+
+---
+
+## Interprété et compilé
+
+**Compilé** (C, C++, Rust, Go) : traduit une fois pour toutes, avant l'exécution
+
+- Un **compilateur** traduit le code source en code machine, dans un binaire exécutable.
+- Ce binaire est propre à un système et à un processeur (Linux, Windows, macOS).
+- Les erreurs de syntaxe et de type sont vues avant l'exécution.
+- L'ordinateur l'exécute ensuite directement, sans retraduire.
+
+**Interprété** (Python, Ruby, JavaScript) : traduit à mesure que le programme s'exécute
+
+- Un **interpréteur** lit le code source et exécute instruction par instruction.
+- Aucun binaire à produire : le même fichier tourne où l'interpréteur est installé.
+- Les erreurs sont vues à l'exécution, quand la ligne est atteinte.
+
+En Python, le code source est tout de même compilé en **bytecode** (`.pyc`), que la machine virtuelle exécute.
+
+---
+
+## Stack vs Heap
+
+**Stack (pile)** : mémoire à durée de vie courte
+
+- Stocke les variables locales et les informations des appels de fonctions.
+- Allocation et libération généralement automatiques.
+- Organisation en pile : le dernier entré sort le premier, LIFO (Last In, First Out).
+- Durée de vie généralement liée à l'exécution d'une fonction.
+
+**Heap (tas)** : mémoire à durée de vie flexible
+
+- Stocke les objets et données alloués dynamiquement.
+- Allocation et libération gérées par le programme ou le ramasse-miettes.
+- Durée de vie indépendante de la fonction qui les a créés.
+- Peut être partagée entre plusieurs parties du programme.
+
+En Python, tous les objets vivent dans le tas : un nom de variable désigne l'un d'eux.
+
+---
+
+## Stack et Heap en image
+
+![La pile : les cadres de main, funcA et funcB empilés, la pile descend vers les adresses basses h:400](assets/stack-pile.jpg) ![Le tas : des objets alloués à des adresses arbitraires h:400](assets/heap-tas.jpg)
