@@ -717,7 +717,25 @@ help('str.join')
 
 ---
 
-## I. Les f-strings
+## Avant les f-strings
+
+- **`format()`** : une chaîne modèle réutilisable, avec des paramètres nommés.
+- **`%`** et **`+`** : à reconnaître, pas à adopter.
+
+```python
+x, y = 2, 3
+
+# des + partout : convertir chaque nombre, surveiller chaque espace
+print("L'addition de " + str(x) + " et " + str(y) + " est égale à " + str(x + y))
+
+# format() : le gabarit reste lisible
+modele = "L'addition de {} et {} est égale à {}"
+print(modele.format(x, y, x + y))
+```
+
+---
+
+## Les f-strings
 
 ```python
 x = 2
@@ -736,28 +754,21 @@ Entre accolades, on peut mettre une **expression**, pas seulement un nom.
 
 ---
 
-## II, III, IV et V : les autres écritures
-
-- **`format()`** : une chaîne modèle réutilisable, avec des paramètres nommés.
-- **Les options de formatage** : largeurs, zéros de remplissage, codes de date.
-- **`%`** et **`+`** : à reconnaître, pas à adopter.
-
-```python
-x, y = 2, 3
-
-# des + partout : convertir chaque nombre, surveiller chaque espace
-print("L'addition de " + str(x) + " et " + str(y) + " est égale à " + str(x + y))
-
-# format() : le gabarit reste lisible
-modele = "L'addition de {} et {} est égale à {}"
-print(modele.format(x, y, x + y))
-```
-
----
-
 ## Les codes de formatage d'une date
 
-![Codes de formatage d'un objet date h:400](assets/formatage_date.png)
+- **Les options de formatage** : largeurs, zéros de remplissage, codes de date.
+
+```python
+from datetime import date
+
+d = date(2026, 1, 9)
+print(f"{d:%d/%m/%Y}")     # 09/01/2026
+print(f"{d:%A %d %B %Y}")  # Friday 09 January 2026
+```
+
+![Codes de formatage d'un objet date h:260](assets/formatage_date.png)
+
+[Codes de format : strftime et strptime (documentation Python)](https://docs.python.org/3/library/datetime.html#strftime-and-strptime-format-codes)
 
 ---
 <!-- _class: exercise -->
@@ -855,6 +866,21 @@ if note < 10:
 
 - `elif` n'évalue la suite que si tout ce qui précède est faux.
 - Deux `if` séparés n'ont aucun lien entre eux : les deux peuvent s'exécuter.
+
+---
+
+## La table de vérité de `and`, `or` et `^`
+
+| A | B | A and B | A or B | A ^ B |
+|---|---|---|---|---|
+| True | True | True | True | False |
+| True | False | False | True | True |
+| False | True | False | True | True |
+| False | False | False | False | False |
+
+- `and` : les deux conditions doivent être vraies.
+- `or` : au moins une suffit, et les deux aussi.
+- `^`, le OU exclusif (xor) : l'un ou l'autre, jamais les deux.
 
 ---
 
