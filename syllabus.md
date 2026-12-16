@@ -13,7 +13,7 @@
 | Durée | 2 jours, soit 14 heures |
 | Mode de déroulement | Présentiel, distanciel ou mixte |
 | Encadrement | Formateur ou formatrice |
-| Version du cours | v1.0.12 |
+| Version du cours | v1.0.14 |
 | Mise à jour | 16 décembre 2026 |
 
 ## 2. Public visé
@@ -48,14 +48,14 @@ Le module contribue au bloc **RNCP37873BC01, Développer une application sécuri
 
 Le module travaille les compétences suivantes du bloc **RNCP37873BC01, Développer une application sécurisée** :
 
-- **Installer et configurer son environnement de travail en fonction du projet** : installation de Python et de VS Code, vérification de l'interpréteur, création et activation d'un environnement virtuel par projet, installation de paquets isolés.
+- **Installer et configurer son environnement de travail en fonction du projet** : installation de Python, de Git et de VS Code, vérification de l'interpréteur, création et activation d'un environnement virtuel par projet, installation de paquets isolés.
 - **Développer des composants métier** : écriture de fonctions paramétrées, documentées et annotées, regroupées en modules, puis mobilisées dans un traitement de données de bout en bout.
 
 Ce sont les deux compétences de ce bloc que le module travaille ; les deux autres compétences du bloc ne sont pas abordées ici.
 
 ## 5. Programme
 
-Le parcours est organisé sur deux journées de 7 heures, de 9h00 à 12h30 et de 13h30 à 17h00, avec une pause déjeuner de 12h30 à 13h30. Les durées des chapitres reprennent le calibrage du cours ; les extensions facultatives retenues sont intégrées au minutage et peuvent être abandonnées si le temps manque. Les chapitres 17, 18 et 20 sont eux-mêmes signalés facultatifs dans le cours : le minutage les prévoit, ils peuvent être sautés sans casser la suite.
+Le parcours est organisé sur deux journées de 7 heures, de 9h00 à 12h30 et de 13h30 à 17h00, avec une pause déjeuner de 12h30 à 13h30. Les durées des chapitres reprennent le calibrage du cours ; les extensions facultatives retenues sont intégrées au minutage et peuvent être abandonnées si le temps manque. Les chapitres 16, 17 et 19 sont eux-mêmes signalés facultatifs dans le cours : le minutage les prévoit, ils peuvent être sautés sans casser la suite.
 
 ### Journée 1 : les briques du langage
 
@@ -77,10 +77,10 @@ Le parcours est organisé sur deux journées de 7 heures, de 9h00 à 12h30 et de
 | 13h30 à 14h00 | 09, Les opérateurs mathématiques | 30 min |
 | 14h00 à 14h30 | 10, Formatter les chaînes de caractères | 30 min |
 | 14h30 à 15h10 | 11, Les structures conditionnelles | 40 min |
-| 15h10 à 15h40 | 12, Les modules standards de Python | 30 min |
-| 15h40 à 15h55 | 13, Les objets muables et immuables | 15 min |
-| 15h55 à 16h15 | Extensions facultatives des chapitres 11 et 12 | 20 min |
-| 16h15 à 16h45 | Pause et échanges | 30 min |
+| 15h10 à 15h25 | 12, Les objets muables et immuables | 15 min |
+| 15h25 à 15h45 | Extension facultative du chapitre 11 (exercice 20) | 20 min |
+| 15h45 à 16h15 | Pause et échanges | 30 min |
+| 16h15 à 16h45 | Mise en pratique guidée des exercices des chapitres 01 à 12 | 30 min |
 | 16h45 à 17h00 | Synthèse de la journée | 15 min |
 
 ### Journée 2 : collections, fonctions et environnement
@@ -88,21 +88,20 @@ Le parcours est organisé sur deux journées de 7 heures, de 9h00 à 12h30 et de
 | Horaire | Contenu | Durée |
 | --- | --- | --- |
 | 9h00 à 9h10 | Accueil | 10 min |
-| 9h10 à 9h55 | 14, Les listes | 45 min |
-| 9h55 à 10h50 | 15, Les boucles | 55 min |
-| 10h50 à 10h58 | Extension facultative du chapitre 15 | 8 min |
-| 10h58 à 11h33 | 16, Les dictionnaires | 35 min |
-| 11h33 à 11h53 | 17, Les tuples (facultatif) | 20 min |
-| 11h53 à 11h59 | Extension facultative du chapitre 17 | 6 min |
-| 11h59 à 12h14 | 18, Les sets (facultatif) | 15 min |
+| 9h10 à 9h55 | 13, Les listes | 45 min |
+| 9h55 à 10h50 | 14, Les boucles | 55 min |
+| 10h50 à 11h25 | 15, Les dictionnaires | 35 min |
+| 11h25 à 11h45 | 16, Les tuples (facultatif) | 20 min |
+| 11h45 à 12h00 | 17, Les sets (facultatif) | 15 min |
+| 12h00 à 12h14 | Extensions facultatives des chapitres 13, 14 et 16 (exercices 22, 31 et 38) | 14 min |
 | 12h14 à 12h30 | Présentation du TP et des modalités de rendu | 16 min |
 | 12h30 à 13h30 | Pause déjeuner | 1 h |
-| 13h30 à 14h15 | 19, Les fonctions | 45 min |
-| 14h15 à 14h40 | 20, Les arguments flexibles (facultatif) | 25 min |
-| 14h40 à 15h00 | 21, Les annotations de type | 20 min |
-| 15h00 à 15h20 | 22, Les différentes documentations | 20 min |
-| 15h20 à 16h05 | 23, Les modules | 45 min |
-| 16h05 à 16h35 | 24, Les environnements virtuels | 30 min |
+| 13h30 à 14h15 | 18, Les fonctions | 45 min |
+| 14h15 à 14h40 | 19, Les arguments flexibles (facultatif) | 25 min |
+| 14h40 à 15h00 | 20, Les annotations de type | 20 min |
+| 15h00 à 15h20 | 21, Les différentes documentations | 20 min |
+| 15h20 à 16h05 | 22, Les modules | 45 min |
+| 16h05 à 16h35 | 23, Les environnements virtuels | 30 min |
 | 16h35 à 16h55 | QCM évaluatif | 20 min |
 | 16h55 à 17h00 | Bilan du module | 5 min |
 
@@ -110,7 +109,7 @@ Le parcours est organisé sur deux journées de 7 heures, de 9h00 à 12h30 et de
 
 | Support | Durée | Modalité |
 | --- | --- | --- |
-| TP-01, Analyser deux jeux de données | environ 2 h, plus un approfondissement facultatif d'environ 45 min | Travail individuel, hors temps de présence, rendu noté |
+| TP-01, Analyser deux jeux de données | Travail individuel, hors temps de présence, avec un approfondissement facultatif | Rendu noté |
 
 Le TP mobilise l'ensemble du programme sur deux jeux de données réels : un corpus de citations littéraires récupéré avec un module tiers, puis les passagers du Titanic lus avec le seul module standard `csv`. Les livrables exigés sont `citations.py` et `titanic.py` ; l'approfondissement facultatif fournit `auteurs.py` et `classement_the.csv`.
 
@@ -138,8 +137,8 @@ Le TP mobilise l'ensemble du programme sur deux jeux de données réels : un cor
 
 Deux instruments sont prévus :
 
-- **QCM évaluatif** : 15 questions à choix unique, 20 minutes, seuil de réussite fixé à 0,7 (11 réponses justes sur 15). Il porte sur les chapitres 01 à 24.
-- **TP intégrateur noté** : travail individuel d'environ 2 h, hors temps de présence, complété par un approfondissement facultatif d'environ 45 min. Les livrables exigés sont `citations.py` et `titanic.py` ; l'approfondissement fournit `auteurs.py` et `classement_the.csv`. Une note unique porte sur l'ensemble du TP.
+- **QCM évaluatif** : 15 questions à choix unique, 20 minutes, seuil de réussite fixé à 0,7 (11 réponses justes sur 15). Il porte sur l'ensemble du programme.
+- **TP intégrateur noté** : travail individuel hors temps de présence, complété par un approfondissement facultatif. Les livrables exigés sont `citations.py` et `titanic.py` ; l'approfondissement fournit `auteurs.py` et `classement_the.csv`. Une note unique porte sur l'ensemble du TP.
 
 Les exercices des chapitres sont formatifs et ne sont pas notés ; leur correction est fournie sous l'énoncé. Le TP comporte une auto-évaluation sous forme de liste de contrôle, à remplir avant le rendu.
 
@@ -151,13 +150,13 @@ La formation peut se dérouler en présentiel, en distanciel ou en mode mixte. �
 
 ## 10. Ressources
 
-Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy/cours-python-imperatif](https://github.com/DiginamicAcademy/cours-python-imperatif), version v1.0.12. Chaque chapitre est résumé ci-dessous avec les objectifs pédagogiques qu'il sert.
+Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy/cours-python-imperatif](https://github.com/DiginamicAcademy/cours-python-imperatif), version v1.0.14. Chaque chapitre est résumé ci-dessous avec les objectifs pédagogiques qu'il sert.
 
 ### Journée 1
 
-- **00.1, Deux paradigmes : impératif et objet.** Compare la programmation impérative à la programmation déclarative puis à la programmation orientée objet, et explique pourquoi Python traite presque tout comme un objet ; le chapitre présente aussi les standards de code. Portée : O1 et O3, en situant l'approche impérative suivie par le cours et en posant la notion d'objet reprise au chapitre 13.
+- **00.1, Deux paradigmes : impératif et objet.** Compare la programmation impérative à la programmation déclarative puis à la programmation orientée objet, explique pourquoi Python traite presque tout comme un objet et présente les standards de code, dont la PEP 8. Portée : O1 et O3, en situant l'approche impérative suivie par le cours et en posant la notion d'objet reprise au chapitre 12.
 - **00.2, Introduction à Python.** Explique ce qu'est un langage interprété, cite les atouts de Python, situe ses domaines d'utilisation et annonce le programme des deux journées. Portée : O1, en donnant le cadre du langage et les repères nécessaires avant d'écrire un premier script.
-- **00.3, Installation du poste de travail.** Installe Python, Git et VS Code, configure l'éditeur et un espace de notes, exécute un premier script puis le lance en mode débogage avec un point d'arrêt. Portée : O1 et O7, en préparant un environnement de travail capable d'exécuter et de versionner le code, et en posant les bases de l'isolation reprise au chapitre 24.
+- **00.3, Installation du poste de travail.** Installe Python, Git, VS Code et Obsidian, configure l'éditeur et un espace de notes, exécute un premier script puis le lance en mode débogage avec un point d'arrêt. Portée : O1 et O7, en préparant un environnement de travail capable d'exécuter et de versionner le code, et en posant les bases de l'isolation reprise au chapitre 23.
 - **01, Les variables.** Montre comment créer une variable, la réutiliser, la nommer validement et vérifier les mots réservés ; il décrit son cycle de vie et sa nature d'objet. Portée : O1 et O3, en installant l'affectation et la référence d'objet.
 - **02, Les chaînes de caractères.** Explique comment délimiter une chaîne, l'écrire sur plusieurs lignes, échapper les caractères spéciaux et neutraliser les anti-slashs avec une chaîne brute. Portée : O1 et O2, en fournissant le type de base du texte.
 - **03, Les nombres.** Distingue les entiers des nombres à virgule et signale les limites du calcul flottant. Portée : O1 et O2, en précisant le choix et le comportement des types numériques.
@@ -166,25 +165,24 @@ Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy
 - **06, Les constructeurs de types.** Montre qu'un type est une classe, comment convertir une valeur d'un type à un autre et comment lire une erreur de conversion. Portée : O2, en donnant les conversions qui permettent de choisir le type adapté.
 - **07, Interagir avec l'utilisateur.** Apprend à lire une saisie avec `input()`, dont la signature `input(prompt='') -> str` annonce une invite facultative et un résultat toujours de type chaîne, puis à convertir ce texte vers le type attendu. Portée : O1 et O2, en reliant lecture, conversion et affichage.
 - **08, Les méthodes de chaînes de caractères.** Parcourt les méthodes de casse, de remplacement, de découpage, de contrôle, de comptage et de recherche, et montre `help()`. Portée : O4 et O1, en outillant la transformation et l'affichage du texte.
-- **09, Les opérateurs mathématiques.** Présente les opérateurs arithmétiques, la bibliothèque `math`, les assignations composées, les comparaisons et l'opérateur `in`. Portée : O1 et O5, en fournissant les calculs et les tests dont les conditions ont besoin.
+- **09, Les opérateurs mathématiques.** Présente les sept opérateurs arithmétiques, la bibliothèque `math`, les assignations composées, les comparaisons et l'opérateur `in`. Portée : O1 et O5, en fournissant les calculs et les tests dont les conditions ont besoin.
 - **10, Formatter les chaînes de caractères.** Compare les f-strings, `format()`, les options de formatage, l'opérateur `%` et la concaténation avec `+`. Portée : O4, en montrant comment écrire un texte lisible à partir de valeurs.
 - **11, Les structures conditionnelles.** Traite `if`, `elif`, `else`, l'indentation, l'opérateur ternaire, les opérateurs logiques et `match case`, motifs et conditions gardes compris. Portée : O5, en apprenant à traduire un énoncé en branches et à éviter les pièges d'ordre.
-- **12, Les modules standards de Python.** Montre ce qu'est un module, comment utiliser la bibliothèque standard avec `random`, `os` puis `pathlib`, lister les éléments d'un module avec `dir()` et créer son propre module. Portée : O7, en ouvrant la bibliothèque livrée avec Python.
-- **13, Les objets muables et immuables.** Distingue les objets modifiables sur place des objets immuables et tire les conséquences pour le code. Portée : O3, en expliquant ce que devient une valeur quand elle est partagée entre plusieurs noms ou passée à une fonction.
+- **12, Les objets muables et immuables.** Distingue les objets modifiables sur place des objets immuables, classe les types déjà rencontrés et tire les conséquences pour les méthodes, les affectations et le débogage. Portée : O3, en expliquant ce que devient une valeur quand elle est partagée entre plusieurs noms ou passée à une fonction.
 
 ### Journée 2
 
-- **14, Les listes.** Couvre la création d'une liste, l'ajout et le retrait avec `append()`, `extend()`, `insert()`, `remove()` et `pop()`, l'accès par index, les slices avec pas, les fonctions et méthodes `len()`, `index()`, `count()`, `sort()`, `sorted()`, `filter()`, `join()` et `split()`, ainsi que `range()`. Portée : O2, O5 et O8, en fournissant la collection ordonnée et les parcours qui servent aux traitements de données.
-- **15, Les boucles.** Présente `for` et `enumerate()`, la clause `else` de `for`, `while`, `continue`, `break`, les compréhensions de listes, `any()` et `all()`. Portée : O5 et O8, en donnant les répétitions et les filtres d'un traitement de données.
-- **16, Les dictionnaires.** Montre la création, l'accès avec `dict[clé]` ou `get()`, la modification, l'ajout, la suppression, le parcours par clés, valeurs ou paires, et le tri d'un dictionnaire. Portée : O2 et O8, en introduisant la structure qui range des valeurs derrière des noms.
-- **17, Les tuples.** Chapitre facultatif. Définit les tuples, leur conversion avec les listes, leur immuabilité, y compris celle des références qu'ils contiennent, et leur intérêt. Portée : O2 et O3, en montrant une collection non modifiable et les effets de cette contrainte.
-- **18, Les sets.** Chapitre facultatif. Définit les sets, l'unicité des valeurs et les opérations entre ensembles avec `difference()`, `intersection()` et `union()`, et utilise `symmetric_difference()` dans la correction de l'exercice. Portée : O2 et O8, en fournissant les comparaisons et les dédoublonnages.
-- **19, Les fonctions.** Traite la définition et l'appel, `return`, les paramètres obligatoires et par défaut, les espaces global et local avec `globals()` et `locals()`, les fonctions `lambda`, le passage par référence et la récursivité, avec la recherche dichotomique et le parcours d'arborescence. Portée : O6 et O3, en apprenant à découper un programme et à suivre ce que deviennent les arguments.
-- **20, Les arguments flexibles.** Chapitre facultatif. Explique `*args`, `**kwargs`, leur combinaison et leurs usages courants. Portée : O6, en rendant les fonctions adaptables au nombre et à la forme des arguments.
-- **21, Les annotations de type.** Montre comment annoter variables, paramètres et retours, y compris l'union de types avec `|` depuis Python 3.10, les collections et les objets de classe. Portée : O6, en documentant la signature des fonctions.
-- **22, Les différentes documentations.** Range les commentaires, les docstrings de fonction, de module et de classe, la documentation de variable et la structure de documentation d'un fichier. Portée : O6 et O7, en rendant le code lisible et en apprenant à lire la documentation.
-- **23, Les modules.** Détaille l'import, l'alias, l'import ciblé, `dir()`, `pip` pour installer, lister et désinstaller, les modules courants `math`, `random` et `re`, puis la création d'un module de calcul documenté. Portée : O7 et O6, en montant un projet en fichiers réutilisables et en installant un paquet tiers.
-- **24, Les environnements virtuels.** Explique `venv`, la création et l'activation d'un environnement, la vérification de l'interpréteur, la désactivation et l'isolation des paquets installés. Portée : O7, en terminant l'installation d'un poste de travail propre à chaque projet.
+- **13, Les listes.** Couvre la création d'une liste, l'ajout et le retrait avec `append()`, `extend()`, `insert()`, `remove()` et `pop()`, l'accès par index, les slices avec pas, les fonctions et méthodes `len()`, `index()`, `count()`, `sort()`, `sorted()`, `filter()`, `join()` et `split()`, ainsi que `range()`. Portée : O2, O5 et O8, en fournissant la collection ordonnée et les parcours qui servent aux traitements de données.
+- **14, Les boucles.** Présente `for` et `enumerate()`, la clause `else` de `for`, `while`, `continue`, `break`, les compréhensions de listes, `any()` et `all()`. Portée : O5 et O8, en donnant les répétitions et les filtres d'un traitement de données.
+- **15, Les dictionnaires.** Montre la création, l'accès avec `dict[clé]` ou `get()`, la modification, l'ajout, la suppression, le parcours par clés, valeurs ou paires, et le tri d'un dictionnaire. Portée : O2 et O8, en introduisant la structure qui range des valeurs derrière des noms.
+- **16, Les tuples.** Chapitre facultatif. Définit les tuples, leur conversion avec les listes, leur immuabilité, y compris celle des références qu'ils contiennent, et leur intérêt. Portée : O2 et O3, en montrant une collection non modifiable et les effets de cette contrainte.
+- **17, Les sets.** Chapitre facultatif. Définit les sets, l'unicité des valeurs et les opérations entre ensembles avec `difference()`, `intersection()` et `union()`. Portée : O2 et O8, en fournissant les comparaisons et les dédoublonnages.
+- **18, Les fonctions.** Traite la définition et l'appel, `return`, les paramètres obligatoires et par défaut, les espaces global et local avec `globals()` et `locals()`, les fonctions `lambda`, le passage par référence et la récursivité, avec la recherche dichotomique et le parcours d'arborescence. Portée : O6 et O3, en apprenant à découper un programme et à suivre ce que deviennent les arguments.
+- **19, Les arguments flexibles.** Chapitre facultatif. Explique `*args`, `**kwargs`, leur combinaison et leurs usages courants. Portée : O6, en rendant les fonctions adaptables au nombre et à la forme des arguments.
+- **20, Les annotations de type.** Montre comment annoter variables, paramètres et retours, y compris l'union de types avec `|` depuis Python 3.10, les collections et les objets personnalisés. Portée : O6, en documentant la signature des fonctions.
+- **21, Les différentes documentations.** Range les commentaires, les docstrings de fonction, de module et de classe, la documentation de variable et la structure de documentation d'un fichier. Portée : O6 et O7, en rendant le code lisible et en apprenant à lire la documentation.
+- **22, Les modules.** Explique ce qu'est un module intégré ou personnalisé, l'import, l'alias, l'import ciblé et `dir()`, présente les modules de la bibliothèque standard `random`, `os`, `pathlib`, `math` et `re`, détaille `pip` pour installer, figer, lister et désinstaller un paquet, puis la création d'un module de calcul documenté. Portée : O7 et O6, en ouvrant la bibliothèque standard, en montant un projet en fichiers réutilisables et en installant un paquet tiers.
+- **23, Les environnements virtuels.** Explique `venv`, la création et l'activation d'un environnement, la vérification de l'interpréteur, la désactivation et l'isolation des paquets installés. Portée : O7, en terminant l'installation d'un poste de travail propre à chaque projet.
 
 ### Travaux pratiques et documents d'appui
 
@@ -195,9 +193,9 @@ Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy
 - **Travaux pratiques : mode d'emploi.** Explique comment travailler depuis le dossier du TP, les livrables attendus et l'environnement virtuel conseillé. Portée : O8 et O7, en cadrant le rendu du TP.
 - **Repli hors-ligne des citations.** Fournit un corpus de citations et un module de remplacement pour travailler sans réseau. Portée : O7 et O8, en permettant de poursuivre le TP quand l'accès réseau manque.
 - **Diaporama du cours.** Réunit les diapositives des deux journées : une ouverture par chapitre, les énoncés et les clés de correction des exercices, une diapositive de clôture et une partie Annexes consacrée aux notions hors programme (interprété et compilé, pile et tas, retrait des accents d'une chaîne). Portée : appui d'animation pour O1 à O8, en projetant les notions et les exercices des deux journées.
-- **QCM évaluatif Python impératif.** Propose 15 questions à choix unique sur les chapitres 01 à 24. Portée : évalue O1 à O7, en vérifiant les notions du programme.
+- **QCM évaluatif Python impératif.** Propose 15 questions à choix unique sur l'ensemble du programme. Portée : évalue O1 à O7, en vérifiant les notions du programme.
 - **Corrigé du TP impératif.** Document réservé au formateur ou à la formatrice, il accompagne la correction du TP. Portée : appuie O8, en guidant la correction du TP.
 
 ## 11. Mise à jour
 
-Syllabus mis à jour le 16 décembre 2026. Il correspond à la version v1.0.12 du cours. Le référentiel RNCP a été consulté le 16 décembre 2026 : fiche RNCP37873, [https://www.francecompetences.fr/recherche/rncp/37873/](https://www.francecompetences.fr/recherche/rncp/37873/).
+Syllabus mis à jour le 16 décembre 2026. Il correspond à la version v1.0.14 du cours. Le référentiel RNCP a été consulté le 16 décembre 2026 : fiche RNCP37873, [https://www.francecompetences.fr/recherche/rncp/37873/](https://www.francecompetences.fr/recherche/rncp/37873/).
