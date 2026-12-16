@@ -13,7 +13,7 @@
 | Durée | 2 jours, soit 14 heures |
 | Mode de déroulement | Présentiel, distanciel ou mixte |
 | Encadrement | Formateur ou formatrice |
-| Version du cours | v1.0.10 |
+| Version du cours | v1.0.12 |
 | Mise à jour | 16 décembre 2026 |
 
 ## 2. Public visé
@@ -151,44 +151,44 @@ La formation peut se dérouler en présentiel, en distanciel ou en mode mixte. �
 
 ## 10. Ressources
 
-Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy/cours-python-imperatif](https://github.com/DiginamicAcademy/cours-python-imperatif), version v1.0.10. Chaque chapitre est résumé ci-dessous avec les objectifs pédagogiques qu'il sert.
+Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy/cours-python-imperatif](https://github.com/DiginamicAcademy/cours-python-imperatif), version v1.0.12. Chaque chapitre est résumé ci-dessous avec les objectifs pédagogiques qu'il sert.
 
 ### Journée 1
 
-- **00.1, Deux paradigmes : impératif et objet.** Compare la programmation impérative à la programmation orientée objet et explique pourquoi Python traite presque tout comme un objet ; le chapitre présente aussi les standards de code. Portée : O1 et O3, en situant l'approche impérative suivie par le cours et en posant la notion d'objet reprise au chapitre 13.
-- **00.2, Introduction à Python.** Explique ce qu'est un langage interprété, cite les atouts de Python et situe ses domaines d'utilisation. Portée : O1, en donnant le cadre du langage et les repères nécessaires avant d'écrire un premier script.
-- **00.3, Installation du poste de travail.** Installe Python, Git et VS Code, configure l'éditeur et un espace de notes, puis fait tourner un premier script. Portée : O1 et O7, en préparant un environnement de travail capable d'exécuter et de versionner le code, et en posant les bases de l'isolation reprise au chapitre 24.
+- **00.1, Deux paradigmes : impératif et objet.** Compare la programmation impérative à la programmation déclarative puis à la programmation orientée objet, et explique pourquoi Python traite presque tout comme un objet ; le chapitre présente aussi les standards de code. Portée : O1 et O3, en situant l'approche impérative suivie par le cours et en posant la notion d'objet reprise au chapitre 13.
+- **00.2, Introduction à Python.** Explique ce qu'est un langage interprété, cite les atouts de Python, situe ses domaines d'utilisation et annonce le programme des deux journées. Portée : O1, en donnant le cadre du langage et les repères nécessaires avant d'écrire un premier script.
+- **00.3, Installation du poste de travail.** Installe Python, Git et VS Code, configure l'éditeur et un espace de notes, exécute un premier script puis le lance en mode débogage avec un point d'arrêt. Portée : O1 et O7, en préparant un environnement de travail capable d'exécuter et de versionner le code, et en posant les bases de l'isolation reprise au chapitre 24.
 - **01, Les variables.** Montre comment créer une variable, la réutiliser, la nommer validement et vérifier les mots réservés ; il décrit son cycle de vie et sa nature d'objet. Portée : O1 et O3, en installant l'affectation et la référence d'objet.
-- **02, Les chaînes de caractères.** Explique comment délimiter une chaîne, l'écrire sur plusieurs lignes et échapper les caractères spéciaux. Portée : O1 et O2, en fournissant le type de base du texte.
+- **02, Les chaînes de caractères.** Explique comment délimiter une chaîne, l'écrire sur plusieurs lignes, échapper les caractères spéciaux et neutraliser les anti-slashs avec une chaîne brute. Portée : O1 et O2, en fournissant le type de base du texte.
 - **03, Les nombres.** Distingue les entiers des nombres à virgule et signale les limites du calcul flottant. Portée : O1 et O2, en précisant le choix et le comportement des types numériques.
 - **04, Les booléens.** Présente les deux valeurs booléennes, leur lien avec les entiers et la conversion d'une valeur en vrai ou faux avec `bool()`. Portée : O2 et O5, en préparant les tests qui commandent les conditions.
 - **05, Les affectations multiples et parallèles.** Montre comment affecter la même valeur à plusieurs variables en une ligne, puis comment apparier plusieurs valeurs à plusieurs noms, y compris pour échanger deux variables sans variable temporaire ; il signale les écritures compactes illisibles. Portée : O1 et O2, en outillant l'affectation et en montrant que les valeurs déballées d'un tuple ou d'un dictionnaire gardent leur type.
-- **06, Les constructeurs de types.** Montre qu'un type est une classe et comment convertir une valeur d'un type à un autre. Portée : O2, en donnant les conversions qui permettent de choisir le type adapté.
+- **06, Les constructeurs de types.** Montre qu'un type est une classe, comment convertir une valeur d'un type à un autre et comment lire une erreur de conversion. Portée : O2, en donnant les conversions qui permettent de choisir le type adapté.
 - **07, Interagir avec l'utilisateur.** Apprend à lire une saisie avec `input()`, dont la signature `input(prompt='') -> str` annonce une invite facultative et un résultat toujours de type chaîne, puis à convertir ce texte vers le type attendu. Portée : O1 et O2, en reliant lecture, conversion et affichage.
 - **08, Les méthodes de chaînes de caractères.** Parcourt les méthodes de casse, de remplacement, de découpage, de contrôle, de comptage et de recherche, et montre `help()`. Portée : O4 et O1, en outillant la transformation et l'affichage du texte.
 - **09, Les opérateurs mathématiques.** Présente les opérateurs arithmétiques, la bibliothèque `math`, les assignations composées, les comparaisons et l'opérateur `in`. Portée : O1 et O5, en fournissant les calculs et les tests dont les conditions ont besoin.
-- **10, Formatter les chaînes de caractères.** Compare les f-strings, `format()`, les options de formatage, l'opérateur `%` et la concaténation avec `+`, et signale les template strings de Python 3.14 comme hors programme. Portée : O4, en montrant comment écrire un texte lisible à partir de valeurs.
-- **11, Les structures conditionnelles.** Traite `if`, `elif`, `else`, l'indentation, l'opérateur ternaire, les opérateurs logiques et `match case`. Portée : O5, en apprenant à traduire un énoncé en branches et à éviter les pièges d'ordre.
-- **12, Les modules standards de Python.** Montre ce qu'est un module, comment utiliser la bibliothèque standard, manipuler l'arborescence et les fichiers avec `os` puis `pathlib`, lister les éléments d'un module avec `dir()` et créer son propre module. Portée : O7, en ouvrant la bibliothèque livrée avec Python.
+- **10, Formatter les chaînes de caractères.** Compare les f-strings, `format()`, les options de formatage, l'opérateur `%` et la concaténation avec `+`. Portée : O4, en montrant comment écrire un texte lisible à partir de valeurs.
+- **11, Les structures conditionnelles.** Traite `if`, `elif`, `else`, l'indentation, l'opérateur ternaire, les opérateurs logiques et `match case`, motifs et conditions gardes compris. Portée : O5, en apprenant à traduire un énoncé en branches et à éviter les pièges d'ordre.
+- **12, Les modules standards de Python.** Montre ce qu'est un module, comment utiliser la bibliothèque standard avec `random`, `os` puis `pathlib`, lister les éléments d'un module avec `dir()` et créer son propre module. Portée : O7, en ouvrant la bibliothèque livrée avec Python.
 - **13, Les objets muables et immuables.** Distingue les objets modifiables sur place des objets immuables et tire les conséquences pour le code. Portée : O3, en expliquant ce que devient une valeur quand elle est partagée entre plusieurs noms ou passée à une fonction.
 
 ### Journée 2
 
-- **14, Les listes.** Couvre la création d'une liste, l'ajout et le retrait avec `append()`, `extend()`, `insert()`, `remove()` et `pop()`, l'accès par index, les slices avec pas, les fonctions et méthodes `len()`, `index()`, `count()`, `sort()`, `filter()`, `join()` et `split()`, ainsi que `range()`. Portée : O2, O5 et O8, en fournissant la collection ordonnée et les parcours qui servent aux traitements de données.
+- **14, Les listes.** Couvre la création d'une liste, l'ajout et le retrait avec `append()`, `extend()`, `insert()`, `remove()` et `pop()`, l'accès par index, les slices avec pas, les fonctions et méthodes `len()`, `index()`, `count()`, `sort()`, `sorted()`, `filter()`, `join()` et `split()`, ainsi que `range()`. Portée : O2, O5 et O8, en fournissant la collection ordonnée et les parcours qui servent aux traitements de données.
 - **15, Les boucles.** Présente `for` et `enumerate()`, la clause `else` de `for`, `while`, `continue`, `break`, les compréhensions de listes, `any()` et `all()`. Portée : O5 et O8, en donnant les répétitions et les filtres d'un traitement de données.
-- **16, Les dictionnaires.** Montre la création, l'accès avec `dict[clé]` ou `get()`, la modification, le parcours et le tri d'un dictionnaire. Portée : O2 et O8, en introduisant la structure qui range des valeurs derrière des noms.
-- **17, Les tuples.** Chapitre facultatif. Définit les tuples, leur conversion avec les listes, leur immuabilité et leur intérêt. Portée : O2 et O3, en montrant une collection non modifiable et les effets de cette contrainte.
-- **18, Les sets.** Chapitre facultatif. Définit les sets, l'unicité des valeurs et les opérations entre ensembles avec `difference()`, `intersection()` et `union()`, et montre `symmetric_difference()` sur un exemple. Portée : O2 et O8, en fournissant les comparaisons et les dédoublonnages.
-- **19, Les fonctions.** Traite la définition et l'appel, `return`, les paramètres obligatoires et par défaut, les espaces global et local, les fonctions `lambda`, le passage par référence et la récursivité, avec la recherche dichotomique et le parcours d'arborescence. Portée : O6 et O3, en apprenant à découper un programme et à suivre ce que deviennent les arguments.
+- **16, Les dictionnaires.** Montre la création, l'accès avec `dict[clé]` ou `get()`, la modification, l'ajout, la suppression, le parcours par clés, valeurs ou paires, et le tri d'un dictionnaire. Portée : O2 et O8, en introduisant la structure qui range des valeurs derrière des noms.
+- **17, Les tuples.** Chapitre facultatif. Définit les tuples, leur conversion avec les listes, leur immuabilité, y compris celle des références qu'ils contiennent, et leur intérêt. Portée : O2 et O3, en montrant une collection non modifiable et les effets de cette contrainte.
+- **18, Les sets.** Chapitre facultatif. Définit les sets, l'unicité des valeurs et les opérations entre ensembles avec `difference()`, `intersection()` et `union()`, et utilise `symmetric_difference()` dans la correction de l'exercice. Portée : O2 et O8, en fournissant les comparaisons et les dédoublonnages.
+- **19, Les fonctions.** Traite la définition et l'appel, `return`, les paramètres obligatoires et par défaut, les espaces global et local avec `globals()` et `locals()`, les fonctions `lambda`, le passage par référence et la récursivité, avec la recherche dichotomique et le parcours d'arborescence. Portée : O6 et O3, en apprenant à découper un programme et à suivre ce que deviennent les arguments.
 - **20, Les arguments flexibles.** Chapitre facultatif. Explique `*args`, `**kwargs`, leur combinaison et leurs usages courants. Portée : O6, en rendant les fonctions adaptables au nombre et à la forme des arguments.
-- **21, Les annotations de type.** Montre comment annoter paramètres et retours, y compris l'union de types avec `|` depuis Python 3.10. Portée : O6, en documentant la signature des fonctions.
-- **22, Les différentes documentations.** Range les commentaires, les docstrings, la documentation de variable et la structure de documentation d'un fichier. Portée : O6 et O7, en rendant le code lisible et en apprenant à lire la documentation.
+- **21, Les annotations de type.** Montre comment annoter variables, paramètres et retours, y compris l'union de types avec `|` depuis Python 3.10, les collections et les objets de classe. Portée : O6, en documentant la signature des fonctions.
+- **22, Les différentes documentations.** Range les commentaires, les docstrings de fonction, de module et de classe, la documentation de variable et la structure de documentation d'un fichier. Portée : O6 et O7, en rendant le code lisible et en apprenant à lire la documentation.
 - **23, Les modules.** Détaille l'import, l'alias, l'import ciblé, `dir()`, `pip` pour installer, lister et désinstaller, les modules courants `math`, `random` et `re`, puis la création d'un module de calcul documenté. Portée : O7 et O6, en montant un projet en fichiers réutilisables et en installant un paquet tiers.
-- **24, Les environnements virtuels.** Explique `venv`, la création et l'activation d'un environnement, et l'isolation des paquets installés. Portée : O7, en terminant l'installation d'un poste de travail propre à chaque projet.
+- **24, Les environnements virtuels.** Explique `venv`, la création et l'activation d'un environnement, la vérification de l'interpréteur, la désactivation et l'isolation des paquets installés. Portée : O7, en terminant l'installation d'un poste de travail propre à chaque projet.
 
 ### Travaux pratiques et documents d'appui
 
-- **TP-01, Analyser deux jeux de données.** Fait analyser deux jeux de données réels : des citations littéraires récupérées par un paquet tiers et les passagers du Titanic lus avec le module `csv`. Portée : O8, en mobilisant O6 pour les fonctions, O7 pour l'installation et les modules, O2 pour les collections, O4 pour l'affichage et O5 pour les conditions.
+- **TP-01, Analyser deux jeux de données.** Fait analyser deux jeux de données réels : des citations littéraires récupérées par un paquet tiers et les passagers du Titanic lus avec le module `csv` ; un approfondissement facultatif porte sur seize auteurs et l'écriture d'un classement CSV. Portée : O8, en mobilisant O6 pour les fonctions, O7 pour l'installation et les modules, O2 pour les collections, O4 pour l'affichage et O5 pour les conditions.
 - **Objectifs et points clés.** Rassemble, chapitre par chapitre, les objectifs d'apprentissage et les points clés, avec un renvoi depuis chaque chapitre. Portée : O1 à O8, en rendant explicite ce que l'apprenant doit savoir faire et retenir à chaque étape.
 - **Readme du cours.** Donne le sommaire des chapitres, les prérequis et les objectifs du cours. Portée : O1 à O8, en servant de point d'entrée et de vue d'ensemble.
 - **Glossaire et ressources.** Rassemble les sigles, les termes techniques et la documentation officielle, avec un renvoi au chapitre où chaque terme est manipulé. Portée : O7, en fournissant les références pour lire la documentation.
@@ -200,4 +200,4 @@ Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy
 
 ## 11. Mise à jour
 
-Syllabus mis à jour le 16 décembre 2026. Il correspond à la version v1.0.10 du cours. Le référentiel RNCP a été consulté le 16 décembre 2026 : fiche RNCP37873, [https://www.francecompetences.fr/recherche/rncp/37873/](https://www.francecompetences.fr/recherche/rncp/37873/).
+Syllabus mis à jour le 16 décembre 2026. Il correspond à la version v1.0.12 du cours. Le référentiel RNCP a été consulté le 16 décembre 2026 : fiche RNCP37873, [https://www.francecompetences.fr/recherche/rncp/37873/](https://www.francecompetences.fr/recherche/rncp/37873/).
