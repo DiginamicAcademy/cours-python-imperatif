@@ -13,8 +13,8 @@
 | Durée | 2 jours, soit 14 heures |
 | Mode de déroulement | Présentiel, distanciel ou mixte |
 | Encadrement | Formateur ou formatrice |
-| Version du cours | v1.0.8 |
-| Mise à jour | 11 décembre 2026 |
+| Version du cours | v1.0.10 |
+| Mise à jour | 16 décembre 2026 |
 
 ## 2. Public visé
 
@@ -151,7 +151,7 @@ La formation peut se dérouler en présentiel, en distanciel ou en mode mixte. �
 
 ## 10. Ressources
 
-Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy/cours-python-imperatif](https://github.com/DiginamicAcademy/cours-python-imperatif), version v1.0.8. Chaque chapitre est résumé ci-dessous avec les objectifs pédagogiques qu'il sert.
+Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy/cours-python-imperatif](https://github.com/DiginamicAcademy/cours-python-imperatif), version v1.0.10. Chaque chapitre est résumé ci-dessous avec les objectifs pédagogiques qu'il sert.
 
 ### Journée 1
 
@@ -194,10 +194,10 @@ Le cours public est accessible à l'adresse [https://github.com/DiginamicAcademy
 - **Glossaire et ressources.** Rassemble les sigles, les termes techniques et la documentation officielle, avec un renvoi au chapitre où chaque terme est manipulé. Portée : O7, en fournissant les références pour lire la documentation.
 - **Travaux pratiques : mode d'emploi.** Explique comment travailler depuis le dossier du TP, les livrables attendus et l'environnement virtuel conseillé. Portée : O8 et O7, en cadrant le rendu du TP.
 - **Repli hors-ligne des citations.** Fournit un corpus de citations et un module de remplacement pour travailler sans réseau. Portée : O7 et O8, en permettant de poursuivre le TP quand l'accès réseau manque.
-- **Diaporama du cours.** Réunit les diapositives des deux journées : une ouverture par chapitre, les énoncés et les clés de correction des exercices, et une diapositive de clôture. Portée : appui d'animation pour O1 à O8, en projetant les notions et les exercices des deux journées.
+- **Diaporama du cours.** Réunit les diapositives des deux journées : une ouverture par chapitre, les énoncés et les clés de correction des exercices, une diapositive de clôture et une partie Annexes consacrée aux notions hors programme (interprété et compilé, pile et tas, retrait des accents d'une chaîne). Portée : appui d'animation pour O1 à O8, en projetant les notions et les exercices des deux journées.
 - **QCM évaluatif Python impératif.** Propose 15 questions à choix unique sur les chapitres 01 à 24. Portée : évalue O1 à O7, en vérifiant les notions du programme.
 - **Corrigé du TP impératif.** Document réservé au formateur ou à la formatrice, il accompagne la correction du TP. Portée : appuie O8, en guidant la correction du TP.
 
 ## 11. Mise à jour
 
-Syllabus mis à jour le 11 décembre 2026. Il correspond à la version v1.0.8 du cours. Le référentiel RNCP a été consulté le 11 décembre 2026 : fiche RNCP37873, [https://www.francecompetences.fr/recherche/rncp/37873/](https://www.francecompetences.fr/recherche/rncp/37873/).
+Syllabus mis à jour le 16 décembre 2026. Il correspond à la version v1.0.10 du cours. Le référentiel RNCP a été consulté le 16 décembre 2026 : fiche RNCP37873, [https://www.francecompetences.fr/recherche/rncp/37873/](https://www.francecompetences.fr/recherche/rncp/37873/).
