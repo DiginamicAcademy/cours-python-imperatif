@@ -547,4 +547,3 @@ L'exercice referme le cours sur un objet complet : des fonctions (chapitre 18),
 ---
 
 [← Chapitre précédent](21-les-differentes-documentations.md) · [Sommaire](Readme.md) · [Chapitre suivant →](23-les-environnements-virtuels.md)
-
