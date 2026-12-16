@@ -753,8 +753,11 @@ modele = "L'addition de {} et {} est égale à {}"
 print(modele.format(x, y, x + y))
 ```
 
-![Codes de formatage d'un objet date w:240](assets/formatage_date.png)
+---
 
+## Les codes de formatage d'une date
+
+![Codes de formatage d'un objet date h:400](assets/formatage_date.png)
 
 ---
 <!-- _class: exercise -->
