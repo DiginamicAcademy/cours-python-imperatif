@@ -1,6 +1,6 @@
-[← Chapitre précédent](15-les-boucles.md) · [Sommaire](Readme.md) · [Chapitre suivant →](17-les-tuples.md)
+[← Chapitre précédent](14-les-boucles.md) · [Sommaire](Readme.md) · [Chapitre suivant →](16-les-tuples.md)
 
-# 16 - Les dictionnaires
+# 15 - Les dictionnaires
 
 ## 0. Introduction
 
@@ -13,20 +13,20 @@ enregistrement chargé en mémoire ou un fichier de configuration.
 
 Au programme :
 
-- [I. Définition et création](#16-i-définition-et-création)
-- [II. Accéder aux valeurs d'un dictionnaire](#16-ii-accéder-aux-valeurs-dun-dictionnaire)
-- [III. Modifier, ajouter ou supprimer une clé](#16-iii-modifier-ajouter-ou-supprimer-une-clé)
-- [IV. Boucler sur un dictionnaire](#16-iv-boucler-sur-un-dictionnaire)
-- [V. Trier un dictionnaire](#16-v-trier-un-dictionnaire)
-- [VII. Aller plus loin](#16-vii-aller-plus-loin)
+- [I. Définition et création](#15-i-définition-et-création)
+- [II. Accéder aux valeurs d'un dictionnaire](#15-ii-accéder-aux-valeurs-dun-dictionnaire)
+- [III. Modifier, ajouter ou supprimer une clé](#15-iii-modifier-ajouter-ou-supprimer-une-clé)
+- [IV. Boucler sur un dictionnaire](#15-iv-boucler-sur-un-dictionnaire)
+- [V. Trier un dictionnaire](#15-v-trier-un-dictionnaire)
+- [VII. Aller plus loin](#15-vii-aller-plus-loin)
 
-<a id="16-i-définition-et-création"></a>
+<a id="15-i-définition-et-création"></a>
 
 ## I. Définition et création
 
 Le dictionnaire Python est une structure de donnée régie par l'association clé - valeur. Il est l'équivalent du tableau associatif en PHP, ou de la Map en JavaScript. Il peut avoir une syntaxe proche du JSON lorsque ses clés sont des strings, ce qui le rend très adapté pour le web.
 
-Le dictionnaire est un objet **ordonné** et [muable](13-les-objets-muables-et-immuables.md) qui possède des clés qui doivent être uniques.
+Le dictionnaire est un objet **ordonné** et [muable](12-les-objets-muables-et-immuables.md) qui possède des clés qui doivent être uniques.
 
 ```python
 mon_dict = {
@@ -35,7 +35,7 @@ mon_dict = {
 }
 ```
 
-<a id="16-ii-accéder-aux-valeurs-dun-dictionnaire"></a>
+<a id="15-ii-accéder-aux-valeurs-dun-dictionnaire"></a>
 
 ## II. Accéder aux valeurs d'un dictionnaire
 
@@ -85,13 +85,13 @@ print(mon_dict.get(3, "La clé demandée n'existe pas !"))
 >
 > Utiliser `dict.get(clé)` au lieu de `dict[clé]` permet de boucler sur une liste de dictionnaires aux données incomplètes sans risquer de planter la boucle si une clé n'existe pas dans l'un d'entre eux.
 
-<a id="16-iii-modifier-ajouter-ou-supprimer-une-clé"></a>
+<a id="15-iii-modifier-ajouter-ou-supprimer-une-clé"></a>
 
 ## III. Modifier, ajouter ou supprimer une clé
 
 ### A. Modifier une valeur
 
-On utilise la même syntaxe que pour accéder à la valeur, c'est-à-dire via l'opérateur `[clé]`. Comme les dictionnaires sont des objets [muables](13-les-objets-muables-et-immuables.md), la modification des clés est persistante.
+On utilise la même syntaxe que pour accéder à la valeur, c'est-à-dire via l'opérateur `[clé]`. Comme les dictionnaires sont des objets [muables](12-les-objets-muables-et-immuables.md), la modification des clés est persistante.
 
 ```python
 mon_dict = {
@@ -137,7 +137,7 @@ if 2 in mon_dict: # contrôler la présence de la clé pour éviter de soulever 
 print(mon_dict)
 ```
 
-<a id="16-iv-boucler-sur-un-dictionnaire"></a>
+<a id="15-iv-boucler-sur-un-dictionnaire"></a>
 
 ## IV. Boucler sur un dictionnaire
 
@@ -187,11 +187,11 @@ for key, value in mon_dict.items(): # Séparation de la clé et la valeur en 2 v
     print(f"la clé {key} a pour valeur {value}")
 ```
 
-<a id="16-v-trier-un-dictionnaire"></a>
+<a id="15-v-trier-un-dictionnaire"></a>
 
 ## V. Trier un dictionnaire
 
-On peut utiliser les méthodes `sort()` et `sorted()` en passant en paramètre la liste de tuples obtenue à partir de la méthode `dict.items()`, et utiliser le paramètre `key` pour utiliser une fonction `lambda` de tri (nous verrons les fonctions lambda dans le [chapitre consacré aux fonctions](19-les-fonctions.md)). Enfin, la liste de tuples triée obtenue peut être reconvertie en dictionnaire.
+On peut utiliser les méthodes `sort()` et `sorted()` en passant en paramètre la liste de tuples obtenue à partir de la méthode `dict.items()`, et utiliser le paramètre `key` pour utiliser une fonction `lambda` de tri (nous verrons les fonctions lambda dans le [chapitre consacré aux fonctions](18-les-fonctions.md)). Enfin, la liste de tuples triée obtenue peut être reconvertie en dictionnaire.
 
 ```python
 mon_dict = {
@@ -264,7 +264,7 @@ mes_sites = {
 
 > 📌 [Documentation de pprint](https://docs.python.org/fr/3/library/pprint.html)
 
-### Exercice 35 - Ajouter un utilisateur
+### Exercice 32 - Ajouter un utilisateur
 
 ```python
 # Ajoutez un nouvel utilisateur au dictionnaire de "Mon super site", avec le nom, le prénom, la date de naissance et le nombre d'abonnés de votre choix, puis affichez le dictionnaire obtenu avec pprint pour un résultat plus lisible
@@ -290,7 +290,7 @@ pprint(mes_sites)
 
 </details>
 
-### Exercice 36 - Supprimer une abonnée
+### Exercice 33 - Supprimer une abonnée
 
 ```python
 # Supprimez l'abonnée Patricia Kaas de la liste des utilisateurs, puis affichez le dictionnaire obtenu avec pprint
@@ -309,7 +309,7 @@ pprint(mes_sites)
 
 </details>
 
-### Exercice 37 - Somme des abonnés de tous les sites
+### Exercice 34 - Somme des abonnés de tous les sites
 
 ```python
 # Calculez la somme du nombre d'abonnés de tous les utilisateurs de tous les sites : parcourez les paires clé-valeur du dictionnaire avec une boucle
@@ -333,7 +333,7 @@ print("nombre total d'abonné de tous les utilisateurs:", total)
 
 </details>
 
-### Exercice 38 - Moyenne d'âge des utilisateurs
+### Exercice 35 - Moyenne d'âge des utilisateurs
 
 ```python
 # Calculez la moyenne d'âge, en années, des utilisateurs de tous les sites
@@ -371,13 +371,13 @@ print("moyenne d'âge des utilisateurs:", total / compteur)
 
 </details>
 
-<a id="16-vii-aller-plus-loin"></a>
+<a id="15-vii-aller-plus-loin"></a>
 
 ## VII. Aller plus loin
 
 - Les dictionnaires sont la représentation naturelle d'une réponse de web service en JSON (JavaScript Object Notation) : les exercices de ce chapitre s'enchaînent exactement comme se lit un fichier de données réelles.
-- La méthode `sorted()` avec `key=lambda` est revue en détail dans le [chapitre consacré aux fonctions](19-les-fonctions.md) : c'est le moment d'y revenir si le tri vous a semblé magique.
+- La méthode `sorted()` avec `key=lambda` est revue en détail dans le [chapitre consacré aux fonctions](18-les-fonctions.md) : c'est le moment d'y revenir si le tri vous a semblé magique.
 
 ---
 
-[← Chapitre précédent](15-les-boucles.md) · [Sommaire](Readme.md) · [Chapitre suivant →](17-les-tuples.md)
+[← Chapitre précédent](14-les-boucles.md) · [Sommaire](Readme.md) · [Chapitre suivant →](16-les-tuples.md)

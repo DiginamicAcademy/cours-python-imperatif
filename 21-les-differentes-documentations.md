@@ -1,6 +1,6 @@
-[← Chapitre précédent](21-les-annotations-de-type.md) · [Sommaire](Readme.md) · [Chapitre suivant →](23-les-modules.md)
+[← Chapitre précédent](20-les-annotations-de-type.md) · [Sommaire](Readme.md) · [Chapitre suivant →](22-les-modules.md)
 
-# 22 - Les différentes documentations
+# 21 - Les différentes documentations
 
 ## 0. Introduction
 
@@ -13,14 +13,14 @@ généré tout seul à partir du fichier source. Ce chapitre les range.
 
 Au programme :
 
-- [I. La documentation en Python](#22-i-la-documentation-en-python)
-- [II. Les commentaires](#22-ii-les-commentaires)
-- [III. Les docstrings](#22-iii-les-docstrings)
-- [IV. Documenter une variable](#22-iv-documenter-une-variable)
-- [V. Les annotations de type comme documentation](#22-v-les-annotations-de-type-comme-documentation)
-- [VI. Structure de documentation de fichier](#22-vi-structure-de-documentation-de-fichier)
+- [I. La documentation en Python](#21-i-la-documentation-en-python)
+- [II. Les commentaires](#21-ii-les-commentaires)
+- [III. Les docstrings](#21-iii-les-docstrings)
+- [IV. Documenter une variable](#21-iv-documenter-une-variable)
+- [V. Les annotations de type comme documentation](#21-v-les-annotations-de-type-comme-documentation)
+- [VI. Structure de documentation de fichier](#21-vi-structure-de-documentation-de-fichier)
 
-<a id="22-i-la-documentation-en-python"></a>
+<a id="21-i-la-documentation-en-python"></a>
 
 ## I. La documentation en Python
 
@@ -32,7 +32,7 @@ Il existe plusieurs types de documentation couramment utilisés pour rendre le c
 
 Elle est également utile pour générer automatiquement des documentations conviviales pour les utilisateurs de vos bibliothèques et modules.
 
-<a id="22-ii-les-commentaires"></a>
+<a id="21-ii-les-commentaires"></a>
 
 ## II. Les commentaires
 
@@ -42,7 +42,7 @@ Les commentaires sont le moyen le plus simple de documenter votre code. Ils sont
 # Ceci est un commentaire simple
 ```
 
-<a id="22-iii-les-docstrings"></a>
+<a id="21-iii-les-docstrings"></a>
 
 ## III. Les docstrings
 
@@ -128,7 +128,7 @@ def division(dividende, diviseur):
     return dividende / diviseur
 ```
 
-<a id="22-iv-documenter-une-variable"></a>
+<a id="21-iv-documenter-une-variable"></a>
 
 ## IV. Documenter une variable
 
@@ -138,7 +138,7 @@ La documentation de variable est utilisée pour expliquer le but d'une variable,
 nombre_de_clients: int = 100  # Le nombre total de clients dans la base de données
 ```
 
-<a id="22-v-les-annotations-de-type-comme-documentation"></a>
+<a id="21-v-les-annotations-de-type-comme-documentation"></a>
 
 ## V. Les annotations de type comme documentation
 
@@ -149,9 +149,9 @@ def addition(a: int, b: int) -> int:
     return a + b
 ```
 
-C'est le sujet du [chapitre précédent](21-les-annotations-de-type.md) : les deux pratiques se cumulent, une docstring explique le **quoi**, l'annotation rappelle le **type**.
+C'est le sujet du [chapitre précédent](20-les-annotations-de-type.md) : les deux pratiques se cumulent, une docstring explique le **quoi**, l'annotation rappelle le **type**.
 
-<a id="22-vi-structure-de-documentation-de-fichier"></a>
+<a id="21-vi-structure-de-documentation-de-fichier"></a>
 
 ## VI. Structure de documentation de fichier
 
@@ -230,4 +230,4 @@ Ce gabarit est un modèle de début de fichier, pas un programme : la ligne `de
 
 ---
 
-[← Chapitre précédent](21-les-annotations-de-type.md) · [Sommaire](Readme.md) · [Chapitre suivant →](23-les-modules.md)
+[← Chapitre précédent](20-les-annotations-de-type.md) · [Sommaire](Readme.md) · [Chapitre suivant →](22-les-modules.md)

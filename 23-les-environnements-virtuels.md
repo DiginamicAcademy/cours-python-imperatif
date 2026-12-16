@@ -1,6 +1,6 @@
-[← Chapitre précédent](23-les-modules.md) · [Sommaire](Readme.md) · [Chapitre suivant →](A-Glossaire-et-ressources.md)
+[← Chapitre précédent](22-les-modules.md) · [Sommaire](Readme.md) · [Chapitre suivant →](A-Glossaire-et-ressources.md)
 
-# 24 - Les environnements virtuels
+# 23 - Les environnements virtuels
 
 ## 0. Introduction
 
@@ -12,11 +12,11 @@ première de tout ce qui suivra.
 
 Au programme :
 
-- [I. Définition](#24-i-définition)
-- [II. Création d'un environnement Python](#24-ii-création-dun-environnement-python)
-- [IV. Aller plus loin](#24-iv-aller-plus-loin)
+- [I. Définition](#23-i-définition)
+- [II. Création d'un environnement Python](#23-ii-création-dun-environnement-python)
+- [IV. Aller plus loin](#23-iv-aller-plus-loin)
 
-<a id="24-i-définition"></a>
+<a id="23-i-définition"></a>
 
 ## I. Définition
 
@@ -24,7 +24,7 @@ Un environnement virtuel est une version de python indépendante de la version i
 
 ![Deux sorties de `pip list` côte à côte : à gauche, un interpréteur déjà chargé de bibliothèques de données ; à droite, un environnement neuf où ne figurent que `pip`, `setuptools` et `wheel`](assets/venv-pip-list.png)
 
-<a id="24-ii-création-dun-environnement-python"></a>
+<a id="23-ii-création-dun-environnement-python"></a>
 
 ## II. Création d'un environnement Python
 
@@ -138,7 +138,7 @@ C'est la seconde liste qui porte tout l'enjeu de ce chapitre : `requests` et `f
 
 </details>
 
-<a id="24-iv-aller-plus-loin"></a>
+<a id="23-iv-aller-plus-loin"></a>
 
 ## IV. Aller plus loin
 
@@ -147,4 +147,4 @@ C'est la seconde liste qui porte tout l'enjeu de ce chapitre : `requests` et `f
 
 ---
 
-[← Chapitre précédent](23-les-modules.md) · [Sommaire](Readme.md) · [Chapitre suivant →](A-Glossaire-et-ressources.md)
+[← Chapitre précédent](22-les-modules.md) · [Sommaire](Readme.md) · [Chapitre suivant →](A-Glossaire-et-ressources.md)

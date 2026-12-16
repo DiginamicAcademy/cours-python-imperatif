@@ -1,6 +1,6 @@
-[← Chapitre précédent](17-les-tuples.md) · [Sommaire](Readme.md) · [Chapitre suivant →](19-les-fonctions.md)
+[← Chapitre précédent](16-les-tuples.md) · [Sommaire](Readme.md) · [Chapitre suivant →](18-les-fonctions.md)
 
-# 18 - Les sets
+# 17 - Les sets
 
 > ⏭️ **Facultatif.** Ce chapitre peut être sauté sans casser la suite : rien de ce qui suit n'en dépend. Il est là pour ceux qui veulent aller plus loin.
 
@@ -14,12 +14,12 @@ différentes, et des opérations pour les comparer entre elles.
 
 Au programme :
 
-- [I. Définition](#18-i-définition)
-- [II. Valeurs identiques interdites](#18-ii-valeurs-identiques-interdites)
-- [III. Méthodes de sets entre eux](#18-iii-méthodes-de-sets-entre-eux)
-- [V. Aller plus loin](#18-v-aller-plus-loin)
+- [I. Définition](#17-i-définition)
+- [II. Valeurs identiques interdites](#17-ii-valeurs-identiques-interdites)
+- [III. Méthodes de sets entre eux](#17-iii-méthodes-de-sets-entre-eux)
+- [V. Aller plus loin](#17-v-aller-plus-loin)
 
-<a id="18-i-définition"></a>
+<a id="17-i-définition"></a>
 
 ## I. Définition
 
@@ -29,7 +29,7 @@ Le set est un type de Collection dans Python. Il n'est **pas ordonné**, c'est-�
 mon_set = {"mon", "super", "set"}
 ```
 
-<a id="18-ii-valeurs-identiques-interdites"></a>
+<a id="17-ii-valeurs-identiques-interdites"></a>
 
 ## II. Valeurs identiques interdites
 
@@ -45,7 +45,7 @@ my_list = [1, 2, 3, 1]
 print(set(my_list)) # {1, 2, 3}
 ```
 
-<a id="18-iii-méthodes-de-sets-entre-eux"></a>
+<a id="17-iii-méthodes-de-sets-entre-eux"></a>
 
 ## III. Méthodes de sets entre eux
 
@@ -91,7 +91,7 @@ print(union) # {'rhubarbe', 'kaki', 'orange', 'banane', 'poire', 'pomme'}
 
 ## Exercices
 
-### Exercice 42 - Union, éléments communs, éléments distincts
+### Exercice 39 - Union, éléments communs, éléments distincts
 
 ```python
 # En appelant une méthode de set :
@@ -126,12 +126,12 @@ Deux particularités de ce jeu de données méritent un arrêt : `True` et `1` 
 
 </details>
 
-<a id="18-v-aller-plus-loin"></a>
+<a id="17-v-aller-plus-loin"></a>
 
 ## V. Aller plus loin
 
-- La liste exhaustive des méthodes de set ([w3schools](https://www.w3schools.com/python/python_sets_methods.asp)) couvre notamment `symmetric_difference()`, `isdisjoint()` et `issubset()` : la correction de l'exercice 42 en utilise une que le chapitre ne détaille pas.
+- La liste exhaustive des méthodes de set ([w3schools](https://www.w3schools.com/python/python_sets_methods.asp)) couvre notamment `symmetric_difference()`, `isdisjoint()` et `issubset()` : la correction de l'exercice 39 en utilise une que le chapitre ne détaille pas.
 
 ---
 
-[← Chapitre précédent](17-les-tuples.md) · [Sommaire](Readme.md) · [Chapitre suivant →](19-les-fonctions.md)
+[← Chapitre précédent](16-les-tuples.md) · [Sommaire](Readme.md) · [Chapitre suivant →](18-les-fonctions.md)

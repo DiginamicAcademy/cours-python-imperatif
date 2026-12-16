@@ -62,19 +62,19 @@ footer: "![height:20px](assets/Logo-diginamic-color-blk.png)"
 
 ---
 
-## Le programme des 24 chapitres
+## Le programme des 23 chapitres
 
 | # | Chapitre | # | Chapitre | # | Chapitre |
 |---|---|---|---|---|---|
-| 00.1 | Deux paradigmes | 07 | Interagir avec l'utilisateur | 16 | Les dictionnaires |
-| 00.2 | Introduction à Python | 08 | Méthodes de chaînes | 17 | Les tuples |
-| 00.3 | Installation du poste | 09 | Opérateurs mathématiques | 18 | Les sets |
-| 01 | Les variables | 10 | Formater les chaînes | 19 | Les fonctions |
-| 02 | Les chaînes de caractères | 11 | Conditions | 20 | Arguments flexibles |
-| 03 | Les nombres | 12 | Modules standards | 21 | Annotations de type |
-| 04 | Les booléens | 13 | Muable et immuable | 22 | Documentation |
-| 05 | Les affectations | 14 | Les listes | 23 | Les modules |
-| 06 | Constructeurs de types | 15 | Les boucles | 24 | Environnements virtuels |
+| 00.1 | Deux paradigmes | 07 | Interagir avec l'utilisateur | 16 | Les tuples |
+| 00.2 | Introduction à Python | 08 | Méthodes de chaînes | 17 | Les sets |
+| 00.3 | Installation du poste | 09 | Opérateurs mathématiques | 18 | Les fonctions |
+| 01 | Les variables | 10 | Formater les chaînes | 19 | Arguments flexibles |
+| 02 | Les chaînes de caractères | 11 | Conditions | 20 | Annotations de type |
+| 03 | Les nombres | 12 | Muable et immuable | 21 | Documentation |
+| 04 | Les booléens | 13 | Les listes | 22 | Les modules |
+| 05 | Les affectations | 14 | Les boucles | 23 | Environnements virtuels |
+| 06 | Constructeurs de types | 15 | Les dictionnaires |  |  |
 
 ---
 
@@ -668,6 +668,12 @@ help('str.join')
 
 `29 / 5`, `29 // 5` et `29 % 5` portent sur la même division et ne répondent pas à la même question.
 
+```python
+print(29 / 5)    # 5.8 : la division exacte
+print(29 // 5)   # 5 : le quotient entier
+print(29 % 5)    # 4 : le reste
+```
+
 ---
 
 ## Toutes les familles d'opérateurs du chapitre
@@ -681,6 +687,14 @@ help('str.join')
 | Appartenance | `in` |
 
 À noter : la notation `x++` n'existe pas en Python.
+
+```python
+x = 3
+x += 1   # exactement x = x + 1, en plus court
+print(x) # 4
+```
+
+L'assignation composée est du **sucre syntaxique** : une écriture plus courte, sans capacité nouvelle.
 
 ---
 <!-- _class: exercise -->
@@ -878,6 +892,11 @@ if note < 10:
 | False | True | False | True | True |
 | False | False | False | False | False |
 
+```python
+age, permis = 17, True
+print(age >= 18 and permis)   # False : une seule des deux conditions est vraie
+```
+
 - `and` : les deux conditions doivent être vraies.
 - `or` : au moins une suffit, et les deux aussi.
 - `^`, le OU exclusif (xor) : l'un ou l'autre, jamais les deux.
@@ -913,62 +932,28 @@ Depuis Python 3.10. Au-delà de l'égalité de valeur : l'**égalité de motif*
 
 ---
 
-<!-- _class: lead -->
+## L'opérateur ternaire
 
-# 12 - Les modules standards de Python
-
-## Ce qui est déjà là quand Python s'installe
-
----
-
-## Les modules du chapitre, et ce qu'ils font
-
-| Module | Ce qu'il apporte |
-|---|---|
-| `random` | des données aléatoires : `randint()`, `uniform()`, `randrange()` |
-| `os` | parler au système d'exploitation |
-| `pathlib` | manipuler des chemins de fichiers |
-| `datetime` | dates et heures |
-| `math` | les fonctions mathématiques avancées |
-
-Et la fonction `dir()` pour lister ce qu'un module contient.
-
----
-
-## Le module `random`, et deux façons d'importer
+- Une condition sur une seule ligne : une valeur **si** c'est vrai, l'autre **sinon**.
 
 ```python
-import random as rd
+age = 17
 
-print(rd.randint(1, 5))         # génère un entier aléatoire entre 1 et 5 inclus
-print(rd.uniform(0, 1))         # génère un float aléatoire entre 0 et 1 inclus
-print(rd.randrange(0, 101, 10)) # génère un entier aléatoire entre 0 et 101 exclus avec un pas de 10
+statut = "majeur" if age >= 18 else "mineur"
+print(statut)   # mineur
 ```
+
+- Dans une f-string, il choisit le texte à insérer, sans variable intermédiaire :
 
 ```python
-from random import randint
-
-print(randint(0, 5))
+print(f"Vous êtes {'majeur' if age >= 18 else 'mineur'}.")
 ```
-
-`from … import …` est **déconseillé** : on écrase la fonction importée, et l'implicite nuit à la lisibilité.
-
----
-<!-- _class: exercise -->
-
-## Les exercices du chapitre
-
-- **Exercice 21**
-- **Exercice 22**
-- **Exercice 23**
-
-[Énoncés et corrections, chapitre 12](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/12-les-modules-standards-de-python.md#exercices)
 
 ---
 
 <!-- _class: lead -->
 
-# 13 - Les objets muables et immuables
+# 12 - Les objets muables et immuables
 
 ## La distinction qui explique la moitié de vos bugs
 
@@ -997,22 +982,9 @@ print(nombre)           # 10 : rien n'a été stocké
 
 ---
 
-<!-- _class: exercise -->
-
-## Question de clôture
-
-Un collègue écrit `notes.sort()` puis `print(sorted(notes))` et s'étonne du résultat affiché. Que lui répondez-vous ?
-
-- A. Que `sorted()` trie la liste à l'envers
-- B. Que les deux trient, mais que `sort()` retourne une nouvelle liste sans toucher à l'ancienne
-- C. Que la liste avait déjà été triée sur place par `sort()` : `sorted()` ne peut que la retrouver triée
-- D. Que `sort()` ne fonctionne que sur des chaînes de caractères
-
----
-
 <!-- _class: lead -->
 
-# 14 - Les listes
+# 13 - Les listes
 
 ## La collection que vous utiliserez tous les jours
 
@@ -1140,17 +1112,17 @@ Même convention que les slices : la borne de fin est exclue. Sans `list()`, on
 
 ## Les exercices du chapitre
 
-- **Exercice 24**
-- **Exercice 25**
-- **Exercice 26**
+- **Exercice 21**
+- **Exercice 22**
+- **Exercice 23**
 
-[Énoncés et corrections, chapitre 14](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/14-les-listes.md#exercices)
+[Énoncés et corrections, chapitre 13](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/13-les-listes.md#exercices)
 
 ---
 
 <!-- _class: lead -->
 
-# 15 - Les boucles
+# 14 - Les boucles
 
 ## Répéter sans se répéter dans le code
 
@@ -1280,22 +1252,22 @@ Compact ne rime pas avec qualité.
 
 ## Les exercices du chapitre
 
+- **Exercice 24**
+- **Exercice 25**
+- **Exercice 26**
 - **Exercice 27**
 - **Exercice 28**
 - **Exercice 29**
 - **Exercice 30**
 - **Exercice 31**
-- **Exercice 32**
-- **Exercice 33**
-- **Exercice 34**
 
-[Énoncés et corrections, chapitre 15](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/15-les-boucles.md#exercices)
+[Énoncés et corrections, chapitre 14](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/14-les-boucles.md#exercices)
 
 ---
 
 <!-- _class: lead -->
 
-# 16 - Les dictionnaires
+# 15 - Les dictionnaires
 
 ## L'association clé - valeur
 
@@ -1409,18 +1381,18 @@ print(dict(sorted_dict))
 
 ## Les exercices du chapitre
 
+- **Exercice 32**
+- **Exercice 33**
+- **Exercice 34**
 - **Exercice 35**
-- **Exercice 36**
-- **Exercice 37**
-- **Exercice 38**
 
-[Énoncés et corrections, chapitre 16](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/16-les-dictionnaires.md#exercices)
+[Énoncés et corrections, chapitre 15](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/15-les-dictionnaires.md#exercices)
 
 ---
 
 <!-- _class: lead -->
 
-# 17 - Les tuples
+# 16 - Les tuples
 
 ## Des collections ordonnées, mais immuables
 
@@ -1455,24 +1427,24 @@ mon_tuple_mix[3][0] = 42 # Pour rappel une liste est un objet muable
 print(mon_tuple_mix)     # ('coucou', True, 45, [42, 2, 3])
 ```
 
-Le tuple garantit ses **références**, pas le contenu des objets muables qu'il héberge. Aller-retour en liste, modifier, reconvertir : c'est l'exercice 39.
+Le tuple garantit ses **références**, pas le contenu des objets muables qu'il héberge. Aller-retour en liste, modifier, reconvertir : c'est l'exercice 36.
 
 ---
 <!-- _class: exercise -->
 
 ## Les exercices du chapitre
 
-- **Exercice 39**
-- **Exercice 40**
-- **Exercice 41**
+- **Exercice 36**
+- **Exercice 37**
+- **Exercice 38**
 
-[Énoncés et corrections, chapitre 17](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/17-les-tuples.md#exercices)
+[Énoncés et corrections, chapitre 16](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/16-les-tuples.md#exercices)
 
 ---
 
 <!-- _class: lead -->
 
-# 18 - Les sets
+# 17 - Les sets
 
 ## Des ensembles de valeurs uniques
 
@@ -1510,15 +1482,15 @@ Le tuple garantit ses **références**, pas le contenu des objets muables qu'il 
 
 ## L'exercice du chapitre
 
-- **Exercice 42**
+- **Exercice 39**
 
-[Énoncés et corrections, chapitre 18](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/18-les-sets.md#exercices)
+[Énoncés et corrections, chapitre 17](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/17-les-sets.md#exercices)
 
 ---
 
 <!-- _class: lead -->
 
-# 19 - Les fonctions
+# 18 - Les fonctions
 
 ## Le mot le plus courant en programmation
 
@@ -1573,7 +1545,7 @@ Tous obligatoires, tous par défaut, ou un mélange des deux : trois formes, à
 (lambda x, y: x + y)(2, 4)
 ```
 
-- Une fonction **sans nom**, écrite en une expression - le `filter()` du chapitre 14 en exigeait une.
+- Une fonction **sans nom**, écrite en une expression - le `filter()` du chapitre 13 en exigeait une.
 - Un objet **muable** passé à une fonction peut être modifié à l'intérieur : le changement se voit dehors.
 - Une fonction **récursive** s'appelle elle-même : prévoir un cas d'arrêt, sinon Python s'arrête lui-même.
 - Réflexe : si une fonction modifie son argument, on l'écrit - dans son nom ou dans sa documentation.
@@ -1583,18 +1555,18 @@ Tous obligatoires, tous par défaut, ou un mélange des deux : trois formes, à
 
 ## Les exercices du chapitre
 
+- **Exercice 40**
+- **Exercice 41**
+- **Exercice 42**
 - **Exercice 43**
-- **Exercice 44**
-- **Exercice 45**
-- **Exercice 46**
 
-[Énoncés et corrections, chapitre 19](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/19-les-fonctions.md#exercices)
+[Énoncés et corrections, chapitre 18](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/18-les-fonctions.md#exercices)
 
 ---
 
 <!-- _class: lead -->
 
-# 20 - Les arguments flexibles
+# 19 - Les arguments flexibles
 
 ## `*args` et `**kwargs`
 
@@ -1660,17 +1632,17 @@ Usages courants : des **wrappers**, des fonctions de **log**, des fonctions **u
 
 ## Les exercices du chapitre
 
-- **Exercice 47**
-- **Exercice 48**
-- **Exercice 49**
+- **Exercice 44**
+- **Exercice 45**
+- **Exercice 46**
 
-[Énoncés et corrections, chapitre 20](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/20-les-arguments-flexibles.md#exercices)
+[Énoncés et corrections, chapitre 19](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/19-les-arguments-flexibles.md#exercices)
 
 ---
 
 <!-- _class: lead -->
 
-# 21 - Les annotations de type
+# 20 - Les annotations de type
 
 ## Du typage statique facultatif
 
@@ -1743,7 +1715,7 @@ Un exemple par famille dans le chapitre - les annotations se lisent au-dessus du
 
 <!-- _class: lead -->
 
-# 22 - Les différentes documentations
+# 21 - Les différentes documentations
 
 ## Un langage lisible ne veut pas dire un langage compris
 
@@ -1801,9 +1773,60 @@ Les quatre rubriques d'un fichier : **en-tête du module**, **docstring de chaq
 
 <!-- _class: lead -->
 
-# 23 - Les modules
+# 22 - Les modules
 
 ## Réutiliser le code des autres, et le vôtre
+
+---
+
+## Pourquoi des modules
+
+- Python ne charge rien d'avance : une poignée de modules internes au démarrage, le reste à la demande.
+- La bibliothèque standard compte près de 300 modules : les charger tous ralentirait chaque lancement.
+- Un module n'est chargé qu'une fois : le second `import` retrouve celui déjà en mémoire.
+
+```python
+import sys
+
+print("math" in sys.modules)   # False : pas encore chargé
+import math
+print("math" in sys.modules)   # True : chargé, et gardé
+```
+
+---
+
+## Les modules du chapitre, et ce qu'ils font
+
+| Module | Ce qu'il apporte |
+|---|---|
+| `random` | des données aléatoires : `randint()`, `uniform()`, `randrange()` |
+| `os` | parler au système d'exploitation |
+| `pathlib` | manipuler des chemins de fichiers |
+| `datetime` | dates et heures |
+| `math` | les fonctions mathématiques avancées |
+| `re` | rechercher et remplacer des motifs de texte |
+
+Et la fonction `dir()` pour lister ce qu'un module contient.
+
+---
+
+## Le module `random`, et deux façons d'importer
+
+```python
+import random as rd
+
+print(rd.randint(1, 5))         # génère un entier aléatoire entre 1 et 5 inclus
+print(rd.uniform(0, 1))         # génère un float aléatoire entre 0 et 1 inclus
+print(rd.randrange(0, 101, 10)) # génère un entier aléatoire entre 0 et 101 exclus avec un pas de 10
+```
+
+```python
+from random import randint
+
+print(randint(0, 5))
+```
+
+`from … import …` est **déconseillé** : on écrase la fonction importée, et l'implicite nuit à la lisibilité.
 
 ---
 
@@ -1850,6 +1873,7 @@ pip show requests
 ```shell
 pip list
 pip freeze > requirements.txt
+pip install -r requirements.txt
 ```
 
 ```shell
@@ -1859,20 +1883,24 @@ pip uninstall nom_du_module
 
 Sous Linux, c'est parfois `pip3` : certaines distributions réservent encore `pip` à Python 2.
 
+
 ---
 <!-- _class: exercise -->
 
-## L'exercice du chapitre
+## Les exercices du chapitre
 
+- **Exercice 47**
+- **Exercice 48**
+- **Exercice 49**
 - **Exercice 50**
 
-[Énoncés et corrections, chapitre 23](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/23-les-modules.md#exercices)
+[Énoncés et corrections, chapitre 22](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/22-les-modules.md#exercices)
 
 ---
 
 <!-- _class: lead -->
 
-# 24 - Les environnements virtuels
+# 23 - Les environnements virtuels
 
 ## Un interpréteur propre par projet
 
@@ -1927,7 +1955,7 @@ deactivate
 - **Exercice 52**
 - **Exercice 53**
 
-[Énoncés et corrections, chapitre 24](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/24-les-environnements-virtuels.md#exercices)
+[Énoncés et corrections, chapitre 23](https://github.com/DiginamicAcademy/cours-python-imperatif/blob/main/23-les-environnements-virtuels.md#exercices)
 
 ---
 
@@ -1992,12 +2020,6 @@ En Python, le code source est tout de même compilé en **bytecode** (`.pyc`), q
 - Peut être partagée entre plusieurs parties du programme.
 
 En Python, tous les objets vivent dans le tas : un nom de variable désigne l'un d'eux.
-
----
-
-## Stack et Heap en image
-
-![La pile : les cadres de main, funcA et funcB empilés, la pile descend vers les adresses basses h:400](assets/stack-pile.jpg) ![Le tas : des objets alloués à des adresses arbitraires h:400](assets/heap-tas.jpg)
 
 ---
 

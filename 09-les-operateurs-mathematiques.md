@@ -45,7 +45,7 @@ Ce sont `%` et `//` qui surprennent le plus : `29 / 5` demande « combien font
 
 ## II. Les opérations avancées avec la bibliothèque `math`
 
-La bibliothèque `math` fournit des fonctions pour des **opérations mathématiques** plus complexes. On l'**importe** avec le mot-clé `import`, puis on appelle ses fonctions (le chapitre [Les modules standards](12-les-modules-standards-de-python.md) détaille ce mécanisme).
+La bibliothèque `math` fournit des fonctions pour des **opérations mathématiques** plus complexes. On l'**importe** avec le mot-clé `import`, puis on appelle ses fonctions (le chapitre [Les modules](22-les-modules.md) détaille ce mécanisme).
 
 ```python
 import math

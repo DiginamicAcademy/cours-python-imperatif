@@ -1,6 +1,6 @@
-[← Chapitre précédent](18-les-sets.md) · [Sommaire](Readme.md) · [Chapitre suivant →](20-les-arguments-flexibles.md)
+[← Chapitre précédent](17-les-sets.md) · [Sommaire](Readme.md) · [Chapitre suivant →](19-les-arguments-flexibles.md)
 
-# 19 - Les fonctions
+# 18 - Les fonctions
 
 ## 0. Introduction
 
@@ -13,17 +13,17 @@ Tout le reste du cours, et tout programme un peu honnête, repose dessus.
 
 Au programme :
 
-- [I. Définitions](#19-i-définitions)
-- [II. Le mot clé `return`](#19-ii-le-mot-clé-return)
-- [III. Valeur de retour d'une fonction](#19-iii-valeur-de-retour-dune-fonction)
-- [IV. Les paramètres d'une fonction](#19-iv-les-paramètres-dune-fonction)
-- [V. Hiérarchie du code](#19-v-hiérarchie-du-code)
-- [VI. Les fonctions `lambda`](#19-vi-les-fonctions-lambda)
-- [VII. Passage d'un paramètre par référence](#19-vii-passage-dun-paramètre-par-référence)
-- [VIII. Récursivité](#19-viii-récursivité)
-- [X. Aller plus loin](#19-x-aller-plus-loin)
+- [I. Définitions](#18-i-définitions)
+- [II. Le mot clé `return`](#18-ii-le-mot-clé-return)
+- [III. Valeur de retour d'une fonction](#18-iii-valeur-de-retour-dune-fonction)
+- [IV. Les paramètres d'une fonction](#18-iv-les-paramètres-dune-fonction)
+- [V. Hiérarchie du code](#18-v-hiérarchie-du-code)
+- [VI. Les fonctions `lambda`](#18-vi-les-fonctions-lambda)
+- [VII. Passage d'un paramètre par référence](#18-vii-passage-dun-paramètre-par-référence)
+- [VIII. Récursivité](#18-viii-récursivité)
+- [X. Aller plus loin](#18-x-aller-plus-loin)
 
-<a id="19-i-définitions"></a>
+<a id="18-i-définitions"></a>
 
 ## I. Définitions
 
@@ -44,7 +44,7 @@ result = add(2, 3)
 print(result)
 ```
 
-<a id="19-ii-le-mot-clé-return"></a>
+<a id="18-ii-le-mot-clé-return"></a>
 
 ## II. Le mot clé `return`
 
@@ -71,7 +71,7 @@ def increment(x: int) -> int:
 Python n'empêche pas de rendre autre chose. Le chapitre des annotations de type
 y revient en détail.
 
-<a id="19-iii-valeur-de-retour-dune-fonction"></a>
+<a id="18-iii-valeur-de-retour-dune-fonction"></a>
 
 ## III. Valeur de retour d'une fonction
 
@@ -85,7 +85,7 @@ def do_nothing():
 print(do_nothing())
 ```
 
-<a id="19-iv-les-paramètres-dune-fonction"></a>
+<a id="18-iv-les-paramètres-dune-fonction"></a>
 
 ## IV. Les paramètres d'une fonction
 
@@ -115,7 +115,7 @@ print(dire_bonjour())           # Coucou mystérieux inconnu !
 
 > ⚠️ Si vous définissez des paramètres par défaut avec des paramètres obligatoires, vous devez vous assurer que les paramètres par défaut sont déclarés après tous les paramètres requis.
 
-<a id="19-v-hiérarchie-du-code"></a>
+<a id="18-v-hiérarchie-du-code"></a>
 
 ## V. Hiérarchie du code
 
@@ -184,23 +184,23 @@ pprint(locals())
 
 On voit ici que `variable_local` n'est pas accessible depuis l'espace global, mais que l'intégralité de l'espace global depuis l'intérieur de la fonction `faire_un_truc()` est disponible.
 
-<a id="19-vi-les-fonctions-lambda"></a>
+<a id="18-vi-les-fonctions-lambda"></a>
 
 ## VI. Les fonctions `lambda`
 
 Les fonctions `lambda` ou fonctions anonymes sont des fonctions n'ayant pas de nom et qui sont placées en paramètres d'autres fonctions. Elles sont alors appelées des `callback`.
 
-Les fonctions anonymes sont présentes dans l'exemple de la méthode `filter()` du chapitre sur [les listes](14-les-listes.md), et dans le chapitre pour [trier un dictionnaire](16-les-dictionnaires.md).
+Les fonctions anonymes sont présentes dans l'exemple de la méthode `filter()` du chapitre sur [les listes](13-les-listes.md), et dans le chapitre pour [trier un dictionnaire](15-les-dictionnaires.md).
 
-<a id="19-vii-passage-dun-paramètre-par-référence"></a>
+<a id="18-vii-passage-dun-paramètre-par-référence"></a>
 
 ## VII. Passage d'un paramètre par référence
 
-Comme nous l'avons vu lorsque nous avons parlé des [objets muables et immuables](13-les-objets-muables-et-immuables.md), certains objets sont passés par **valeur**, d'autres par **référence**. Les objets [immuables](13-les-objets-muables-et-immuables.md) comme les nombres sont passés par **valeur**, c'est-à-dire qu'une **copie** de l'objet est créée lorsqu'ils sont appelés dans la fonction, et l'objet originel **n'est pas altéré**.
+Comme nous l'avons vu lorsque nous avons parlé des [objets muables et immuables](12-les-objets-muables-et-immuables.md), certains objets sont passés par **valeur**, d'autres par **référence**. Les objets [immuables](12-les-objets-muables-et-immuables.md) comme les nombres sont passés par **valeur**, c'est-à-dire qu'une **copie** de l'objet est créée lorsqu'ils sont appelés dans la fonction, et l'objet originel **n'est pas altéré**.
 
 Au contraire, les listes qui sont des objets **muables**, vont être passées par **référence**, c'est-à-dire par **adresse mémoire**, et seront altérées dans la fonction. On en a vu un exemple dans le code du titre « Espace global et espace local ».
 
-<a id="19-viii-récursivité"></a>
+<a id="18-viii-récursivité"></a>
 
 ## VIII. Récursivité
 
@@ -281,7 +281,7 @@ show_tree()
 
 ## Exercices
 
-### Exercice 43 - Une fonction racine carrée
+### Exercice 40 - Une fonction racine carrée
 
 ```python
 # Définir une fonction square_root qui prend un paramètre et retourne la racine carrée de ce nombre (vous pouvez importer le module math)
@@ -304,7 +304,7 @@ print(square_root(4))
 
 </details>
 
-### Exercice 44 - Une fonction qui ne retourne rien
+### Exercice 41 - Une fonction qui ne retourne rien
 
 ```python
 # Définir une fonction extendator qui ne prend aucun paramètre et qui ne retourne rien.
@@ -334,7 +334,7 @@ C'est le cas d'école vu plus haut : la liste est un objet muable de l'espace g
 
 </details>
 
-### Exercice 45 - Composer deux fonctions
+### Exercice 42 - Composer deux fonctions
 
 ```python
 # Définir une fonction add qui prend deux nombres en paramètres et retourne la somme de ces deux nombres
@@ -363,7 +363,7 @@ print(add(carre(2), carre(3)))
 
 </details>
 
-### Exercice 46 - Le labyrinthe (facultatif)
+### Exercice 43 - Le labyrinthe (facultatif)
 
 ```python
 # Le labyrinthe
@@ -437,13 +437,13 @@ Le marquage `m[y][x] = -1` est la clé : la case visitée cesse d'être un chem
 
 </details>
 
-<a id="19-x-aller-plus-loin"></a>
+<a id="18-x-aller-plus-loin"></a>
 
 ## X. Aller plus loin
 
 - La recherche dichotomique et le parcours d'arborescence de ce chapitre sont deux visages de la même idée : un problème se résout en rappelant la même fonction sur une partie plus petite du problème.
-- La signature `def find_maze_exit(m: list[list[int]], x: int, y: int) -> None:` de la correction facultative annonce le chapitre suivant sur les [annotations de type](21-les-annotations-de-type.md) : vous pouvez déjà la lire comme « `m` est une liste de listes d'entiers, `x` et `y` sont des entiers ».
+- La signature `def find_maze_exit(m: list[list[int]], x: int, y: int) -> None:` de la correction facultative annonce le chapitre suivant sur les [annotations de type](20-les-annotations-de-type.md) : vous pouvez déjà la lire comme « `m` est une liste de listes d'entiers, `x` et `y` sont des entiers ».
 
 ---
 
-[← Chapitre précédent](18-les-sets.md) · [Sommaire](Readme.md) · [Chapitre suivant →](20-les-arguments-flexibles.md)
+[← Chapitre précédent](17-les-sets.md) · [Sommaire](Readme.md) · [Chapitre suivant →](19-les-arguments-flexibles.md)

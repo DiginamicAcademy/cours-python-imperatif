@@ -1,4 +1,4 @@
-[← Chapitre précédent](10-formatter-les-chaines-de-caracteres.md) · [Sommaire](Readme.md) · [Chapitre suivant →](12-les-modules-standards-de-python.md)
+[← Chapitre précédent](10-formatter-les-chaines-de-caracteres.md) · [Sommaire](Readme.md) · [Chapitre suivant →](12-les-objets-muables-et-immuables.md)
 
 # 11 - Les structures conditionnelles
 
@@ -355,4 +355,4 @@ Vérification avec les sept couleurs proposées, dans l'ordre : `(12, 72, 89)` 
 
 ---
 
-[← Chapitre précédent](10-formatter-les-chaines-de-caracteres.md) · [Sommaire](Readme.md) · [Chapitre suivant →](12-les-modules-standards-de-python.md)
+[← Chapitre précédent](10-formatter-les-chaines-de-caracteres.md) · [Sommaire](Readme.md) · [Chapitre suivant →](12-les-objets-muables-et-immuables.md)

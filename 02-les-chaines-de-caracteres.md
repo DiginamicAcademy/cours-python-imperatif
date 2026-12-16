@@ -76,7 +76,7 @@ print(simple_quote_triple)
 
 Notez le troisième exemple : en plus de passer à la ligne, les triples quotes
 laissent les apostrophes tranquilles. C'est ce qui en fait l'outil naturel pour les
-blocages de documentation de fonction, que vous croiserez au chapitre 22.
+blocages de documentation de fonction, que vous croiserez au chapitre 21.
 
 <a id="02-iii-caractères-spéciaux-et-échappement"></a>
 

@@ -275,24 +275,7 @@ Chaque chapitre du support n'en porte plus que le renvoi.
 - Le `match case` compare des **motifs** (une forme, une longueur), et ses gardes `if` doivent précéder le cas général.
 - `break` n'est pas nécessaire entre deux `case` : on ne « tombe » jamais du cas précédent dans le suivant.
 
-## 12 - Les modules standards de Python
-
-À l'issue de ce chapitre, vous serez capable de :
-
-- **Définir** ce qu'est un module et d'où viennent les fonctions déjà disponibles.
-- **Importer** un module de plusieurs façons et **choisir** la bonne.
-- **Manipuler** l'arborescence et les fichiers avec `os` puis `pathlib`.
-- **Explorer** un module inconnu avec `dir()`, et **créer** son propre module.
-
-### Points clés
-
-- Un module est un fichier Python contenant des fonctions ; la bibliothèque standard est installée avec Python, rien à télécharger.
-- `import random as rd` renomme, `from random import randint` isole une fonction - et expose à l'écraser par une variable du même nom. La forme explicite `random.randint()` reste la bonne pratique.
-- `pathlib.Path` remplace avantageusement `os.path` : un chemin est un objet, pas une chaîne, et `/` construit les chemins sur tous les systèmes.
-- `dir()` liste ce qu'un module contient, `help()` documente une fonction précise.
-- Un simple `.py` devient un module importable - à condition de ne pas lui donner le nom d'un module standard.
-
-## 13 - Les objets muables et immuables
+## 12 - Les objets muables et immuables
 
 À l'issue de ce chapitre, vous serez capable de :
 
@@ -309,7 +292,7 @@ Chaque chapitre du support n'en porte plus que le renvoi.
 - Réaffecter la même variable (`x = x.upper()`) est équivalent à créer `nouvelle_x` : c'est une question de lisibilité, pas de fonctionnement.
 - En cas de doute sur une méthode, on affiche l'objet après l'appel : la muabilité se vérifie en deux lignes.
 
-## 14 - Les listes
+## 13 - Les listes
 
 À l'issue de ce chapitre, vous serez capable de :
 
@@ -327,7 +310,7 @@ Chaque chapitre du support n'en porte plus que le renvoi.
 - `sort()` trie sur place et retourne `None` ; `sorted()` retourne une nouvelle liste.
 - `range()` et les slices partagent la même convention de borne exclue, et `range()` s'affiche avec `list()`.
 
-## 15 - Les boucles
+## 14 - Les boucles
 
 À l'issue de ce chapitre, vous serez capable de :
 
@@ -345,7 +328,7 @@ Chaque chapitre du support n'en porte plus que le renvoi.
 - Une compréhension de liste fabrique une **nouvelle** liste ; compacte n'est pas synonyme de lisible.
 - `any()` = au moins un vrai, `all()` = tous vrais ; les deux se marient très bien aux compréhensions.
 
-## 16 - Les dictionnaires
+## 15 - Les dictionnaires
 
 À l'issue de ce chapitre, vous serez capable de :
 
@@ -363,7 +346,7 @@ Chaque chapitre du support n'en porte plus que le renvoi.
 - Une boucle `for` parcourt les **clés** par défaut ; `keys()`, `values()` et `items()` donnent les trois autres lectures, et `items()` permet de séparer clé et valeur en deux variables.
 - On trie un dictionnaire en triant la liste de tuples rendue par `items()`, puis en reconvertissant le résultat avec `dict()`.
 
-## 17 - Les tuples
+## 16 - Les tuples
 
 À l'issue de ce chapitre, vous serez capable de :
 
@@ -380,7 +363,7 @@ Chaque chapitre du support n'en porte plus que le renvoi.
 - Moins de méthodes, mais de meilleures performances : le tuple est le choix par défaut quand la taille est connue.
 - `TypeError: 'tuple' object does not support item assignment` = on a essayé d'écrire dans un tuple.
 
-## 18 - Les sets
+## 17 - Les sets
 
 À l'issue de ce chapitre, vous serez capable de :
 
@@ -396,7 +379,7 @@ Chaque chapitre du support n'en porte plus que le renvoi.
 - `difference()`, `intersection()` et `union()` comparent des sets entre eux et retournent un nouveau set.
 - L'ordre d'affichage d'un set n'étant pas garanti, on ne s'appuie jamais dessus pour relire un résultat.
 
-## 19 - Les fonctions
+## 18 - Les fonctions
 
 À l'issue de ce chapitre, vous serez capable de :
 
@@ -415,7 +398,7 @@ Chaque chapitre du support n'en porte plus que le renvoi.
 - L'espace local voit l'espace global, l'inverse est faux - mais un objet muable de l'espace global reste modifiable depuis la fonction.
 - Une fonction récursive s'appelle elle-même et a besoin d'un cas d'arrêt, sinon elle tourne jusqu'à l'épuisement.
 
-## 20 - Les arguments flexibles
+## 19 - Les arguments flexibles
 
 À l'issue de ce chapitre, vous serez capable de :
 
@@ -432,7 +415,7 @@ Chaque chapitre du support n'en porte plus que le renvoi.
 - `**kwargs` se parcourt avec `.items()`, comme n'importe quel dictionnaire.
 - Cette souplesse sert aux wrappers, aux fonctions de log et aux fonctions utilitaires - pas à masquer une signature mal pensée.
 
-## 21 - Les annotations de type
+## 20 - Les annotations de type
 
 À l'issue de ce chapitre, vous serez capable de :
 
@@ -449,7 +432,7 @@ Chaque chapitre du support n'en porte plus que le renvoi.
 - Une collection annotée indique aussi son contenu : `List[int]`, `Tuple[float, float]`, `Dict[str, str]` - ou leurs équivalents en minuscules `list[int]`, `tuple[...]`, `dict[...]`.
 - `Optional[str]` annonce « une chaîne, ou `None` » ; `-> None` annonce une fonction qui ne retourne rien d'exploitable.
 
-## 22 - Les différentes documentations
+## 21 - Les différentes documentations
 
 À l'issue de ce chapitre, vous serez capable de :
 
@@ -467,27 +450,31 @@ Chaque chapitre du support n'en porte plus que le renvoi.
 - Les annotations de type documentent sans être de la documentation explicite : elles indiquent le type attendu, pas l'intention.
 - Un gabarit de fichier (nom du projet, auteur, date, zones d'imports et de variables) se remplit à la création du fichier.
 
-## 23 - Les modules
+## 22 - Les modules
 
-À l'issue de ce chapitre, vous serez capable de :
+À l'issue de ce chapitre, vous serez capable de :
 
-- **Décrire** ce qu'est un module et ce qu'il contient.
+- **Définir** ce qu'est un module et d'où viennent les fonctions déjà disponibles.
 - **Distinguer** les modules intégrés des modules personnalisés.
-- **Importer** un module entier, sous un alias, ou seulement l'élément dont on a besoin.
+- **Importer** un module entier, sous un alias, ou seulement l'élément dont on a besoin, et **choisir** la bonne forme.
+- **Manipuler** l'arborescence et les fichiers avec `os` puis `pathlib`.
+- **Explorer** un module inconnu avec `dir()`.
 - **Installer**, **lister** et **désinstaller** un package avec `pip`.
-- **Employer** trois modules intégrés : `math`, `random` et `re`.
+- **Employer** trois modules intégrés : `math`, `random` et `re`.
 - **Écrire** un module de calcul documenté et annoté, puis l'importer dans un autre fichier.
 
 ### Points clés
 
-- Un module est un **fichier** de déclarations et de définitions (fonctions, classes, variables, instructions), réutilisables dans d'autres programmes Python.
-- Deux origines : les modules **intégrés**, disponibles par défaut, et les modules **personnalisés**, que vous écrivez pour découper votre propre code.
-- `import math` amène le module et impose le préfixe `math.` ; `import math as m` change ce préfixe en `m.` ; `from math import sqrt` amène la fonction seule, sans préfixe.
-- `dir(math)` liste les éléments d'un module : c'est le réflexe à avoir quand on découvre un module inconnu.
+- Un module est un **fichier** de déclarations et de définitions (fonctions, classes, variables, instructions), réutilisables dans d'autres programmes Python ; la bibliothèque standard est installée avec Python, rien à télécharger.
+- Deux origines : les modules **intégrés**, disponibles par défaut, et les modules **personnalisés**, que vous écrivez pour découper votre propre code.
+- `import random as rd` renomme, `from random import randint` isole une fonction - et expose à l'écraser par une variable du même nom. La forme explicite `random.randint()` reste la bonne pratique.
+- `pathlib.Path` remplace avantageusement `os.path` : un chemin est un objet, pas une chaîne, et `/` construit les chemins sur tous les systèmes.
+- `dir()` liste ce qu'un module contient, `help()` documente une fonction précise.
+- Un simple `.py` devient un module importable - à condition de ne pas lui donner le nom d'un module standard.
 - `pip install`, `pip list` et `pip uninstall` sont les trois commandes de gestion des packages, qui proviennent du PyPI (Python Package Index).
-- `math`, `random` et `re` sont trois modules intégrés : calcul, aléatoire, expressions régulières.
+- `math`, `random` et `re` sont trois modules intégrés : calcul, aléatoire, expressions régulières.
 
-## 24 - Les environnements virtuels
+## 23 - Les environnements virtuels
 
 À l'issue de ce chapitre, vous serez capable de :
 

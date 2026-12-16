@@ -151,7 +151,7 @@ join  = "|".join(liste) # soulève une erreur
 ```
 
 La liste contenait des entiers, pas des chaînes : la méthode refuse. Vous verrez au
-chapitre 14 comment transformer tous les éléments d'une liste d'un coup.
+chapitre 13 comment transformer tous les éléments d'une liste d'un coup.
 
 <a id="08-iv-contrôler-une-chaîne"></a>
 

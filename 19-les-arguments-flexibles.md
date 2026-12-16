@@ -1,6 +1,6 @@
-[← Chapitre précédent](19-les-fonctions.md) · [Sommaire](Readme.md) · [Chapitre suivant →](21-les-annotations-de-type.md)
+[← Chapitre précédent](18-les-fonctions.md) · [Sommaire](Readme.md) · [Chapitre suivant →](20-les-annotations-de-type.md)
 
-# 20 - Les arguments flexibles
+# 19 - Les arguments flexibles
 
 > ⏭️ **Facultatif.** Ce chapitre peut être sauté sans casser la suite : rien de ce qui suit n'en dépend. Il est là pour ceux qui veulent aller plus loin.
 
@@ -15,20 +15,20 @@ croiserez dans presque toute la documentation de Python.
 
 Au programme :
 
-- [I. Introduction](#20-i-introduction)
-- [II. `*args` : arguments de fonction positionnels](#20-ii-args -arguments-de-fonction-positionnels)
-- [III. `**kwargs` : arguments de fonction par mot-clé](#20-iii-kwargs -arguments-de-fonction-par-mot-clé)
-- [IV. Combinaison de `*args` et `**kwargs`](#20-iv-combinaison-de-args-et-kwargs)
-- [V. Utilisations courantes](#20-v-utilisations-courantes)
-- [VII. Aller plus loin](#20-vii-aller-plus-loin)
+- [I. Introduction](#19-i-introduction)
+- [II. `*args` : arguments de fonction positionnels](#19-ii-args -arguments-de-fonction-positionnels)
+- [III. `**kwargs` : arguments de fonction par mot-clé](#19-iii-kwargs -arguments-de-fonction-par-mot-clé)
+- [IV. Combinaison de `*args` et `**kwargs`](#19-iv-combinaison-de-args-et-kwargs)
+- [V. Utilisations courantes](#19-v-utilisations-courantes)
+- [VII. Aller plus loin](#19-vii-aller-plus-loin)
 
-<a id="20-i-introduction"></a>
+<a id="19-i-introduction"></a>
 
 ## I. Introduction
 
 En Python, `*args` et `**kwargs` sont des concepts puissants pour gérer les arguments de fonction de manière flexible. Ils permettent de traiter un nombre variable d'arguments positionnels (`*args`) et d'arguments par mot-clé (`**kwargs`) dans une fonction.
 
-<a id="20-ii-args -arguments-de-fonction-positionnels"></a>
+<a id="19-ii-args -arguments-de-fonction-positionnels"></a>
 
 ## II. `*args` : arguments de fonction positionnels
 
@@ -44,7 +44,7 @@ ma_fonction(1, 2, 3, 4, 5)
 
 Dans cet exemple, la fonction `ma_fonction` accepte un nombre variable d'arguments positionnels, puis les affiche un par un.
 
-<a id="20-iii-kwargs -arguments-de-fonction-par-mot-clé"></a>
+<a id="19-iii-kwargs -arguments-de-fonction-par-mot-clé"></a>
 
 ## III. `**kwargs` : arguments de fonction par mot-clé
 
@@ -62,7 +62,7 @@ ma_fonction(nom="Alice", age=30, ville="Paris")
 
 Dans cet exemple, la fonction `ma_fonction` accepte un nombre variable d'arguments par mot-clé, puis les affiche avec leur nom et leur valeur.
 
-<a id="20-iv-combinaison-de-args-et-kwargs"></a>
+<a id="19-iv-combinaison-de-args-et-kwargs"></a>
 
 ## IV. Combinaison de `*args` et `**kwargs`
 
@@ -81,7 +81,7 @@ ma_fonction("Premier", 2, 3, nom="Alice", age=30, ville="Paris")
 
 Dans cet exemple, `arg1` est un argument positionnel, `*args` reçoit les arguments positionnels supplémentaires, et `**kwargs` reçoit les arguments par mot-clé.
 
-<a id="20-v-utilisations-courantes"></a>
+<a id="19-v-utilisations-courantes"></a>
 
 ## V. Utilisations courantes
 
@@ -93,7 +93,7 @@ Dans cet exemple, `arg1` est un argument positionnel, `*args` reçoit les argume
 
 ## Exercices
 
-### Exercice 47 - Somme et affichage avec `*args`
+### Exercice 44 - Somme et affichage avec `*args`
 
 ```python
 # 1. Définissez une fonction `addition` qui prend un nombre variable d'arguments et retourne leur somme, puis appelez-la pour la tester.
@@ -127,7 +127,7 @@ liste_arguments(1, 2, 3, 4)     # Devrait afficher chaque nombre sur une nouvell
 
 </details>
 
-### Exercice 48 - Informations et produit avec `**kwargs`
+### Exercice 45 - Informations et produit avec `**kwargs`
 
 ```python
 # 1. Définissez une fonction `infos_personnelles` qui prend un nombre variable d'arguments par mot-clé et affiche ces informations, puis appelez-la pour la tester.
@@ -177,7 +177,7 @@ print(multiplication_kwargs(x=1, y=10, z=0.5))  # Devrait afficher 5.0
 
 </details>
 
-### Exercice 49 - Tout combiner
+### Exercice 46 - Tout combiner
 
 ```python
 # 1. Définissez une fonction `affiche_details` qui accepte un argument positionnel, un nombre variable d'arguments positionnels et un nombre variable d'arguments par mot-clé, puis appelez-la pour la tester.
@@ -216,13 +216,13 @@ Le second appel, `affiche_details("Test", a=10, b=20)`, montre que `*args` peut 
 
 </details>
 
-<a id="20-vii-aller-plus-loin"></a>
+<a id="19-vii-aller-plus-loin"></a>
 
 ## VII. Aller plus loin
 
-- `sum()` employée dans la correction de l'exercice 47 est une fonction intégrée qui additionne les éléments d'une séquence : elle remplace avantageusement l'accumulateur écrit à la main dans un `for`.
+- `sum()` employée dans la correction de l'exercice 44 est une fonction intégrée qui additionne les éléments d'une séquence : elle remplace avantageusement l'accumulateur écrit à la main dans un `for`.
 - Les wrappers et les fonctions de log évoqués plus haut deviennent concrets quand on découvre les décorateurs, dans le cours consacré à la programmation orientée objet.
 
 ---
 
-[← Chapitre précédent](19-les-fonctions.md) · [Sommaire](Readme.md) · [Chapitre suivant →](21-les-annotations-de-type.md)
+[← Chapitre précédent](18-les-fonctions.md) · [Sommaire](Readme.md) · [Chapitre suivant →](20-les-annotations-de-type.md)

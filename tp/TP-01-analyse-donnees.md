@@ -1,6 +1,6 @@
 # TP - Analyser deux jeux de données
 
-> **Nature :** TP de fin de cours, **noté** · **Prérequis :** les 24 chapitres du cours
+> **Nature :** TP de fin de cours, **noté** · **Prérequis :** les 23 chapitres du cours
 
 ## En bref
 
@@ -43,7 +43,7 @@ Le reste s'installe.
 
 ## Préparatifs
 
-1. Créez un environnement virtuel pour ce TP et activez-le (chapitre 24).
+1. Créez un environnement virtuel pour ce TP et activez-le (chapitre 23).
 2. Installez le module de citations et ses certificats :
 
    ```shell
@@ -94,7 +94,7 @@ with open("data/titanic_survival.csv", encoding="utf-8", newline="") as fichier:
 - `csv.DictReader` : la première ligne du fichier fournit les clés, chaque autre ligne devient un dictionnaire. On écrit `ligne["age"]` au lieu de compter les colonnes.
 - **Tout ce que `csv` lit est une chaîne de caractères** : `"29"`, et non `29` ; `""` quand la valeur manque, et non `0` ni `None`. C'est la source de la moitié des erreurs de ce TP.
 
-Pour découper un texte en mots, avec `re` (chapitre 23) : `re.findall(r"\w+", texte.lower())` rend la liste des mots, ponctuation retirée.
+Pour découper un texte en mots, avec `re` (chapitre 22) : `re.findall(r"\w+", texte.lower())` rend la liste des mots, ponctuation retirée.
 
 ## Exercice 1 - Trente citations d'un auteur
 
@@ -197,14 +197,14 @@ Avant de rendre, vérifiez que :
 
 | Besoin | Chapitre |
 | --- | --- |
-| Installer un paquet avec `pip` | [23 - Les modules](../23-les-modules.md) |
-| Isoler le projet dans un environnement virtuel | [24 - Les environnements virtuels](../24-les-environnements-virtuels.md) |
-| Importer un module, ou une seule de ses fonctions | [23 - Les modules](../23-les-modules.md) |
-| Découper un texte avec `re.findall` | [23 - Les modules](../23-les-modules.md) |
-| Compter dans un dictionnaire | [17 - Les dictionnaires](../16-les-dictionnaires.md) |
-| Intersection de sets | [18 - Les sets](../18-les-sets.md) |
-| Trier, en ordre décroissant | [14 - Les listes](../14-les-listes.md) |
-| Parcourir | [16 - Les boucles](../15-les-boucles.md) |
-| Partager le travail entre deux fonctions | [19 - Les fonctions](../19-les-fonctions.md) |
+| Installer un paquet avec `pip` | [22 - Les modules](../22-les-modules.md) |
+| Isoler le projet dans un environnement virtuel | [23 - Les environnements virtuels](../23-les-environnements-virtuels.md) |
+| Importer un module, ou une seule de ses fonctions | [22 - Les modules](../22-les-modules.md) |
+| Découper un texte avec `re.findall` | [22 - Les modules](../22-les-modules.md) |
+| Compter dans un dictionnaire | [15 - Les dictionnaires](../15-les-dictionnaires.md) |
+| Intersection de sets | [17 - Les sets](../17-les-sets.md) |
+| Trier, en ordre décroissant | [13 - Les listes](../13-les-listes.md) |
+| Parcourir | [14 - Les boucles](../14-les-boucles.md) |
+| Partager le travail entre deux fonctions | [18 - Les fonctions](../18-les-fonctions.md) |
 | Tester une valeur manquante | [11 - Les structures conditionnelles](../11-les-structures-conditionnelles.md) |
 | Aligner une sortie lisible | [10 - Formater les chaînes de caractères](../10-formatter-les-chaines-de-caracteres.md) |

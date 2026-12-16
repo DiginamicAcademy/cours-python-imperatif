@@ -1,6 +1,6 @@
-[← Chapitre précédent](16-les-dictionnaires.md) · [Sommaire](Readme.md) · [Chapitre suivant →](18-les-sets.md)
+[← Chapitre précédent](15-les-dictionnaires.md) · [Sommaire](Readme.md) · [Chapitre suivant →](17-les-sets.md)
 
-# 17 - Les tuples
+# 16 - Les tuples
 
 > ⏭️ **Facultatif.** Ce chapitre peut être sauté sans casser la suite : rien de ce qui suit n'en dépend. Il est là pour ceux qui veulent aller plus loin.
 
@@ -16,16 +16,16 @@ contenu identique.
 
 Au programme :
 
-- [I. Définir un tuple](#17-i-définir-un-tuple)
-- [II. Convertir entre liste et tuple](#17-ii-convertir-entre-liste-et-tuple)
-- [III. Immuable, mais pas blindé](#17-iii-immuable-mais-pas-blindé)
-- [IV. Quel intérêt ?](#17-iv-quel-intérêt)
+- [I. Définir un tuple](#16-i-définir-un-tuple)
+- [II. Convertir entre liste et tuple](#16-ii-convertir-entre-liste-et-tuple)
+- [III. Immuable, mais pas blindé](#16-iii-immuable-mais-pas-blindé)
+- [IV. Quel intérêt ?](#16-iv-quel-intérêt)
 
-<a id="17-i-définir-un-tuple"></a>
+<a id="16-i-définir-un-tuple"></a>
 
 ## I. Définir un tuple
 
-Les tuples sont des collections comme [les listes](16-les-dictionnaires.md) à l'exception qu'ils sont [immuables](13-les-objets-muables-et-immuables.md), et qu'**on ne peut plus modifier leur contenu une fois initialisé**.
+Les tuples sont des collections comme [les listes](15-les-dictionnaires.md) à l'exception qu'ils sont [immuables](12-les-objets-muables-et-immuables.md), et qu'**on ne peut plus modifier leur contenu une fois initialisé**.
 
 ```python
 # Les tuples s'initialisent comme des listes mais en utilisant les parenthèses (optionnelles mais fortement conseillées pour la lisibilité)
@@ -35,7 +35,7 @@ mon_tuple_mix = ("coucou", True, 45, [1, 2, 3])
 
 Comme une liste, un tuple accepte des types différents et peut contenir une autre collection. Comme une liste aussi, il est **ordonné** : `mon_tuple[0]` vaut `1`, `mon_tuple[-1]` vaut `3`. Ce qui change, c'est ce que vous avez le droit de faire **après**.
 
-<a id="17-ii-convertir-entre-liste-et-tuple"></a>
+<a id="16-ii-convertir-entre-liste-et-tuple"></a>
 
 ## II. Convertir entre liste et tuple
 
@@ -48,9 +48,9 @@ print(list(mon_tuple))  # [1, 2, 3]
 print(tuple([1, 2, 3])) # (1, 2, 3)
 ```
 
-Ces deux allers-retours sont le moyen le plus simple de travailler sur un tuple : on le convertit en liste, on modifie, on reconvertit. Vous ferez exactement cela dans l'exercice 39.
+Ces deux allers-retours sont le moyen le plus simple de travailler sur un tuple : on le convertit en liste, on modifie, on reconvertit. Vous ferez exactement cela dans l'exercice 36.
 
-<a id="17-iii-immuable-mais-pas-blindé"></a>
+<a id="16-iii-immuable-mais-pas-blindé"></a>
 
 ## III. Immuable, mais pas blindé
 
@@ -65,7 +65,7 @@ print(mon_tuple_mix)     # ('coucou', True, 45, [42, 2, 3])
 
 Lisons la ligne de droite à gauche : `mon_tuple_mix[3]` désigne la liste `[1, 2, 3]` - le tuple, lui, ne bouge pas, on ne remplace aucun de ses éléments - puis `[0] = 42` modifie **cette liste**, qui est muable. Ce que le tuple garantit, c'est la stabilité de **ses références** : ni ajout, ni retrait, ni remplacement d'un élément (`mon_tuple_mix[1] = 200` lève une `TypeError`). Ce qu'il ne garantit pas, c'est le contenu des objets muables qu'il héberge.
 
-<a id="17-iv-quel-intérêt"></a>
+<a id="16-iv-quel-intérêt"></a>
 
 ## IV. Quel intérêt ?
 
@@ -81,7 +81,7 @@ Le réflexe inverse est tout aussi simple : dès qu'il faut ajouter, retirer ou
 
 ## Exercices
 
-### Exercice 39 - Créer, convertir, reconvertir
+### Exercice 36 - Créer, convertir, reconvertir
 
 ```python
 # 1. Déclarez un tuple qui contient les valeurs 10, 20, 30, 40. Affichez ce tuple.
@@ -118,7 +118,7 @@ Essayez, pour voir, d'écrire `mon_tuple[0] = 15` à la place de l'étape 2 : P
 
 </details>
 
-### Exercice 40 - Modifier sans modifier
+### Exercice 37 - Modifier sans modifier
 
 ```python
 # 1. Déclarez un tuple qui contient une chaîne de caractères, un nombre et une liste. Affichez ce tuple.
@@ -149,7 +149,7 @@ print("Tuple après modification indirecte :", mon_tuple_mix)
 
 </details>
 
-### Exercice 41 - Tuple ou liste, la course (facultatif)
+### Exercice 38 - Tuple ou liste, la course (facultatif)
 
 ```python
 # 1. Déclarez un tuple qui contient les nombres de 1 à 1000 : appelez la fonction range() pour le construire.
@@ -198,4 +198,4 @@ Ce que l'on vérifie alors, et qui est stable, c'est l'affirmation du chapitre 
 
 ---
 
-[← Chapitre précédent](16-les-dictionnaires.md) · [Sommaire](Readme.md) · [Chapitre suivant →](18-les-sets.md)
+[← Chapitre précédent](15-les-dictionnaires.md) · [Sommaire](Readme.md) · [Chapitre suivant →](17-les-sets.md)

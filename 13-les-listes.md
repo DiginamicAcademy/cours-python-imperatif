@@ -1,6 +1,6 @@
-[← Chapitre précédent](13-les-objets-muables-et-immuables.md) · [Sommaire](Readme.md) · [Chapitre suivant →](15-les-boucles.md)
+[← Chapitre précédent](12-les-objets-muables-et-immuables.md) · [Sommaire](Readme.md) · [Chapitre suivant →](14-les-boucles.md)
 
-# 14 - Les listes
+# 13 - Les listes
 
 ## 0. Introduction
 
@@ -14,14 +14,14 @@ les index.
 
 Au programme :
 
-- [I. Ce qu'est une liste](#14-i-ce-quest-une-liste)
-- [II. Ajouter ou retirer des éléments](#14-ii-ajouter-ou-retirer-des-éléments)
-- [III. Récupérer les éléments d'une liste](#14-iii-récupérer-les-éléments-dune-liste)
-- [IV. Les slices](#14-iv-les-slices)
-- [V. Diverses méthodes de liste](#14-v-diverses-méthodes-de-liste)
-- [VI. Les ranges](#14-vi-les-ranges)
+- [I. Ce qu'est une liste](#13-i-ce-quest-une-liste)
+- [II. Ajouter ou retirer des éléments](#13-ii-ajouter-ou-retirer-des-éléments)
+- [III. Récupérer les éléments d'une liste](#13-iii-récupérer-les-éléments-dune-liste)
+- [IV. Les slices](#13-iv-les-slices)
+- [V. Diverses méthodes de liste](#13-v-diverses-méthodes-de-liste)
+- [VI. Les ranges](#13-vi-les-ranges)
 
-<a id="14-i-ce-quest-une-liste"></a>
+<a id="13-i-ce-quest-une-liste"></a>
 
 ## I. Ce qu'est une liste
 
@@ -34,11 +34,11 @@ liste_strings = ["coucou", "ca", "va", '?']
 liste_mix     = [1, "Super", True, [1, 2, "Bonjour"]]
 ```
 
-Les listes reposent sur un système d'index, ce qui en fait des objets **ordonnés**. Les fonctions qui sont appliquées à une liste vont changer la valeur de la liste en mémoire : c'est un objet [muable](13-les-objets-muables-et-immuables.md).
+Les listes reposent sur un système d'index, ce qui en fait des objets **ordonnés**. Les fonctions qui sont appliquées à une liste vont changer la valeur de la liste en mémoire : c'est un objet [muable](12-les-objets-muables-et-immuables.md).
 
 Ce dernier point est le plus important du chapitre. `liste_mix` contient un nombre, une chaîne, un booléen **et une autre liste** : une liste n'est pas une « ligne de cases », c'est une suite de références vers des objets, de n'importe quel type.
 
-<a id="14-ii-ajouter-ou-retirer-des-éléments"></a>
+<a id="13-ii-ajouter-ou-retirer-des-éléments"></a>
 
 ## II. Ajouter ou retirer des éléments
 
@@ -100,7 +100,7 @@ print(liste) # [1, 2, 4]
 
 `pop()` se distingue de `remove()` sur deux points : elle travaille par **index**, et elle **retourne** l'élément retiré - `x = liste.pop()` retire et récupère en même temps.
 
-<a id="14-iii-récupérer-les-éléments-dune-liste"></a>
+<a id="13-iii-récupérer-les-éléments-dune-liste"></a>
 
 ## III. Récupérer les éléments d'une liste
 
@@ -121,7 +121,7 @@ print(ma_liste[-2])    # Retourne l'avant-dernier élément de la liste
 > deuxième est `1`. Et `ma_liste[-1]` est le dernier, sans avoir à connaître la
 > longueur de la liste.
 
-<a id="14-iv-les-slices"></a>
+<a id="13-iv-les-slices"></a>
 
 ## IV. Les slices
 
@@ -173,7 +173,7 @@ print(ma_liste[::-1])  # [6, 5, 4, 3, 2, 1] - entièreté de la liste en sens in
 
 `[::-1]` - pas de -1, donc parcours à l'envers - est le réflexe le plus utile de toute cette section : il retourne une liste en trois caractères, sans tri et sans copie manuelle.
 
-<a id="14-v-diverses-méthodes-de-liste"></a>
+<a id="13-v-diverses-méthodes-de-liste"></a>
 
 ## V. Diverses méthodes de liste
 
@@ -224,7 +224,7 @@ print(liste_int) # [1, 2, 2, 23, 42, 54, 75]
 > quand elle est appelée, elle va trier la liste « in place ». Pour stocker le
 > résultat d'un tri d'une liste, utiliser la fonction `sorted()`.
 
-C'est le cas d'école de l'objet [muable](13-les-objets-muables-et-immuables.md) : `sort()` modifie la liste et renvoie `None`. Écrire `ma_liste = ma_liste.sort()` détruit donc la liste en la remplaçant par `None`.
+C'est le cas d'école de l'objet [muable](12-les-objets-muables-et-immuables.md) : `sort()` modifie la liste et renvoie `None`. Écrire `ma_liste = ma_liste.sort()` détruit donc la liste en la remplaçant par `None`.
 
 ### E. `filter()`
 
@@ -240,13 +240,13 @@ filtre = filter(lambda x: x > 100, ma_liste)
 print(list(filtre))
 ```
 
-Le `lambda x: x > 100` est une **fonction écrite en ligne**, sans nom : « prends `x`, renvoie vrai si `x` est plus grand que 100 ». Vous apprendrez à écrire de vraies fonctions au chapitre [Les fonctions](19-les-fonctions.md) ; pour l'instant, sachez que `filter()` en exige une et retourne un objet à reconvertir avec `list()`.
+Le `lambda x: x > 100` est une **fonction écrite en ligne**, sans nom : « prends `x`, renvoie vrai si `x` est plus grand que 100 ». Vous apprendrez à écrire de vraies fonctions au chapitre [Les fonctions](18-les-fonctions.md) ; pour l'instant, sachez que `filter()` en exige une et retourne un objet à reconvertir avec `list()`.
 
 ### F. `join()` et `split()`
 
 `join()` permet de joindre les éléments d'une liste dans une même chaîne, tandis que `split()` permet de séparer une chaîne en une liste (voir [Les méthodes de chaînes de caractères](08-les-methodes-de-chaines-de-caracteres.md)).
 
-<a id="14-vi-les-ranges"></a>
+<a id="13-vi-les-ranges"></a>
 
 ## VI. Les ranges
 
@@ -268,7 +268,7 @@ Retrouvez la convention des slices : la borne de fin est exclue. `range(1, 10)`
 
 ## Exercices
 
-### Exercice 24 - Plonger dans une liste
+### Exercice 21 - Plonger dans une liste
 
 ```python
 # Affichez le nombre 5 en lisant la liste suivante par ses indices
@@ -295,7 +295,7 @@ print(liste[2][:2])
 
 </details>
 
-### Exercice 25 - Un texte, des phrases, un ordre inverse
+### Exercice 22 - Un texte, des phrases, un ordre inverse
 
 ```python
 # A partir du texte suivant, découpez la chaîne en une liste qui contient chacune des phrases
@@ -330,7 +330,7 @@ Dernier détail : la **dernière** phrase du texte se termine par `."` sans esp
 
 </details>
 
-### Exercice 26 - Insérer, trier… et filtrer
+### Exercice 23 - Insérer, trier… et filtrer
 
 ```python
 # Ajoutez l'élément 2 en dernière position de la liste
@@ -368,4 +368,4 @@ Quatre méthodes du chapitre travaillent ici :
 
 ---
 
-[← Chapitre précédent](13-les-objets-muables-et-immuables.md) · [Sommaire](Readme.md) · [Chapitre suivant →](15-les-boucles.md)
+[← Chapitre précédent](12-les-objets-muables-et-immuables.md) · [Sommaire](Readme.md) · [Chapitre suivant →](14-les-boucles.md)

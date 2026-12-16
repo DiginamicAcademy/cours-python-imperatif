@@ -16,7 +16,7 @@ Ce dossier garde le **TP de fin de cours**, qui porte sur l'ensemble du programm
 
 1. L'énoncé se lit en entier avant d'écrire la première ligne : les contraintes de forme comptent autant que les résultats.
 2. On travaille **depuis ce dossier** : c'est là que les programmes trouvent `data/` et le corpus de citations.
-3. Environnement virtuel conseillé, comme au chapitre 24 : le TP installe des paquets, autant ne pas les déverser dans l'installation partagée.
+3. Environnement virtuel conseillé, comme au chapitre 23 : le TP installe des paquets, autant ne pas les déverser dans l'installation partagée.
 4. Les fichiers à rendre sont nommés dans l'énoncé : `citations.py`, `titanic.py`, et `auteurs.py` avec `classement_the.csv` pour l'approfondissement.
 
 ## Où puiser dans le cours

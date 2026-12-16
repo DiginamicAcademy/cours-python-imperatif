@@ -1,6 +1,6 @@
-[← Chapitre précédent](14-les-listes.md) · [Sommaire](Readme.md) · [Chapitre suivant →](16-les-dictionnaires.md)
+[← Chapitre précédent](13-les-listes.md) · [Sommaire](Readme.md) · [Chapitre suivant →](15-les-dictionnaires.md)
 
-# 15 - Les boucles
+# 14 - Les boucles
 
 ## 0. Introduction
 
@@ -14,20 +14,20 @@ faut savoir lire plus que produire.
 
 Au programme :
 
-- [I. La boucle `for`](#15-i-la-boucle-for)
-- [II. La boucle `for… else`](#15-ii-la-boucle-for-else)
-- [III. La boucle `while`](#15-iii-la-boucle-while)
-- [IV. `continue` et `break`](#15-iv-continue-et-break)
-- [V. Les compréhensions de listes](#15-v-les-compréhensions-de-listes)
-- [VI. `any()` et `all()`](#15-vi-any-et-all)
+- [I. La boucle `for`](#14-i-la-boucle-for)
+- [II. La boucle `for… else`](#14-ii-la-boucle-for-else)
+- [III. La boucle `while`](#14-iii-la-boucle-while)
+- [IV. `continue` et `break`](#14-iv-continue-et-break)
+- [V. Les compréhensions de listes](#14-v-les-compréhensions-de-listes)
+- [VI. `any()` et `all()`](#14-vi-any-et-all)
 
-<a id="15-i-la-boucle-for"></a>
+<a id="14-i-la-boucle-for"></a>
 
 ## I. La boucle `for`
 
 La boucle `for` est très pratique pour **boucler sur les éléments d'une collection**.
 
-Les chaînes de caractères sont en quelque sorte une **collection** de caractères et on peut à ce titre boucler dessus de la même façon. Enfin les [ranges](14-les-listes.md) vus précédemment peuvent être parcourus sans avoir à les convertir en liste.
+Les chaînes de caractères sont en quelque sorte une **collection** de caractères et on peut à ce titre boucler dessus de la même façon. Enfin les [ranges](13-les-listes.md) vus précédemment peuvent être parcourus sans avoir à les convertir en liste.
 
 ```python
 ma_liste = [1, 2, 3, 4]
@@ -61,7 +61,7 @@ for index, char in enumerate(ma_liste):
 
 C'est l'`enumerate()` du chapitre sur les tuples, retrouvé ici dans une boucle : deux variables après le `for`, parce que `enumerate()` fournit un couple `(index, valeur)` à chaque tour - on le « déballle » directement.
 
-<a id="15-ii-la-boucle-for-else"></a>
+<a id="14-ii-la-boucle-for-else"></a>
 
 ## II. La boucle `for… else`
 
@@ -82,7 +82,7 @@ Lisons le parcours : aucun élément n'est `True`, donc aucun `break` n'est ex�
 
 C'est une particularité de Python, qui surprend même des développeurs expérimentés : le `else` d'une boucle répond à « **est-ce que je suis allé au bout ?** », pas à « est-ce que le test a échoué ? ». Il est à son place quand on cherche quelque chose : `else` = « je ne l'ai pas trouvé ».
 
-<a id="15-iii-la-boucle-while"></a>
+<a id="14-iii-la-boucle-while"></a>
 
 ## III. La boucle `while`
 
@@ -109,7 +109,7 @@ while x < total:
 
 Le choix entre les deux boucles se pose dès qu'on écrit : avec un **nombre d'éléments à parcourir**, prenez `for` ; avec une **condition à attendre** - une saisie valide, une valeur atteinte, un fichier à lire - prenez `while`. Si vous vous surprenez à écrire un compteur et à l'incrémenter vous-même dans un `while`, c'est généralement un `for` qui demande à sortir.
 
-<a id="15-iv-continue-et-break"></a>
+<a id="14-iv-continue-et-break"></a>
 
 ## IV. `continue` et `break`
 
@@ -147,7 +147,7 @@ for x in ma_liste:
 
 À comparer avec `continue` : ici le `4` et le `5` ne seront jamais traités, la boucle est terminée. `break` est le geste naturel dès qu'on a **trouvé ce qu'on cherchait** - continuer à chercher coûte du temps pour rien.
 
-<a id="15-v-les-compréhensions-de-listes"></a>
+<a id="14-v-les-compréhensions-de-listes"></a>
 
 ## V. Les compréhensions de listes
 
@@ -200,7 +200,7 @@ Les deux blocs font la même chose. Pour lire une compréhension, retrouvez l'or
 > la dérouler dans sa tête. Un `for` explicite sur six lignes aurait été plus
 > clair - et c'est l'exemple à éviter, pas à copier.
 
-<a id="15-vi-any-et-all"></a>
+<a id="14-vi-any-et-all"></a>
 
 ## VI. `any()` et `all()`
 
@@ -265,11 +265,11 @@ if any([x < 10 for x in notes]):
     print("un cancre est parmi nous!") # Au moins une des notes est en dessous de 10
 ```
 
-**Une précision utile.** Le deuxième exemple de la version d'origine testait `x >= 10`, ce qui est vrai pour presque toutes les notes : le message s'affichait donc quoi qu'il arrive, pour une raison inverse de celle annoncée. Pour repérer une note sous 10, la condition est `x < 10` - c'est ce que montre le code ci-dessus, et c'est ce que vous écrirez à l'exercice 33.
+**Une précision utile.** Le deuxième exemple de la version d'origine testait `x >= 10`, ce qui est vrai pour presque toutes les notes : le message s'affichait donc quoi qu'il arrive, pour une raison inverse de celle annoncée. Pour repérer une note sous 10, la condition est `x < 10` - c'est ce que montre le code ci-dessus, et c'est ce que vous écrirez à l'exercice 30.
 
 ## Exercices
 
-### Exercice 27 - L'intrus
+### Exercice 24 - L'intrus
 
 ```python
 # A l'aide d'une boucle, parcourez la liste suivante à la recherche de l'intrus
@@ -299,7 +299,7 @@ for name in liste:
 
 </details>
 
-### Exercice 28 - La somme, sans `sum()`
+### Exercice 25 - La somme, sans `sum()`
 
 ```python
 # Sans appeler la fonction sum(), calculez la somme de la liste suivante en parcourant ses éléments avec une boucle
@@ -328,7 +328,7 @@ Attention tout de même au résultat affiché : le calcul fait intervenir des n
 
 </details>
 
-### Exercice 29 - Le factoriel de 10
+### Exercice 26 - Le factoriel de 10
 
 ```python
 # A l'aide d'une boucle et d'un appel à range(), calculez le factoriel de 10 (Résultat: 3 628 800) (1*2*3*4*5*6*7*8*9*10)
@@ -351,13 +351,13 @@ for x in range(1, 11):
 print(total)
 ```
 
-Même patron que l'exercice 28, en multiplication cette fois - d'où `total = 1` et non `0` : partir de `0` donnerait `0` à chaque tour, et le factoriel de 10 vaudrait `0`.
+Même patron que l'exercice 25, en multiplication cette fois - d'où `total = 1` et non `0` : partir de `0` donnerait `0` à chaque tour, et le factoriel de 10 vaudrait `0`.
 
 Le `range(1, 11)` mérite un arrêt sur image : la borne de fin est **exclue**, donc s'arrêter à `11` est ce qui fait monter le produit jusqu'à `10`. Écrire `range(1, 10)` oublierait le dernier facteur et donnerait 362 880.
 
 </details>
 
-### Exercice 30 - Oui, ou non
+### Exercice 27 - Oui, ou non
 
 ```python
 # A l'aide d'une boucle while, demandez à l'utilisateur de "Taper oui, ou non." et, tant qu'il n'a pas tapé "non", continuez de lui poser la question
@@ -388,7 +388,7 @@ Deux détails à repérer :
 
 </details>
 
-### Exercice 31 - Index et valeurs
+### Exercice 28 - Index et valeurs
 
 ```python
 # A partir de la liste suivante, parcourez la liste avec une boucle et affichez une ligne par élément, de la forme :
@@ -422,7 +422,7 @@ Le dernier élément est une **liste** : la f-string l'affiche `[1, 2, 3]` sans
 
 </details>
 
-### Exercice 32 - Compréhension avec `else`
+### Exercice 29 - Compréhension avec `else`
 
 ```python
 # A l'aide d'une compréhension de liste, générez une nouvelle liste en appliquant les règles suivantes :
@@ -454,7 +454,7 @@ Un seul nombre de la liste est multiple de 5 : `90`, qui devient `180`. Les aut
 
 </details>
 
-### Exercice 33 - Tous les palindromes sont-ils là ?
+### Exercice 30 - Tous les palindromes sont-ils là ?
 
 ```python
 # A l'aide d'une boucle, parcourez la liste et affichez une seule fois True si toutes les chaînes sont des palindromes, False sinon.
@@ -489,7 +489,7 @@ Ici, `"coloc"` retourné donne `"coloc"` ✓, `"kayak"`, `"malayalam"`, `"pop"`,
 
 </details>
 
-### Exercice 34 - Aplatir et trier (facultatif)
+### Exercice 31 - Aplatir et trier (facultatif)
 
 ```python
 # A l'aide de boucles imbriquées, déclarez une nouvelle liste "flat" : une version aplatie de "liste", dont les éléments sont triés dans l'ordre décroissant, soit [7, 6, 5, 4, 3, 2, 1]
@@ -526,10 +526,10 @@ Deux nouveautés apparaissent ici, et l'exercice est facultatif pour cette raiso
 
 Le reste est du déjà-vu : deux boucles **imbriquées** (une par niveau de profondeur), `append()` pour un élément, `extend()` pour une sous-liste entière - rappelez-vous la nuance du chapitre des listes, `append([5, 2])` aurait ajouté une sous-liste et le tri aurait échoué.
 
-**Limite assumée, et intéressante à nommer.** Ce code gère **deux** niveaux d'imbrication, pas trois : il est écrit pour la liste de l'énoncé. Une liste `[1, [2, [3, [4]]]]` lui rendrait une sous-liste dans `flat`. La version générale passe par une **fonction qui s'appelle elle-même** - la récursivité - et ce sera disponible après le chapitre [Les fonctions](19-les-fonctions.md).
+**Limite assumée, et intéressante à nommer.** Ce code gère **deux** niveaux d'imbrication, pas trois : il est écrit pour la liste de l'énoncé. Une liste `[1, [2, [3, [4]]]]` lui rendrait une sous-liste dans `flat`. La version générale passe par une **fonction qui s'appelle elle-même** - la récursivité - et ce sera disponible après le chapitre [Les fonctions](18-les-fonctions.md).
 
 </details>
 
 ---
 
-[← Chapitre précédent](14-les-listes.md) · [Sommaire](Readme.md) · [Chapitre suivant →](16-les-dictionnaires.md)
+[← Chapitre précédent](13-les-listes.md) · [Sommaire](Readme.md) · [Chapitre suivant →](15-les-dictionnaires.md)

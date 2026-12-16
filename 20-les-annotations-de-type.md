@@ -1,6 +1,6 @@
-[← Chapitre précédent](20-les-arguments-flexibles.md) · [Sommaire](Readme.md) · [Chapitre suivant →](22-les-differentes-documentations.md)
+[← Chapitre précédent](19-les-arguments-flexibles.md) · [Sommaire](Readme.md) · [Chapitre suivant →](21-les-differentes-documentations.md)
 
-# 21 - Les annotations de type
+# 20 - Les annotations de type
 
 ## 0. Introduction
 
@@ -14,11 +14,11 @@ déjà.
 
 Au programme :
 
-- [I. Introduction](#21-i-introduction)
-- [II. Les nouveautés de la 3.10](#21-ii-les-nouveautés-de-la-310)
-- [III. Les annotations usuelles](#21-iii-les-annotations-usuelles)
+- [I. Introduction](#20-i-introduction)
+- [II. Les nouveautés de la 3.10](#20-ii-les-nouveautés-de-la-310)
+- [III. Les annotations usuelles](#20-iii-les-annotations-usuelles)
 
-<a id="21-i-introduction"></a>
+<a id="20-i-introduction"></a>
 
 ## I. Introduction
 
@@ -41,7 +41,7 @@ print(add(x, z)) # soulèvera une erreur explicite
 
 L'annotation n'affecte pas l'exécution du code, mais elle peut être utilisée par des outils (comme le greffon SonarLint dans un éditeur de code) et des IDE (Integrated Development Environment, un environnement de développement) pour détecter des erreurs potentielles et améliorer la documentation du code. Elle permet aussi de profiter de l'auto-complétion dans la plupart des IDE modernes, facilitant grandement le développement et empêchant un bon nombre de bugs.
 
-<a id="21-ii-les-nouveautés-de-la-310"></a>
+<a id="20-ii-les-nouveautés-de-la-310"></a>
 
 ## II. Les nouveautés de la 3.10
 
@@ -62,7 +62,7 @@ def addition(a: Nombre, b: Nombre) -> Nombre:
     return a + b
 ```
 
-<a id="21-iii-les-annotations-usuelles"></a>
+<a id="20-iii-les-annotations-usuelles"></a>
 
 ## III. Les annotations usuelles
 
@@ -155,4 +155,4 @@ La classe n'est pas encore étudiée dans ce cours : l'exemple sert seulement �
 
 ---
 
-[← Chapitre précédent](20-les-arguments-flexibles.md) · [Sommaire](Readme.md) · [Chapitre suivant →](22-les-differentes-documentations.md)
+[← Chapitre précédent](19-les-arguments-flexibles.md) · [Sommaire](Readme.md) · [Chapitre suivant →](21-les-differentes-documentations.md)

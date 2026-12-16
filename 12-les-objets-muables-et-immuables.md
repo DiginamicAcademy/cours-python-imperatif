@@ -1,6 +1,6 @@
-[← Chapitre précédent](12-les-modules-standards-de-python.md) · [Sommaire](Readme.md) · [Chapitre suivant →](14-les-listes.md)
+[← Chapitre précédent](11-les-structures-conditionnelles.md) · [Sommaire](Readme.md) · [Chapitre suivant →](13-les-listes.md)
 
-# 13 - Les objets muables et immuables
+# 12 - Les objets muables et immuables
 
 ## 0. Introduction
 
@@ -13,11 +13,11 @@ certains se laissent modifier sur place, d'autres non.
 
 Au programme :
 
-- [I. Les objets muables](#13-i-les-objets-muables)
-- [II. Les objets immuables](#13-ii-les-objets-immuables)
-- [III. Ce que ça change dans votre code](#13-iii-ce-que-ça-change-dans-votre-code)
+- [I. Les objets muables](#12-i-les-objets-muables)
+- [II. Les objets immuables](#12-ii-les-objets-immuables)
+- [III. Ce que ça change dans votre code](#12-iii-ce-que-ça-change-dans-votre-code)
 
-<a id="13-i-les-objets-muables"></a>
+<a id="12-i-les-objets-muables"></a>
 
 ## I. Les objets muables
 
@@ -33,7 +33,7 @@ Exemples d'objets muables :
 
 Concrètement : l'objet est modifié **là où il est**. Partout où il est déjà référencé, on voit le changement - inutile de réaffecter la variable.
 
-<a id="13-ii-les-objets-immuables"></a>
+<a id="12-ii-les-objets-immuables"></a>
 
 ## II. Les objets immuables
 
@@ -51,7 +51,7 @@ Exemples d'objets immuables :
 > peut pas être modifié sur place, donc on repart toujours d'un nouvel objet. Ce
 > qui compte opérationnellement : **le résultat se récupère**, il ne se devine pas.
 
-<a id="13-iii-ce-que-ça-change-dans-votre-code"></a>
+<a id="12-iii-ce-que-ça-change-dans-votre-code"></a>
 
 ## III. Ce que ça change dans votre code
 
@@ -85,4 +85,4 @@ Le réflexe à prendre, pour chaque méthode d'un objet que vous manipulez : **
 
 ---
 
-[← Chapitre précédent](12-les-modules-standards-de-python.md) · [Sommaire](Readme.md) · [Chapitre suivant →](14-les-listes.md)
+[← Chapitre précédent](11-les-structures-conditionnelles.md) · [Sommaire](Readme.md) · [Chapitre suivant →](13-les-listes.md)
