@@ -379,23 +379,7 @@ Le résultat arrondit l'année bissextile au plus juste sur de longues périodes
 # 5.  autres : Divers
 ```
 
-**Préparation.** L'archive n'étant pas fournie avec le cours, fabriquez-la vous-mêmes avec ce script : il crée douze fichiers vides dans un dossier `data/`, puis les range dans `sources.zip`.
-
-```python
-import pathlib
-import zipfile
-
-racine = pathlib.Path("data")
-racine.mkdir(exist_ok=True)
-
-for index, extension in enumerate([".mp3", ".wav", ".flac", ".avi", ".mp4", ".gif",
-                                   ".bmp", ".png", ".jpg", ".txt", ".csv", ".xyz"]):
-    racine.joinpath(f"fichier-{index}{extension}").touch()
-
-with zipfile.ZipFile("sources.zip", "w") as archive:
-    for fichier in racine.iterdir():
-        archive.write(fichier, arcname=f"data/{fichier.name}")
-```
+**Préparation.** L'archive à extraire est fournie : [sources.zip](assets/sources.zip). Elle contient un dossier `data/` et 99 fichiers vides, un par extension.
 
 📌 [Documentation ZipFile](https://docs.python.org/fr/3/library/zipfile.html)
 
