@@ -2,35 +2,6 @@
 
 > **Nature :** TP de fin de cours, **noté** · **Prérequis :** les 23 chapitres du cours
 
-## En bref
-
-| Rubrique | Détail |
-| --- | --- |
-| Nature | TP de fin de cours - tout le programme appliqué sur deux jeux de données réels |
-| Travail | individuel |
-| Livrables | `citations.py`, `titanic.py`, et `auteurs.py` + `classement_the.csv` si vous faites l'approfondissement |
-| Notation | rendu pour notation, une note pour l'ensemble du TP ; l'approfondissement n'est pas exigé |
-
-## Contexte
-
-Vous récupérez deux jeux de données que personne n'a jamais ouverts.
-
-D'un côté, un **corpus de citations littéraires** servi par une petite bibliothèque que l'on installe avec `pip` : on lui demande un auteur, elle rend des citations avec le livre d'origine. De l'autre, la **liste des passagers du Titanic** : 14 colonnes, un siècle, et tout ce que les archives ont laissé de trous.
-
-Deux formats différents, un seul métier : récupérer, découper, compter, trier, et rendre un résultat lisible. C'est exactement le programme du cours, réuni dans trois programmes courts.
-
-## Objectifs
-
-À l'issue de ce TP, vous serez capable de :
-
-- **Installer** un paquet tiers et l'utiliser dans un projet isolé.
-- **Écrire** au moins deux fonctions paramétrées, documentées, qui renvoient une valeur.
-- **Découper** un texte en mots et **compter** des occurrences.
-- **Trier** un classement par fréquence décroissante et **filtrer** par seuil.
-- **Lire** un fichier CSV (Comma-Separated Values) avec le seul module standard `csv`, en traitant les valeurs manquantes.
-- **Croiser** des ensembles (`set`) et des dictionnaires pour comparer plusieurs sources.
-- **Écrire** un CSV de sortie avec les colonnes demandées.
-
 ## Matériel
 
 | Élément | Où |
@@ -77,24 +48,6 @@ Deux causes, deux remèdes.
   | `from quote_offline import quote` | hors-ligne, le corpus livré avec le TP |
 
   Le repli expose la **même fonction** `quote(auteur, limit=...)` et rend les **mêmes dictionnaires** `quote`, `book`, `author`. Tout le reste de votre code est inchangé.
-
-## Aide-mémoire : deux choses que ce cours n'a pas faites
-
-Ce TP vous demande d'ouvrir un fichier et de lire du CSV. Vous ne l'avez pas fait en cours - le cours consacré à la programmation orientée objet y passe deux chapitres ; pour aujourd'hui, ces lignes suffisent.
-
-```python
-import csv
-
-with open("data/titanic_survival.csv", encoding="utf-8", newline="") as fichier:
-    for ligne in csv.DictReader(fichier):
-        print(ligne["name"], ligne["age"])
-```
-
-- `with open(...)` : la fermeture du fichier se fait toute seule à la sortie du bloc.
-- `csv.DictReader` : la première ligne du fichier fournit les clés, chaque autre ligne devient un dictionnaire. On écrit `ligne["age"]` au lieu de compter les colonnes.
-- **Tout ce que `csv` lit est une chaîne de caractères** : `"29"`, et non `29` ; `""` quand la valeur manque, et non `0` ni `None`. C'est la source de la moitié des erreurs de ce TP.
-
-Pour découper un texte en mots, avec `re` (chapitre 22) : `re.findall(r"\w+", texte.lower())` rend la liste des mots, ponctuation retirée.
 
 ## Exercice 1 - Trente citations d'un auteur
 
@@ -163,20 +116,16 @@ Un ensemble commun tout petit - parfois vide - est un résultat normal : 16 aut
 
 ## Livrables attendus
 
-| Fichier | Contenu | Exigé |
-| --- | --- | --- |
-| `citations.py` | exercice 1 | oui |
-| `titanic.py` | exercice 2 | oui |
-| `auteurs.py` | exercice 1 bis | non |
-| `classement_the.csv` | sortie de la question 3 de l'approfondissement | non |
+- Soit par archive compressé (ZIP, tar.gz, etc.) à rendre dans moodle
+- Soit par github en fournissant le lien du dépôt à insérer dans le moodle
+
+| Contenu | Exigé |
+| --- | --- |
+| exercice 1 | oui |
+| exercice 2 | oui |
+| exercice 1 bis | non |
 
 Vos programmes doivent s'exécuter depuis le dossier `tp/`, là où se trouvent `data/` et `citations-hors-ligne/`.
-
-## Rendu
-
-Rendez les fichiers du tableau ci-dessus **sans archive et sans dossier supplémentaire**, sur le canal de rendu indiqué en séance. Le TP est noté : une note pour l'ensemble, pas une note par question.
-
-Un programme qui ne s'exécute pas rend le reste inexploitable : faites tourner vos fichiers une dernière fois avant de les déposer.
 
 ## ✅ Auto-évaluation
 
@@ -192,19 +141,3 @@ Avant de rendre, vérifiez que :
 - [ ] Mes arrondis sont expliqués, et mes résultats sont comparés aux ordres de grandeur annoncés.
 - [ ] (Approfondissement) Mon `classement_the.csv` porte exactement les deux colonnes demandées, et s'ouvre sans tableur.
 - [ ] Aucun test de débogage ne traîne dans le code rendu, et mes noms de variables restent compréhensibles.
-
-## Où puiser dans le cours
-
-| Besoin | Chapitre |
-| --- | --- |
-| Installer un paquet avec `pip` | [22 - Les modules](../22-les-modules.md) |
-| Isoler le projet dans un environnement virtuel | [23 - Les environnements virtuels](../23-les-environnements-virtuels.md) |
-| Importer un module, ou une seule de ses fonctions | [22 - Les modules](../22-les-modules.md) |
-| Découper un texte avec `re.findall` | [22 - Les modules](../22-les-modules.md) |
-| Compter dans un dictionnaire | [15 - Les dictionnaires](../15-les-dictionnaires.md) |
-| Intersection de sets | [17 - Les sets](../17-les-sets.md) |
-| Trier, en ordre décroissant | [13 - Les listes](../13-les-listes.md) |
-| Parcourir | [14 - Les boucles](../14-les-boucles.md) |
-| Partager le travail entre deux fonctions | [18 - Les fonctions](../18-les-fonctions.md) |
-| Tester une valeur manquante | [11 - Les structures conditionnelles](../11-les-structures-conditionnelles.md) |
-| Aligner une sortie lisible | [10 - Formater les chaînes de caractères](../10-formatter-les-chaines-de-caracteres.md) |
